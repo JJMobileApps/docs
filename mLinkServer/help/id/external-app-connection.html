@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><title>Koneksi aplikasi eksternal — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/external-app-connection.html" hreflang="en" rel="alternate"/>
+<link href="../ko/external-app-connection.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/external-app-connection.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/external-app-connection.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/external-app-connection.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/external-app-connection.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/external-app-connection.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/external-app-connection.html" hreflang="fr" rel="alternate"/>
+<link href="../de/external-app-connection.html" hreflang="de" rel="alternate"/>
+<link href="../ru/external-app-connection.html" hreflang="ru" rel="alternate"/>
+<link href="../id/external-app-connection.html" hreflang="id" rel="alternate"/>
+<link href="../hi/external-app-connection.html" hreflang="hi" rel="alternate"/>
+<meta content="Hubungkan aplikasi eksternal sebagai target tautan" name="description"/></head><body><main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Ringkasan</a>
+<div class="languages"><label for="help-language">Bahasa</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option selected="" value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigasi halaman" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Halaman sebelumnya</span><br/>Pengelolaan jarak jauh melalui aplikasi</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">Ringkasan</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow" data-help-id="external-example">Contoh mFileServer</div>
+<h1 data-help-id="external-title">Hubungkan aplikasi eksternal sebagai target tautan</h1>
+<p class="screen-note" data-help-id="external-screens">Tangkapan layar menggunakan antarmuka bahasa Inggris dan data demonstrasi. Gunakan alamat, port, dan akun untuk server Anda sendiri.</p>
+<p class="lead" data-help-id="external-lead">Gunakan lima langkah berikut untuk menyambungkan mFileServer, menyetujuinya di mLinkServer, dan memublikasikan tautan ke salah satu server yang sedang berjalan.</p>
+<p data-help-id="external-difference"><strong>Koneksi Aplikasi Eksternal</strong> meneruskan permintaan dari tautan ke server di aplikasi lain. <a href="./app-remote-management.html">Pengelolaan jarak jauh melalui aplikasi</a> digunakan untuk mengelola pengaturan server ini melalui mLinkServer di perangkat lain. Pilih panduan sesuai tujuan Anda.</p>
+<div class="flow" data-help-id="external-summary"><a class="flow-item" href="#external-setup"><span class="flow-num">1</span><span>Atur mFileServer</span></a><a class="flow-item" href="#external-approve"><span class="flow-num">2</span><span>Setujui aplikasi</span></a><a class="flow-item" href="#external-status"><span class="flow-num">3</span><span>Periksa koneksi</span></a><a class="flow-item" href="#external-target"><span class="flow-num">4</span><span>Pilih tujuan tautan</span></a><a class="flow-item" href="#external-save"><span class="flow-num">5</span><span>Simpan dan uji tautan</span></a></div></section>
+<section class="section panel">
+<h2 data-help-id="external-before-title">Sebelum Anda mulai</h2>
+<ul class="feature-list">
+<li data-help-id="external-before-web">Mulai server web HTTP atau HTTPS di mLinkServer. Aplikasi eksternal mengirimkan permintaan persetujuannya ke alamat ini.</li>
+<li data-help-id="external-before-network">Pastikan mFileServer dapat mengakses alamat dan port mLinkServer. Jika kedua aplikasi berada di perangkat berbeda, gunakan alamat yang dapat diakses dari perangkat mFileServer.</li>
+<li data-help-id="external-before-target">Mulai server yang ingin Anda terbitkan di mFileServer, seperti WebDAV. Menyetujui aplikasi tidak memulai server itu.</li></ul></section>
+<section class="section panel external-guide">
+<h2 data-help-id="external-steps-title">Pengaturan langkah demi langkah</h2>
+<div class="steps">
+<article class="step" data-help-id="external-step-1" id="external-setup">
+<div class="step-num">1</div>
+<div class="step-content">
+<h3>Atur mFileServer</h3>
+<p data-help-id="external-setup-open">Di pengaturan mFileServer, buka <strong>mLinkServer Settings</strong> dan aktifkan <strong>Enabled</strong>.</p>
+<ul class="feature-list">
+<li data-help-id="external-setup-url">Masukkan alamat server web mLinkServer beserta protokol dan port di <strong>mLinkServer Server URL</strong>. Contoh: <code>http://192.168.0.10:8080</code>. Ganti dengan alamat server Anda.</li>
+<li data-help-id="external-setup-check">Tekan <strong>Check Connection</strong>. Setelah permintaan persetujuan dikirim, antarmuka berbahasa Inggris menampilkan <code>Approval request sent. Waiting for approval.</code>.</li></ul>
+<figure class="screenshot"><a href="../img/app_img04.png" rel="noopener" target="_blank"><img alt="mFileServer menunggu persetujuan mLinkServer" decoding="async" height="293" loading="lazy" src="../img/app_img04.png" width="353"/></a><figcaption data-help-id="external-setup-image-caption">Aplikasi sedang menunggu persetujuan. Lanjutkan pada perangkat mLinkServer.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-2" id="external-approve">
+<div class="step-num">2</div>
+<div class="step-content">
+<h3>Setujui aplikasi</h3>
+<p data-help-id="external-approve-open">Di perangkat mLinkServer, buka <strong>Koneksi Aplikasi Eksternal</strong> pada layar utama dan periksa daftar <strong>Menunggu persetujuan</strong>.</p>
+<ul class="feature-list">
+<li data-help-id="external-approve-rename">Gunakan <strong>Ganti nama</strong> untuk memberi nama yang mudah dikenali, misalnya <code>home-files</code>. Nama ini muncul saat memilih tujuan tautan pada langkah 4. Gunakan nama berbeda untuk setiap perangkat.</li>
+<li data-help-id="external-approve-verify">Periksa perangkat dan alamat IP, lalu tekan <strong>Menyetujui</strong>. Tolak permintaan yang tidak Anda kenali.</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_3.png" rel="noopener" target="_blank"><img alt="Permintaan aplikasi eksternal tertunda di mLinkServer" decoding="async" height="321" loading="lazy" src="../img/app_img04_3.png" width="361"/></a><figcaption data-help-id="external-approve-image-caption">Periksa perangkat yang meminta sebelum menyetujuinya.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-3" id="external-status">
+<div class="step-num">3</div>
+<div class="step-content">
+<h3>Periksa koneksi</h3>
+<p data-help-id="external-status-check">Kembali ke mFileServer dan tekan <strong>Check Connection</strong> lagi atau segarkan status. Pesan <code>Approved. Tunnel connected.</code> pada antarmuka berbahasa Inggris menunjukkan bahwa persetujuan dan koneksi tunnel telah selesai.</p>
+<p data-help-id="external-status-waiting">Jika persetujuan masih tertunda, periksa permintaan pada perangkat mLinkServer dan pastikan server webnya masih berjalan.</p>
+<figure class="screenshot"><a href="../img/app_img04_4.png" rel="noopener" target="_blank"><img alt="mFileServer melaporkan terowongan yang disetujui dan terhubung" decoding="async" height="289" loading="lazy" src="../img/app_img04_4.png" width="353"/></a><figcaption data-help-id="external-status-image-caption">Konfirmasikan koneksi sebelum membuat tautan.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-4" id="external-target">
+<div class="step-num">4</div>
+<div class="step-content">
+<h3>Pilih tujuan tautan</h3>
+<p data-help-id="external-target-open">Di mLinkServer, buka <strong>Tambahkan Tautan</strong>. Pada bagian <strong>Tujuan</strong>, pilih <strong>Jenis Koneksi</strong> sebagai <strong>Koneksi Aplikasi Eksternal</strong>.</p>
+<ul class="feature-list">
+<li data-help-id="external-target-app">Pada <strong>Aplikasi Eksternal yang Disetujui</strong>, pilih nama yang ditetapkan pada langkah 2. Lalu pilih server tujuan pada <strong>Menjalankan Server</strong>.</li>
+<li data-help-id="external-target-missing">Jika server yang diinginkan tidak muncul dalam daftar, jalankan server tersebut di mFileServer, lalu segarkan daftar atau periksa koneksi lagi.</li>
+<li data-help-id="external-target-test">Gunakan <strong>Uji koneksi</strong> untuk memastikan server yang dipilih merespons.</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_5.png" rel="noopener" target="_blank"><img alt="Tautkan target dengan memilih aplikasi yang disetujui dan server yang berjalan" decoding="async" height="310" loading="lazy" src="../img/app_img04_5.png" width="359"/></a><figcaption data-help-id="external-target-image-caption">Contoh ini memilih server WebDAV yang sedang berjalan. Pilih server yang ingin Anda publikasikan.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-5" id="external-save">
+<div class="step-num">5</div>
+<div class="step-content">
+<h3>Simpan dan uji tautan</h3>
+<p data-help-id="external-save-fields">Atur domain publik atau jalur, jenis pencocokan, dan pengguna yang diizinkan, lalu simpan tautan. Penjelasan tiap kolom tersedia di <a href="./add-link-screen.html">Tambah tautan</a>.</p>
+<ul class="feature-list">
+<li data-help-id="external-save-unique">Pilih nilai link yang tidak tumpang tindih dengan link yang sudah ada. Untuk akses pengguna terpilih, berikan izin akun untuk menggunakan tautan ini.</li>
+<li data-help-id="external-save-client">Buka tautan yang disimpan dari klien. Selesaikan proses masuk dan persetujuan perangkat jika diperlukan, lalu pastikan server tujuan merespons.</li>
+<li data-help-id="external-save-running">mLinkServer, koneksi aplikasi eksternal, dan server tujuan harus tetap aktif. Meskipun aplikasi sudah disetujui, tautan tidak dapat diakses jika koneksi terputus atau server tujuan berhenti.</li></ul></div></article></div></section>
+<section class="note">
+<h2 data-help-id="external-trouble-title">Pemecahan masalah</h2>
+<ul class="feature-list">
+<li data-help-id="external-trouble-request"><strong>Tidak ada permintaan persetujuan yang muncul.</strong> Periksa server web mLinkServer, URL, port, dan koneksi jaringan dari perangkat mFileServer.</li>
+<li data-help-id="external-trouble-tunnel"><strong>Aplikasi sudah disetujui tetapi belum terhubung.</strong> Tekan <strong>Check Connection</strong> lagi di mFileServer dan pastikan aplikasi tersebut masih ada dalam daftar aplikasi yang disetujui di mLinkServer.</li>
+<li data-help-id="external-trouble-server"><strong>Tidak ada server yang berjalan terdaftar. </strong> Mulai server yang diperlukan di mFileServer, lalu segarkan daftar atau periksa kembali koneksi.</li></ul></section>
+<nav aria-label="Navigasi halaman" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Halaman sebelumnya</span><br/>Pengelolaan jarak jauh melalui aplikasi</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">Ringkasan</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main></body></html>

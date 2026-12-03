@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Pengelolaan jarak jauh melalui aplikasi — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="Panduan Manajemen Aplikasi Jarak Jauh" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Ringkasan</a>
+<div class="languages"><label for="help-language">Bahasa</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option selected="" value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigasi halaman" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Halaman sebelumnya</span><br/>Administrasi web</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Halaman selanjutnya</span><br/>Koneksi aplikasi eksternal</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>Panduan Manajemen Aplikasi Jarak Jauh</h1>
+<p class="screen-note">Tangkapan layar menunjukkan antarmuka bahasa Inggris dengan data demonstrasi. Ikuti lokasi menu dan gunakan alamat server dan akun Anda sendiri.</p>
+<p>Gunakan mLinkServer di perangkat lain untuk mengelola server Anda dengan layar aplikasi yang sama. Kelola tautan, SFTP, pengguna, dan persetujuan perangkat dari jarak jauh. Halaman admin web yang ada tetap tersedia.</p>
+<div class="guide-links"><a href="#remote-app-steps">Siapkan manajemen aplikasi jarak jauh</a><a href="./web-admin-screen.html">Panduan admin web</a></div>
+<div class="prerequisites">
+<h3>Siapkan perangkat server terlebih dahulu</h3>
+<p>Perangkat server <strong></strong> menjalankan tautan Anda; <strong>perangkat manajemen</strong> adalah perangkat lain yang Anda gunakan untuk mengontrolnya. Mulai server web di mLinkServer pada perangkat server dan periksa apakah akun Anda memiliki <strong>hak istimewa administrator</strong> dalam manajemen pengguna. Instal mLinkServer pada perangkat manajemen dan pastikan dapat mencapai alamat web dan port server. Menjalankan SFTP saja tidak cukup untuk manajemen aplikasi jarak jauh.</p>
+<p>Manajemen aplikasi jarak jauh memerlukan <strong>Premium untuk aktif di perangkat server</strong>.</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>Aktifkan manajemen jarak jauh di Pengaturan</h3>
+<p>Pada perangkat manajemen, buka menu → <strong>Pengaturan</strong> dan aktifkan <strong>Manajemen jarak jauh</strong>. Masukkan alamat server, nama pengguna administrator, kata sandi, dan nama aplikasi manajemen. Pilih nama aplikasi yang mengidentifikasi perangkat ini di server.</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="Pengaturan koneksi manajemen jarak jauh" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>Gunakan alamat server web tanpa jalur khusus tautan. Contoh: <code>https://link.example.com:17000</code>. Alamat dan akun IP di tangkapan layar adalah data demonstrasi.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>Simpan dan sambungkan untuk meminta persetujuan</h3>
+<p>Tekan <strong>Simpan dan sambungkan</strong>. Aplikasi manajemen yang terhubung untuk pertama kalinya memerlukan persetujuan di server. Layar utama menampilkan alamat server dengan status <strong>Tidak disetujui</strong> sambil menunggu.</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="Perangkat manajemen menunggu persetujuan" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>Kontrol server tetap tersembunyi dan tombol restart server web dinonaktifkan hingga persetujuan dan koneksi berhasil.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>Setujui aplikasi di perangkat server</h3>
+<p>Pada perangkat server, buka <strong>Persetujuan Perangkat</strong> di mLinkServer dan periksa daftar <strong>Menunggu persetujuan</strong>. Verifikasi akun administrator dan nama aplikasi manajemen, lalu tekan <strong>Menyetujui</strong>. Lakukan langkah ini pada perangkat server.</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="Perangkat server menyetujui aplikasi manajemen" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>Contoh ini menyetujui Telepon jarak jauh untuk akun admin. Akun pengguna biasa tidak dapat terhubung untuk manajemen server jarak jauh.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>Segarkan dan kelola server</h3>
+<p>Kembali ke perangkat manajemen dan tekan <strong>Segarkan</strong> di layar utama. Status di samping alamat server berubah menjadi <strong>Terhubung</strong>, dan aplikasi memuat pengaturan dan tautan server saat ini. Anda tidak perlu memasukkan kata sandi lagi setelah disetujui.</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="Layar manajemen server jarak jauh yang terhubung" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>Mulai atau hentikan SFTP, konfigurasikan SOCKS5, edit tautan, dan kelola persetujuan perangkat, IP yang diblokir, pengguna, dan koneksi aplikasi eksternal di server.</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>Setelah terhubung</h2>
+<ul class="feature-list">
+<li><strong>Segarkan</strong> memeriksa status koneksi dan persetujuan serta memuat ulang informasi server. <strong>Mulai ulang server web</strong> memulai ulang server web jarak jauh. Mulai ulang tidak tersedia saat sambungan terputus.</li>
+<li>Untuk <strong>Terputus</strong>, periksa apakah layanan web server berjalan dan verifikasi alamat, port, jaringan, dan penerusan portnya. Jika server dihentikan, jalankan di perangkat server terlebih dahulu.</li>
+<li>Untuk kesalahan sertifikat <strong>HTTPS</strong>, gunakan pemeriksaan sertifikat di Pengaturan untuk meninjau alamat server dan sertifikat sebelum memutuskan apakah akan memercayainya.</li>
+<li>Mode jarak jauh menggunakan tautan dan pengaturan server yang terhubung. Tes tautan juga dijalankan di server dan mengembalikan hasilnya. Matikan tombol Manajemen jarak jauh untuk kembali ke mode lokal perangkat manajemen.</li>
+</ul></div>
+</section>
+<nav aria-label="Navigasi halaman" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Halaman sebelumnya</span><br/>Administrasi web</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Halaman selanjutnya</span><br/>Koneksi aplikasi eksternal</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

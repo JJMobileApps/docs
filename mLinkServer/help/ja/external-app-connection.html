@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><title>外部アプリの接続 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/external-app-connection.html" hreflang="en" rel="alternate"/>
+<link href="../ko/external-app-connection.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/external-app-connection.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/external-app-connection.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/external-app-connection.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/external-app-connection.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/external-app-connection.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/external-app-connection.html" hreflang="fr" rel="alternate"/>
+<link href="../de/external-app-connection.html" hreflang="de" rel="alternate"/>
+<link href="../ru/external-app-connection.html" hreflang="ru" rel="alternate"/>
+<link href="../id/external-app-connection.html" hreflang="id" rel="alternate"/>
+<link href="../hi/external-app-connection.html" hreflang="hi" rel="alternate"/>
+<meta content="外部アプリをリンク先として接続する" name="description"/></head><body><main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概要</a>
+<div class="languages"><label for="help-language">言語</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option selected="" value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>アプリからのリモート管理</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">概要</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow" data-help-id="external-example">mFileServer の例</div>
+<h1 data-help-id="external-title">外部アプリをリンク先として接続する</h1>
+<p class="screen-note" data-help-id="external-screens">スクリーンショットでは英語のインターフェイスとデモ データが使用されています。独自のサーバーのアドレス、ポート、アカウントを使用します。</p>
+<p class="lead" data-help-id="external-lead">次の5つの手順でmFileServerを接続し、mLinkServerで承認してから、稼働中のサーバーに接続するリンクを公開します。</p>
+<p data-help-id="external-difference"><strong>外部アプリ接続</strong>は、リンクに届いたリクエストを別のアプリのサーバーへ転送する機能です。<a href="./app-remote-management.html">アプリからのリモート管理</a>は、別の端末のmLinkServerからこのサーバーの設定を管理する機能です。目的に合ったガイドをご覧ください。</p>
+<div class="flow" data-help-id="external-summary"><a class="flow-item" href="#external-setup"><span class="flow-num">1</span><span>mFileServerの接続設定</span></a><a class="flow-item" href="#external-approve"><span class="flow-num">2</span><span>mLinkServerで承認</span></a><a class="flow-item" href="#external-status"><span class="flow-num">3</span><span>接続状態の確認</span></a><a class="flow-item" href="#external-target"><span class="flow-num">4</span><span>リンク先の選択</span></a><a class="flow-item" href="#external-save"><span class="flow-num">5</span><span>保存して接続を確認</span></a></div></section>
+<section class="section panel">
+<h2 data-help-id="external-before-title">始める前に</h2>
+<ul class="feature-list">
+<li data-help-id="external-before-web">mLinkServer で HTTP または HTTPS Web サーバーを起動します。外部アプリは承認リクエストをこのアドレスに送信します。</li>
+<li data-help-id="external-before-network">mFileServerからmLinkServerのアドレスとポートに接続できることを確認してください。別々の端末を使う場合は、mFileServer側の端末からアクセスできるアドレスを指定します。</li>
+<li data-help-id="external-before-target">mFileServer で公開するサーバーを起動します (WebDAV など)。アプリを承認してもサーバーは起動しません。</li></ul></section>
+<section class="section panel external-guide">
+<h2 data-help-id="external-steps-title">段階的なセットアップ</h2>
+<div class="steps">
+<article class="step" data-help-id="external-step-1" id="external-setup">
+<div class="step-num">1</div>
+<div class="step-content">
+<h3>mFileServerの接続設定</h3>
+<p data-help-id="external-setup-open">mFileServerの設定で<strong>mLinkServer Settings</strong>を開き、<strong>Enabled</strong>をオンにします。</p>
+<ul class="feature-list">
+<li data-help-id="external-setup-url"><strong>mLinkServer Server URL</strong>に、プロトコルとポートを含むmLinkServerのWebサーバーアドレスを入力します。例：<code>http://192.168.0.10:8080</code>。実際のサーバーのアドレスに置き換えてください。</li>
+<li data-help-id="external-setup-check"><strong>Check Connection</strong>を押します。承認リクエストが送信されると、英語の画面には<code>Approval request sent. Waiting for approval.</code>と表示されます。</li></ul>
+<figure class="screenshot"><a href="../img/app_img04.png" rel="noopener" target="_blank"><img alt="mFileServer は mLinkServer の承認を待っています" decoding="async" height="293" loading="lazy" src="../img/app_img04.png" width="353"/></a><figcaption data-help-id="external-setup-image-caption">アプリは承認を待っています。 mLinkServer デバイスで続行します。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-2" id="external-approve">
+<div class="step-num">2</div>
+<div class="step-content">
+<h3>mLinkServerで承認</h3>
+<p data-help-id="external-approve-open">mLinkServer側の端末で、メイン画面の<strong>外部アプリ接続</strong>を開き、<strong>承認待ち</strong>の一覧を確認します。</p>
+<ul class="feature-list">
+<li data-help-id="external-approve-rename"><strong>名前の変更</strong>で、<code>home-files</code>などの分かりやすい名前を付けます。この名前は手順4の接続先選択に表示されます。複数の端末には、それぞれ異なる名前を付けてください。</li>
+<li data-help-id="external-approve-verify">端末とIPアドレスを確認してから、<strong>承認する</strong>を押します。身に覚えのないリクエストは拒否してください。</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_3.png" rel="noopener" target="_blank"><img alt="mLinkServer で外部アプリのリクエストが保留中です" decoding="async" height="321" loading="lazy" src="../img/app_img04_3.png" width="361"/></a><figcaption data-help-id="external-approve-image-caption">承認する前に、要求元のデバイスを確認してください。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-3" id="external-status">
+<div class="step-num">3</div>
+<div class="step-content">
+<h3>接続状態の確認</h3>
+<p data-help-id="external-status-check">mFileServerに戻り、<strong>Check Connection</strong>をもう一度押すか、状態を更新します。英語の画面に<code>Approved. Tunnel connected.</code>と表示されれば、承認とトンネル接続は完了しています。</p>
+<p data-help-id="external-status-waiting">承認がまだ保留中の場合は、mLinkServer デバイス上のリクエストをチェックし、その Web サーバーがまだ実行中であることを確認してください。</p>
+<figure class="screenshot"><a href="../img/app_img04_4.png" rel="noopener" target="_blank"><img alt="mFileServer 承認され接続されたトンネルを報告します" decoding="async" height="289" loading="lazy" src="../img/app_img04_4.png" width="353"/></a><figcaption data-help-id="external-status-image-caption">リンクを作成する前に接続を確認してください。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-4" id="external-target">
+<div class="step-num">4</div>
+<div class="step-content">
+<h3>リンク先の選択</h3>
+<p data-help-id="external-target-open">mLinkServerで<strong>リンクを追加</strong>を開きます。<strong>接続先</strong>の<strong>接続タイプ</strong>で<strong>外部アプリ接続</strong>を選択します。</p>
+<ul class="feature-list">
+<li data-help-id="external-target-app"><strong>承認された外部アプリ</strong>で、手順2で付けた名前を選択します。次に、<strong>実行中のサーバー</strong>からリクエストの転送先サーバーを選びます。</li>
+<li data-help-id="external-target-missing">目的のサーバーが一覧にない場合は、mFileServerでそのサーバーを起動してから、一覧を更新するか接続を確認し直してください。</li>
+<li data-help-id="external-target-test"><strong>接続テスト</strong>を押して、選択したサーバーが応答するか確認します。</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_5.png" rel="noopener" target="_blank"><img alt="承認されたアプリと実行中のサーバーを選択するリンク ターゲット" decoding="async" height="310" loading="lazy" src="../img/app_img04_5.png" width="359"/></a><figcaption data-help-id="external-target-image-caption">この例では、実行中の WebDAV サーバーを選択します。公開するサーバーを選択します。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-5" id="external-save">
+<div class="step-num">5</div>
+<div class="step-content">
+<h3>保存して接続を確認</h3>
+<p data-help-id="external-save-fields">公開するドメインまたはパス、一致条件、利用を許可するユーザーを設定して保存します。各項目の説明は<a href="./add-link-screen.html">リンクの追加</a>をご覧ください。</p>
+<ul class="feature-list">
+<li data-help-id="external-save-unique">既存のリンクと重複しないリンク値を選択してください。選択したユーザーのアクセスの場合、このリンクを使用する権限をアカウントに付与します。</li>
+<li data-help-id="external-save-client">クライアントから保存したリンクを開きます。必要に応じてログインと端末の承認を完了し、接続先サーバーが応答することを確認します。</li>
+<li data-help-id="external-save-running">mLinkServer、外部アプリとの接続、接続先サーバーを稼働させておく必要があります。承認済みでも、接続が切れたり接続先サーバーが停止したりすると、リンクを利用できません。</li></ul></div></article></div></section>
+<section class="note">
+<h2 data-help-id="external-trouble-title">トラブルシューティング</h2>
+<ul class="feature-list">
+<li data-help-id="external-trouble-request"><strong>承認リクエストが表示されない場合。</strong> mLinkServerのWebサーバーの起動状態、URL、ポートを確認し、mFileServer側の端末からそのアドレスに接続できるか確認してください。</li>
+<li data-help-id="external-trouble-tunnel"><strong>承認済みなのに接続されない場合。</strong> mFileServerで<strong>Check Connection</strong>をもう一度押し、mLinkServerの承認済みアプリ一覧に対象のアプリが残っていることを確認してください。</li>
+<li data-help-id="external-trouble-server"><strong>実行中のサーバーがリストされていません。</strong> mFileServer で必要なサーバーを起動し、リストを更新するか、接続を再度確認してください。</li></ul></section>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>アプリからのリモート管理</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">概要</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main></body></html>

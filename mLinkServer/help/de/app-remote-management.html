@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Fernverwaltung per App — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="Leitfaden zur Remote-App-Verwaltung" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Übersicht</a>
+<div class="languages"><label for="help-language">Sprache</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option selected="" value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Seitennavigation" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Vorherige Seite</span><br/>Webverwaltung</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Nächste Seite</span><br/>Externe Apps verbinden</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>Leitfaden zur Remote-App-Verwaltung</h1>
+<p class="screen-note">Die Screenshots zeigen die englische Benutzeroberfläche mit Demonstrationsdaten. Folgen Sie den Menüpunkten und verwenden Sie Ihre eigene Serveradresse und Ihr eigenes Konto.</p>
+<p>Verwenden Sie mLinkServer auf einem anderen Gerät, um Ihren Server mit denselben vertrauten App-Bildschirmen zu verwalten. Verwalten Sie Links, SFTP, Benutzer und Gerätegenehmigungen aus der Ferne. Die bestehende Webadministrationsseite bleibt verfügbar.</p>
+<div class="guide-links"><a href="#remote-app-steps">Richten Sie die Remote-App-Verwaltung ein</a><a href="./web-admin-screen.html">Leitfaden für Webadministratoren</a></div>
+<div class="prerequisites">
+<h3>Bereiten Sie zuerst das Servergerät vor</h3>
+<p>Das <strong>Servergerät</strong> führt Ihre Links aus; Das <strong>-Verwaltungsgerät</strong> ist das andere Gerät, mit dem Sie es steuern. Starten Sie den Webserver in mLinkServer auf dem Servergerät und prüfen Sie, ob Ihr Konto über <strong>Administratorrechte</strong> in der Benutzerverwaltung verfügt. Installieren Sie mLinkServer auf dem Verwaltungsgerät und stellen Sie sicher, dass es die Webadresse und den Port des Servers erreichen kann. Für die Remote-App-Verwaltung reicht es nicht aus, nur SFTP auszuführen.</p>
+<p>Für die Remote-App-Verwaltung muss <strong>Premium auf dem Servergerät</strong> aktiv sein.</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>Aktivieren Sie die Fernverwaltung in den Einstellungen</h3>
+<p>Öffnen Sie auf dem Verwaltungsgerät das Menü → <strong>Einstellungen</strong> und aktivieren Sie <strong>Fernverwaltung</strong>. Geben Sie die Serveradresse, den Administrator-Benutzernamen, das Passwort und den Namen der Verwaltungs-App ein. Wählen Sie einen App-Namen, der dieses Gerät auf dem Server identifiziert.</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="Verbindungseinstellungen für die Fernverwaltung" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>Verwenden Sie die Webserveradresse ohne linkspezifischen Pfad. Beispiel: <code>https://link.example.com:17000</code>. Die IP-Adresse und das Konto im Screenshot sind Demonstrationsdaten.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>Speichern und verbinden, um die Genehmigung anzufordern</h3>
+<p>Drücken Sie <strong>Speichern und verbinden</strong>. Eine Verwaltungs-App, die sich zum ersten Mal verbindet, muss auf dem Server genehmigt werden. Während Sie warten, wird auf dem Hauptbildschirm die Serveradresse mit dem Status <strong>Nicht genehmigt</strong> angezeigt.</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="Verwaltungsgerät wartet auf Genehmigung" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>Serversteuerelemente bleiben ausgeblendet und die Schaltfläche zum Neustart des Webservers ist deaktiviert, bis die Genehmigung und Verbindung erfolgreich ist.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>Genehmigen Sie die App auf dem Servergerät</h3>
+<p>Öffnen Sie auf dem Servergerät <strong>Gerätefreigabe</strong> in mLinkServer und überprüfen Sie die Liste <strong>Ausstehend</strong>. Überprüfen Sie das Administratorkonto und den Namen der Verwaltungs-App und drücken Sie dann <strong>Genehmigen</strong>. Führen Sie diesen Schritt auf dem Servergerät aus.</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="Servergerät, das die Verwaltungs-App genehmigt" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>In diesem Beispiel wird das Remote-Telefon für das Administratorkonto genehmigt. Ein reguläres Benutzerkonto kann keine Verbindung zur Remote-Serververwaltung herstellen.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>Aktualisieren und verwalten Sie den Server</h3>
+<p>Kehren Sie zum Verwaltungsgerät zurück und drücken Sie auf dem Hauptbildschirm <strong>Aktualisieren</strong>. Der Status neben der Serveradresse ändert sich in <strong>Verbunden</strong> und die App lädt aktuelle Servereinstellungen und Links. Sie müssen das Passwort nach der Genehmigung nicht erneut eingeben.</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="Bildschirm zur Verwaltung des verbundenen Remote-Servers" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>Starten oder stoppen Sie SFTP, konfigurieren Sie SOCKS5, bearbeiten Sie Links und verwalten Sie Gerätegenehmigungen, blockierte IPs, Benutzer und externe App-Verbindungen auf dem Server.</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>Nach dem Anschließen</h2>
+<ul class="feature-list">
+<li><strong>Aktualisieren</strong> prüft den Verbindungs- und Genehmigungsstatus und lädt Serverinformationen neu. <strong>Starten Sie den Webserver neu</strong> startet den Remote-Webserver neu. Bei getrennter Verbindung ist ein Neustart nicht möglich.</li>
+<li>Überprüfen Sie für <strong>Nicht verbunden</strong>, ob der Server-Webdienst ausgeführt wird, und überprüfen Sie seine Adresse, seinen Port, sein Netzwerk und seine Portweiterleitung. Wenn der Server gestoppt ist, starten Sie ihn zuerst auf dem Servergerät.</li>
+<li>Verwenden Sie bei einem <strong>HTTPS-Zertifikatfehler</strong> die Zertifikatsprüfung in den Einstellungen, um die Serveradresse und das Zertifikat zu überprüfen, bevor Sie entscheiden, ob Sie ihm vertrauen.</li>
+<li>Der Remote-Modus nutzt die Links und Einstellungen des verbundenen Servers. Auch Linktests laufen auf dem Server und liefern ihre Ergebnisse zurück. Schalten Sie den Schalter „Fernverwaltung“ aus, um zum lokalen Modus des Verwaltungsgeräts zurückzukehren.</li>
+</ul></div>
+</section>
+<nav aria-label="Seitennavigation" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Vorherige Seite</span><br/>Webverwaltung</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Nächste Seite</span><br/>Externe Apps verbinden</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

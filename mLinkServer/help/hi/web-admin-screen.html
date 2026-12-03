@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>वेब प्रबंधन — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/web-admin-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/web-admin-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/web-admin-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/web-admin-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/web-admin-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/web-admin-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/web-admin-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/web-admin-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/web-admin-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/web-admin-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/web-admin-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/web-admin-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="वेब प्रबंधन" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · परिचय</a>
+<div class="languages"><label for="help-language">भाषा</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option selected="" value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="पेज नेविगेशन" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">पिछला पृष्ठ</span><br/>लिंक जोड़ें</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">अगला पेज</span><br/>ऐप से दूरस्थ प्रबंधन</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero" id="web-admin-management">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>वेब प्रबंधन</h1>
+<p class="lead">/admin के बाद सर्वर पता खोलें, व्यवस्थापक खाते से साइन इन करें और सर्वर डिवाइस पर ब्राउज़र को स्वीकृत करें।</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/app_img03.png" rel="noopener" target="_blank"><img alt="mLinkServer वेब एडमिन पेज" decoding="async" height="2624" loading="lazy" src="../img/app_img03.png" width="1280"/></a>
+<figcaption>अंग्रेजी में उदाहरण वेब प्रशासन स्क्रीन। पते और खाते प्रदर्शन डेटा हैं।</figcaption></figure>
+<div class="detail-copy">
+<h2>स्क्रीन के नियंत्रण</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>किसी ब्राउज़र से कॉन्फ़िगर करें</h3>
+<p>आप वेब ब्राउज़र में एडमिन पेज खोल सकते हैं और सर्वर सेटिंग्स, लिंक नियम प्रबंधित कर सकते हैं।
+                            सीधे Android ऐप स्क्रीन का उपयोग किए बिना उपयोगकर्ता खाते और बाहरी ऐप कनेक्शन।</p>
+<ul class="feature-list">
+<li><code>/admin</code> के बाद सर्वर पते का उपयोग करके व्यवस्थापक पृष्ठ खोलें।</li>
+<li>लिंक जोड़ने, लिंक नियमों की समीक्षा करने और बड़ी स्क्रीन से उपयोगकर्ताओं को प्रबंधित करने के लिए इसका उपयोग करें।</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>केवल स्वीकृत ब्राउज़र</h3>
+<p>वेब एडमिन पेज केवल स्वीकृत ब्राउज़र सत्र से ही खोला जा सकता है।
+                            किसी ब्राउज़र को व्यवस्थापक पृष्ठ तक पहुंचने की अनुमति देने से पहले उसे अनुमोदन प्रवाह से गुजरना होगा।</p>
+<ul class="feature-list">
+<li>भले ही सर्वर नेटवर्क पर पहुंच योग्य हो, एक अस्वीकृत ब्राउज़र सीधे व्यवस्थापक पृष्ठ में प्रवेश नहीं कर सकता है।</li>
+<li>अनुमोदन प्रबंधन पृष्ठ को अप्रत्याशित पहुंच प्रयासों से बचाने में मदद करता है।</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>सभी अनुमति मोड में अभी भी अनुमोदन आवश्यक है</h3>
+<p>सर्वर एक्सेस मोड को <strong>सभी को अनुमति दें</strong> पर सेट करने से एडमिन पेज अनुमोदन प्रक्रिया नहीं छूटती।
+                            व्यवस्थापक पृष्ठ को हमेशा अपने स्वयं के ब्राउज़र अनुमोदन चरण की आवश्यकता होती है।</p>
+<ul class="feature-list">
+<li><strong>सभी को अनुमति दें</strong> सामान्य लिंक एक्सेस के लिए प्रतिबंध हटाता है।</li>
+<li>एडमिन पेज अलग से सुरक्षित रहता है क्योंकि यह सर्वर कॉन्फ़िगरेशन को नियंत्रित करता है।</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>आप क्या प्रबंधित कर सकते हैं</h3>
+<p>वेब एडमिन पेज ऐप में दिखाए गए उन्हीं प्रमुख प्रबंधन क्षेत्रों तक पहुंच प्रदान करता है:
+                            सर्वर प्रबंधन, लिंक सूची, उपयोगकर्ता प्रबंधन और बाहरी ऐप कनेक्शन स्थिति।</p>
+<ul class="feature-list">
+<li>वर्तमान लिंक की समीक्षा करें और नये लिंक जोड़ें।</li>
+<li>सक्षम उपयोगकर्ताओं की जाँच करें और एक्सेस सेटिंग्स अपडेट करें।</li>
+<li>अनुमोदित बाहरी ऐप कनेक्शन की निगरानी करें।</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>अनुशंसित उपयोग</h2>
+<ul class="feature-list">
+<li>सर्वर शुरू करने और ब्राउज़र को स्वीकृत करने के लिए पहले मोबाइल ऐप का उपयोग करें।</li>
+<li>जब आप बार-बार नियम और उपयोगकर्ता परिवर्तन के लिए बड़ी स्क्रीन चाहते हैं तो वेब एडमिन पेज का उपयोग करें।</li>
+<li>जब आप साझा या अस्थायी एक्सेस सत्र समाप्त कर लें तो ब्राउज़र व्यवस्थापक पृष्ठ से साइन आउट करें।</li>
+</ul>
+</section>
+<section class="note">
+<h2>सुरक्षा नोट</h2>
+<p>एडमिन पेज सामान्य लिंक एक्सेस की तुलना में अधिक संवेदनशील है क्योंकि यह सर्वर व्यवहार को बदल सकता है।
+                जब भी आप व्यापक नेटवर्क पर सर्वर साझा करें तो ब्राउज़र अनुमोदन सक्षम रखें और स्वीकृत डिवाइस या ब्राउज़र की समीक्षा करें।</p>
+</section>
+<nav aria-label="पेज नेविगेशन" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">पिछला पृष्ठ</span><br/>लिंक जोड़ें</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">अगला पेज</span><br/>ऐप से दूरस्थ प्रबंधन</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

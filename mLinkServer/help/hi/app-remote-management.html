@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>ऐप से दूरस्थ प्रबंधन — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="रिमोट ऐप प्रबंधन गाइड" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · परिचय</a>
+<div class="languages"><label for="help-language">भाषा</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option selected="" value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="पेज नेविगेशन" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">पिछला पृष्ठ</span><br/>वेब प्रबंधन</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">अगला पेज</span><br/>बाहरी ऐप का कनेक्शन</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>रिमोट ऐप प्रबंधन गाइड</h1>
+<p class="screen-note">स्क्रीनशॉट प्रदर्शन डेटा के साथ अंग्रेजी इंटरफ़ेस दिखाते हैं। मेनू स्थानों का पालन करें और अपने स्वयं के सर्वर पते और खाते का उपयोग करें।</p>
+<p>उसी परिचित ऐप स्क्रीन के साथ अपने सर्वर को प्रबंधित करने के लिए किसी अन्य डिवाइस पर mLinkServer का उपयोग करें। लिंक, SFTP, उपयोगकर्ताओं और डिवाइस अनुमोदन को दूरस्थ रूप से प्रबंधित करें। मौजूदा वेब एडमिन पेज उपलब्ध रहता है।</p>
+<div class="guide-links"><a href="#remote-app-steps">रिमोट ऐप प्रबंधन सेट करें</a><a href="./web-admin-screen.html">वेब व्यवस्थापक मार्गदर्शिका</a></div>
+<div class="prerequisites">
+<h3>पहले सर्वर डिवाइस तैयार करें</h3>
+<p><strong>सर्वर डिवाइस</strong> आपके लिंक चलाता है; <strong> प्रबंधन डिवाइस</strong> वह अन्य डिवाइस है जिसका उपयोग आप इसे नियंत्रित करने के लिए करते हैं। सर्वर डिवाइस पर mLinkServer में वेब सर्वर प्रारंभ करें और जांचें कि आपके खाते में उपयोगकर्ता प्रबंधन में <strong>administrator विशेषाधिकार </strong> हैं। प्रबंधन डिवाइस पर mLinkServer स्थापित करें और सुनिश्चित करें कि यह सर्वर वेब पते और पोर्ट तक पहुंच सकता है। रिमोट ऐप प्रबंधन के लिए केवल SFTP चलाना पर्याप्त नहीं है।</p>
+<p>रिमोट ऐप प्रबंधन के लिए <strong>Premium को सर्वर डिवाइस</strong> पर सक्रिय होना आवश्यक है।</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>सेटिंग्स में दूरस्थ प्रबंधन सक्षम करें</h3>
+<p>प्रबंधन डिवाइस पर, मेनू → <strong>सेटिंग्स</strong> खोलें और <strong>दूरस्थ प्रबंधन</strong> सक्षम करें। सर्वर पता, व्यवस्थापक उपयोगकर्ता नाम, पासवर्ड और प्रबंधन ऐप नाम दर्ज करें। एक ऐप नाम चुनें जो सर्वर पर इस डिवाइस की पहचान करता हो।</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="दूरस्थ प्रबंधन कनेक्शन सेटिंग्स" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>लिंक-विशिष्ट पथ के बिना वेब सर्वर पते का उपयोग करें। उदाहरण: <code>https://link.example.com:17000</code>. स्क्रीनशॉट में IP पता और खाता प्रदर्शन डेटा है।</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>अनुमोदन का अनुरोध करने के लिए सहेजें और कनेक्ट करें</h3>
+<p><strong>सहेजें और कनेक्ट करें</strong>। पहली बार कनेक्ट होने वाले प्रबंधन ऐप को सर्वर पर अनुमोदन की आवश्यकता होती है। आपके प्रतीक्षा करते समय मुख्य स्क्रीन <strong>अस्वीकृत</strong> स्थिति के साथ सर्वर पता दिखाती है।</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="प्रबंधन उपकरण अनुमोदन की प्रतीक्षा कर रहा है" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>सर्वर नियंत्रण छिपे रहते हैं और अनुमोदन और कनेक्शन सफल होने तक वेब सर्वर पुनरारंभ बटन अक्षम रहता है।</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>सर्वर डिवाइस पर ऐप को मंजूरी दें</h3>
+<p>सर्वर डिवाइस पर, mLinkServer में <strong>डिवाइस की मंज़ूरी</strong> खोलें और <strong>मंज़ूरी की प्रतीक्षा</strong> सूची जांचें। व्यवस्थापक खाता और प्रबंधन ऐप नाम सत्यापित करें, फिर <strong>स्वीकृत करें</strong> दबाएँ। यह चरण सर्वर डिवाइस पर निष्पादित करें.</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="सर्वर डिवाइस प्रबंधन ऐप को मंजूरी दे रहा है" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>यह उदाहरण व्यवस्थापक खाते के लिए रिमोट फ़ोन को मंजूरी देता है। एक नियमित उपयोगकर्ता खाता दूरस्थ सर्वर प्रबंधन के लिए कनेक्ट नहीं हो सकता है।</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>सर्वर को ताज़ा करें और प्रबंधित करें</h3>
+<p>प्रबंधन डिवाइस पर लौटें और मुख्य स्क्रीन पर <strong>ताज़ा करें</strong> दबाएँ। सर्वर पते के पास की स्थिति <strong>जुड़ा हुआ</strong> में बदल जाती है, और ऐप वर्तमान सर्वर सेटिंग्स और लिंक को लोड करता है। अनुमोदन के बाद आपको दोबारा पासवर्ड दर्ज करने की आवश्यकता नहीं है।</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="कनेक्टेड रिमोट सर्वर प्रबंधन स्क्रीन" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>SFTP को प्रारंभ या बंद करें, SOCKS5 को कॉन्फ़िगर करें, लिंक संपादित करें, और सर्वर पर डिवाइस अनुमोदन, अवरुद्ध आईपी, उपयोगकर्ता और बाहरी ऐप कनेक्शन प्रबंधित करें।</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>कनेक्ट करने के बाद</h2>
+<ul class="feature-list">
+<li><strong>ताज़ा करें</strong> कनेक्शन और अनुमोदन स्थिति की जांच करता है और सर्वर जानकारी को पुनः लोड करता है। <strong>वेब सर्वर पुनः प्रारंभ करें</strong> दूरस्थ वेब सर्वर को पुनरारंभ करता है। डिस्कनेक्ट होने पर पुनः प्रारंभ अनुपलब्ध है.</li>
+<li><strong>विच्छेदित</strong> के लिए, जांचें कि सर्वर वेब सेवा चल रही है और उसका पता, पोर्ट, नेटवर्क और पोर्ट फ़ॉरवर्डिंग सत्यापित करें। यदि सर्वर बंद हो गया है, तो पहले इसे सर्वर डिवाइस पर प्रारंभ करें।</li>
+<li><strong>HTTPS प्रमाणपत्र त्रुटि</strong> के लिए, इस पर भरोसा करना है या नहीं, यह तय करने से पहले सर्वर पते और प्रमाणपत्र की समीक्षा करने के लिए सेटिंग्स में प्रमाणपत्र जांच का उपयोग करें।</li>
+<li>रिमोट मोड कनेक्टेड सर्वर के लिंक और सेटिंग्स का उपयोग करता है। लिंक परीक्षण भी सर्वर पर चलते हैं और अपने परिणाम लौटाते हैं। प्रबंधन डिवाइस के स्थानीय मोड पर लौटने के लिए रिमोट प्रबंधन टॉगल को बंद करें।</li>
+</ul></div>
+</section>
+<nav aria-label="पेज नेविगेशन" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">पिछला पृष्ठ</span><br/>वेब प्रबंधन</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">अगला पेज</span><br/>बाहरी ऐप का कनेक्शन</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

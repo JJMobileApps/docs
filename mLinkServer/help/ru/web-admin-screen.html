@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Веб-управление — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/web-admin-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/web-admin-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/web-admin-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/web-admin-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/web-admin-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/web-admin-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/web-admin-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/web-admin-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/web-admin-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/web-admin-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/web-admin-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/web-admin-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Веб-управление" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Обзор</a>
+<div class="languages"><label for="help-language">Язык</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option selected="" value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Навигация по страницам" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Предыдущая страница</span><br/>Добавление ссылки</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Удалённое управление через приложение</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero" id="web-admin-management">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Веб-управление</h1>
+<p class="lead">Откройте адрес сервера, а затем /admin, войдите в систему с учетной записью администратора и подтвердите браузер на серверном устройстве.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/app_img03.png" rel="noopener" target="_blank"><img alt="Страница веб-администратора mLinkServer" decoding="async" height="2624" loading="lazy" src="../img/app_img03.png" width="1280"/></a>
+<figcaption>Пример экрана веб-администрирования на английском языке. Адреса и учетная запись являются демонстрационными данными.</figcaption></figure>
+<div class="detail-copy">
+<h2>Элементы управления</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>Настройка из браузера</h3>
+<p>Вы можете открыть страницу администратора в веб-браузере и управлять настройками сервера, правилами ссылок,
+                            учетные записи пользователей и подключения к внешним приложениям без прямого использования экрана приложения Android.</p>
+<ul class="feature-list">
+<li>Откройте страницу администратора, используя адрес сервера, за которым следует <code>/admin</code>.</li>
+<li>Используйте его для добавления ссылок, просмотра правил ссылок и управления пользователями с большого экрана.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Только одобренные браузеры</h3>
+<p>Страницу веб-администрирования можно открыть только из одобренного сеанса браузера.
+                            Браузер должен пройти процедуру утверждения, прежде чем ему будет разрешено попасть на страницу администратора.</p>
+<ul class="feature-list">
+<li>Даже если сервер доступен в сети, несанкционированный браузер не сможет напрямую войти на страницу администратора.</li>
+<li>Утверждение помогает защитить страницу управления от неожиданных попыток доступа.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>В режиме «Разрешить все» по-прежнему требуется одобрение</h3>
+<p>Установка режима доступа к серверу на <strong>Разрешить все</strong> не пропускает процесс утверждения страницы администратора.
+                            Страница администратора всегда требует отдельного этапа одобрения браузера.</p>
+<ul class="feature-list">
+<li><strong>Разрешить все</strong> удаляет ограничения для обычного доступа по ссылке.</li>
+<li>Страница администратора остается защищенной отдельно, поскольку она контролирует конфигурацию сервера.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Чем вы можете управлять</h3>
+<p>Страница веб-администрирования предоставляет доступ к тем же основным областям управления, что и в приложении:
+                            управление сервером, список ссылок, управление пользователями и состояние подключения внешнего приложения.</p>
+<ul class="feature-list">
+<li>Просмотрите текущие ссылки и добавьте новые.</li>
+<li>Проверьте включенных пользователей и обновите настройки доступа.</li>
+<li>Отслеживайте одобренные подключения внешних приложений.</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>Рекомендуемое использование</h2>
+<ul class="feature-list">
+<li>Сначала используйте мобильное приложение, чтобы запустить сервер и утвердить браузер.</li>
+<li>Используйте страницу веб-администратора, если вам нужен экран большего размера для повторных изменений правил и пользователей.</li>
+<li>Выйдите из страницы администрирования браузера после завершения сеансов общего или временного доступа.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Примечание по безопасности</h2>
+<p>Страница администратора более чувствительна, чем обычный доступ по ссылке, поскольку она может изменить поведение сервера.
+                Включите одобрение браузера и проверяйте одобренные устройства или браузеры всякий раз, когда вы используете сервер в более широкой сети.</p>
+</section>
+<nav aria-label="Навигация по страницам" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Предыдущая страница</span><br/>Добавление ссылки</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Удалённое управление через приложение</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

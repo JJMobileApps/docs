@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>アプリからのリモート管理 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="リモートアプリ管理ガイド" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概要</a>
+<div class="languages"><label for="help-language">言語</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option selected="" value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>Web管理</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">次のページ</span><br/>外部アプリの接続</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>リモートアプリ管理ガイド</h1>
+<p class="screen-note">スクリーンショットは、デモンストレーション データを含む英語のインターフェイスを示しています。メニューの場所に従って、独自のサーバー アドレスとアカウントを使用してください。</p>
+<p>別のデバイスで mLinkServer を使用すると、使い慣れた同じアプリ画面でサーバーを管理できます。リンク、SFTP、ユーザー、デバイスの承認をリモートで管理します。既存の Web 管理ページは引き続き利用できます。</p>
+<div class="guide-links"><a href="#remote-app-steps">リモートアプリ管理を設定する</a><a href="./web-admin-screen.html">ウェブ管理者ガイド</a></div>
+<div class="prerequisites">
+<h3>最初にサーバーデバイスを準備します</h3>
+<p><strong>サーバーデバイス</strong>がリンクを実行します。 <strong>管理デバイス</strong>は、それを制御するために使用するもう1つのデバイスです。サーバー デバイス上の mLinkServer で Web サーバーを起動し、アカウントにユーザー管理の <strong> 管理者権限 </strong> があることを確認します。 mLinkServer を管理デバイスにインストールし、サーバーの Web アドレスとポートに到達できることを確認します。 SFTP のみを実行するだけでは、リモート アプリ管理には十分ではありません。</p>
+<p>リモート アプリ管理では、<strong>Premium がサーバー デバイス </strong> でアクティブになっている必要があります。</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>設定でリモート管理を有効にする</h3>
+<p>管理デバイスで、メニュー → <strong>設定</strong>を開き、<strong>リモート管理</strong>を有効にします。サーバーアドレス、管理者のユーザー名、パスワード、管理アプリ名を入力します。サーバー上でこのデバイスを識別するアプリ名を選択します。</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="リモート管理接続設定" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>リンク固有のパスを指定せずに Web サーバー アドレスを使用します。例: <code>https://link.example.com:17000</code>。スクリーンショット内の IP アドレスとアカウントはデモ データです。</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>保存して接続して承認をリクエストする</h3>
+<p><strong>保存して接続する</strong>に接続します。管理アプリが初めて接続する場合は、サーバーでの承認が必要です。待機している間、メイン画面には <strong>未承認</strong> ステータスのサーバー アドレスが表示されます。</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="承認待ちの管理デバイス" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>承認と接続が成功するまで、サーバー コントロールは非表示のままになり、Web サーバーの再起動ボタンは無効になります。</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>サーバーデバイス上のアプリを承認する</h3>
+<p>サーバーデバイスで、mLinkServer の <strong>デバイスの承認</strong> を開き、<strong>承認待ち</strong> リストを確認します。管理者アカウントと管理アプリ名を確認し、<strong>承認する</strong> を押します。この手順はサーバーデバイスで実行します。</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="管理アプリを承認するサーバーデバイス" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>この例では、管理者アカウントのリモート電話を承認します。通常のユーザー アカウントは、リモート サーバー管理のために接続できません。</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>サーバーを更新して管理する</h3>
+<p>管理デバイスに戻り、メイン画面で <strong>リフレッシュ</strong> を押します。サーバー アドレスの横のステータスが <strong>接続済み</strong> に変わり、アプリは現在のサーバー設定とリンクを読み込みます。承認後は再度パスワードを入力する必要はありません。</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="接続済みリモートサーバー管理画面" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>SFTP の開始または停止、SOCKS5 の構成、リンクの編集、デバイスの承認、ブロックされた IP、ユーザー、サーバー上の外部アプリ接続の管理を行います。</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>接続後</h2>
+<ul class="feature-list">
+<li><strong>リフレッシュ</strong> は、接続と承認ステータスを確認し、サーバー情報をリロードします。 <strong>Webサーバーを再起動します</strong> はリモート Web サーバーを再起動します。切断中は再起動できません。</li>
+<li><strong>切断されました</strong> の場合は、サーバー Web サービスが実行されていることを確認し、そのアドレス、ポート、ネットワーク、およびポート転送を確認します。サーバーが停止している場合は、まずサーバーデバイス上でサーバーを起動します。</li>
+<li>のために <strong>HTTPS 証明書エラー</strong>、信頼するかどうかを決定する前に、設定の証明書チェックを使用してサーバー アドレスと証明書を確認します。</li>
+<li>リモート モードでは、接続されたサーバーのリンクと設定が使用されます。リンク テストもサーバー上で実行され、結果が返されます。リモート管理トグルをオフにして、管理デバイスのローカル モードに戻ります。</li>
+</ul></div>
+</section>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>Web管理</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">次のページ</span><br/>外部アプリの接続</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

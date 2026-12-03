@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Обзор — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="Справка mLinkServer" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Обзор</a>
+<div class="languages"><label for="help-language">Язык</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option selected="" value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Навигация по страницам" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Обзор</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Главный экран</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>Справка mLinkServer</h1>
+<p class="lead">mLinkServer позволяет вам запустить собственную личную ссылку и получить доступ к серверу непосредственно с вашего устройства Android.</p>
+<p>Используйте mLinkServer для создания маршрутов HTTP, HTTPS и SFTP и управления ими, контроля доступа пользователей и подключения одобренных устройств через простой мобильный интерфейс.
+                Он предназначен для пользователей, которым нужен гибкий автономный доступ, не полагаясь на отдельный облачный сервер.</p>
+<div class="support-note"><strong>Подключаемое внешнее приложение: </strong> mFileServer</div>
+</section>
+<section class="section panel">
+<h2>Темы помощи</h2>
+<p>Выберите тему, чтобы напрямую открыть руководство по ней.</p>
+<div aria-label="Темы помощи" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>Главный экран</strong>
+<p>Узнайте о запуске сервера, режимах доступа и главном меню управления.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>Добавление ссылки</strong>
+<p>Установите целевой сервер, правило связи и разрешенных пользователей.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>Веб-управление</strong>
+<p>Управляйте сервером и ссылками из браузера.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>Удалённое управление через приложение</strong>
+<p>Настройте и подтвердите mLinkServer на другом устройстве для управления своим сервером.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html"><span class="guide-number">5</span>
+<div class="guide-copy"><strong>Подключение внешних приложений</strong>
+<p>Настройте mFileServer, подтвердите соединение, выберите работающий сервер, сохраните и протестируйте ссылку.</p></div><span class="guide-arrow">→</span></a></div>
+</section>
+<section class="section panel">
+<h2>Подключитесь к нужному серверу по одному адресу</h2>
+<p>mLinkServer не предоставляет напрямую веб-сайт или файлы.
+                Он действует как адресный справочник, который соединяет запросы с другим уже работающим сервером.</p>
+<p>Например, если фактический адрес вашего файлового сервера — <code>192.168.0.20:8080</code>,
+                вам не нужно каждый раз запоминать этот адрес и порт. После регистрации ссылки в mLinkServer,
+                вы можете подключиться по выбранному вами адресу, например <code>https://my-link.example/files</code>.</p>
+<p>Запросы, поступающие на <code>/files</code>, пересылаются mLinkServer на настроенный файловый сервер.
+                Вы можете разделить серверы по пути в одном домене или подключиться к разным серверам с помощью поддоменов, таких как
+                <code>photos.example.com</code> и <code>drive.example.com</code>.</p>
+<p><strong>Для подключения из-за пределов домашней или офисной сети </strong> настройте переадресацию портов на маршрутизаторе.
+                к порту, где mLinkServer работает на устройстве Android. Переадресация портов обычно не требуется, если
+                подключение из той же Wi-Fi или локальной сети.</p>
+</section>
+<section class="section panel">
+<h2>Как работает поток подключения</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>Клиент</b><span>Запросить домен или путь</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>Сопоставьте ссылку с ее целью</span></div>
+<div class="flow-item"><b>Целевой сервер</b><span>Прямое подключение или одобренное внешнее приложение</span></div></div>
+<p>Для доступа извне вашей сети укажите домену свой публичный адрес и настройте маршрутизатор на пересылку запросов на веб-порт mLinkServer. HTTPS также требует сертификат, действительный для этого домена.</p></div>
+</section>
+<section class="section panel">
+<h2>Ключевые особенности</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>Запустите доступ к серверу HTTP, HTTPS и SFTP со своего устройства.</li>
+<li>Создавайте ссылки, используя предпочитаемый вами домен или путь, а не полагайтесь только на адрес и порт IP.</li>
+<li>Создавайте и управляйте несколькими правилами маршрутизации ссылок.</li>
+<li>Управляйте доступом с помощью пользователей, входа в систему и утверждения устройства.</li>
+<li>Управляйте одобренными устройствами и заблокированными адресами IP.</li>
+</ul>
+<ul class="feature-list">
+<li>Подключайтесь к mFileServer через соединения между приложениями, а не только через прямой доступ на основе IP.</li>
+<li>Используйте туннельные соединения для поддерживаемых удаленных целей.</li>
+<li>Просматривайте состояние сервера и управляйте настройками в одном месте.</li>
+<li>Восстановить поведение сервера после перезапуска, если оно включено.</li>
+<li>Обновите версию Premium до расширенных функций многопользовательской и многоканальной работы.</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>Премиум-функции</h2>
+<ul class="feature-list">
+<li>Включите режим «Требуется вход в систему».</li>
+<li>Включите режим входа + одобрения.</li>
+<li>Активируйте больше пользователей.</li>
+<li>Активируйте больше ссылок.</li>
+<li>Используйте расширенные параметры контроля доступа.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Примечание по безопасности</h2>
+<p>Предоставляя доступ за пределы вашей локальной сети, осторожно используйте вход в систему, одобрение и блокировку IP.
+                Прежде чем делиться ссылками с другими, проверьте настройки маршрутизатора, домена и переадресации портов.</p>
+</section>
+<nav aria-label="Навигация по страницам" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Обзор</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Главный экран</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>概述 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="mLinkServer 使用說明" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概述</a>
+<div class="languages"><label for="help-language">語言</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option selected="" value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="頁面導航" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>概述</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">下一頁</span><br/>主畫面</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>mLinkServer 使用說明</h1>
+<p class="lead">mLinkServer 可讓您直接從 Android 裝置執行您自己的個人連結和存取伺服器。</p>
+<p>使用 mLinkServer 建立和管理 HTTP、HTTPS 和 SFTP 路由、控制使用者存取並透過簡單的行動介面連接核准的裝置。
+                它專為需要靈活自託管存取而不依賴單獨雲端伺服器的使用者而設計。</p>
+<div class="support-note"><strong>可連接的外部應用程式：</strong> mFileServer</div>
+</section>
+<section class="section panel">
+<h2>幫助主題</h2>
+<p>選擇一個主題以直接開啟其指南。</p>
+<div aria-label="幫助主題" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>主畫面</strong>
+<p>了解有關啟動伺服器、存取模式和主管理選單的資訊。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>新增連結</strong>
+<p>設定目標伺服器、連結規則和允許的使用者。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>網頁管理</strong>
+<p>從瀏覽器管理伺服器和連結。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>應用程式遠端管理</strong>
+<p>在另一台裝置上設定並核准 mLinkServer 來管理您的伺服器。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html"><span class="guide-number">5</span>
+<div class="guide-copy"><strong>外部應用程式連線</strong>
+<p>配置 mFileServer，批准連接，選擇正在運行的伺服器，然後儲存並測試連結。</p></div><span class="guide-arrow">→</span></a></div>
+</section>
+<section class="section panel">
+<h2>使用一個位址連接到您想要的伺服器</h2>
+<p>mLinkServer 不直接提供網站或文件。
+                它充當地址指南，將請求連接到另一個已經運行的伺服器。</p>
+<p>例如，如果您的檔案伺服器的實際位址是 <code>192.168.0.20:8080</code>，
+                您不需要每次都記住該位址和通訊埠。在mLinkServer中註冊連結後，
+                您可以連接到您選擇的位址，例如 <code>https://my-link.example/files</code>。</p>
+<p>到達 <code>/files</code> 的請求由 mLinkServer 轉送到設定的檔案伺服器。
+                您可以在一個網域下按路徑分隔伺服器，或透過子網域連接到不同的伺服器，例如
+                <code>photos.example.com</code> 和 <code>drive.example.com</code>。</p>
+<p><strong> 若要從家庭或辦公室網路外部進行連接，</strong> 在路由器上設定通訊埠轉發
+                到 Android 設備上執行 mLinkServer 的通訊埠。一般情況下不需要通訊埠轉發
+                從同一 Wi-Fi 或本機網路連線。</p>
+</section>
+<section class="section panel">
+<h2>連接流程如何運作</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>客戶</b><span>請求域或路徑</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>將連結與其目標相匹配</span></div>
+<div class="flow-item"><b>目標伺服器</b><span>直接連接或認可的外部應用程式</span></div></div>
+<p>對於從網路外部的訪問，請將網域指向您的公共位址並配置路由器以將請求轉發到 mLinkServer Web 通訊埠。 HTTPS 還需要對該網域有效的憑證。</p></div>
+</section>
+<section class="section panel">
+<h2>主要特點</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>從您的裝置執行 HTTP、HTTPS 和 SFTP 伺服器存取。</li>
+<li>使用您的首選網域或路徑建立連結，而不是僅依賴 IP 位址和通訊埠。</li>
+<li>建立和管理多個連結路由規則。</li>
+<li>透過使用者、登入和裝置核准來控制存取。</li>
+<li>管理核准的設備和封鎖的 IP 位址。</li>
+</ul>
+<ul class="feature-list">
+<li>透過應用程式到應用程式的連接來連接到 mFileServer，而不僅僅是透過直接基於 IP 的存取。</li>
+<li>對支援的遠端目標使用基於隧道的連線。</li>
+<li>在一處查看伺服器狀態並管理設定。</li>
+<li>啟用後重新啟動後恢復伺服器行為。</li>
+<li>升級到高級版以獲得高級多使用者和多連結功能。</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>進階功能</h2>
+<ul class="feature-list">
+<li>啟用“需要登入”模式。</li>
+<li>啟用登入+核准模式。</li>
+<li>啟動更多使用者。</li>
+<li>啟動更多連結。</li>
+<li>使用進階存取控制選項。</li>
+</ul>
+</section>
+<section class="note">
+<h2>安全說明</h2>
+<p>當向本機網路外部公開存取權限時，請謹慎使用登入、核准和 IP 封鎖。
+                在與他人分享連結之前，請檢查您的路由器、網域和通訊埠轉送設定。</p>
+</section>
+<nav aria-label="頁面導航" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>概述</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">下一頁</span><br/>主畫面</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Descripción general — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="Ayuda de mLinkServer" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Descripción general</a>
+<div class="languages"><label for="help-language">Idioma</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option selected="" value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navegación de página" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Descripción general</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Página siguiente</span><br/>Pantalla principal</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>Ayuda de mLinkServer</h1>
+<p class="lead">mLinkServer le permite ejecutar su propio enlace personal y acceder al servidor directamente desde su dispositivo Android.</p>
+<p>Utilice mLinkServer para crear y administrar rutas HTTP, HTTPS y SFTP, controlar el acceso de los usuarios y conectar dispositivos aprobados a través de una sencilla interfaz móvil.
+                Está diseñado para usuarios que desean un acceso autohospedado flexible sin depender de un servidor en la nube independiente.</p>
+<div class="support-note"><strong>Aplicación externa conectable:</strong> mFileServer</div>
+</section>
+<section class="section panel">
+<h2>Temas de ayuda</h2>
+<p>Seleccione un tema para abrir su guía directamente.</p>
+<div aria-label="Temas de ayuda" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>Pantalla principal</strong>
+<p>Obtenga información sobre cómo iniciar el servidor, modos de acceso y los principales menús de administración.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>Añadir un enlace</strong>
+<p>Establezca el servidor de destino, la regla de enlace y los usuarios permitidos.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>Administración web</strong>
+<p>Gestionar el servidor y los enlaces desde un navegador.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>Administración remota desde la aplicación</strong>
+<p>Configure y apruebe mLinkServer en otro dispositivo para administrar su servidor.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html"><span class="guide-number">5</span>
+<div class="guide-copy"><strong>Conexión de aplicaciones externas</strong>
+<p>Configure mFileServer, apruebe la conexión, seleccione un servidor en ejecución y guarde y pruebe el enlace.</p></div><span class="guide-arrow">→</span></a></div>
+</section>
+<section class="section panel">
+<h2>Conéctese al servidor que desee con una dirección</h2>
+<p>mLinkServer no proporciona directamente un sitio web ni archivos.
+                Actúa como una guía de direcciones que conecta las solicitudes a otro servidor que ya se está ejecutando.</p>
+<p>Por ejemplo, si la dirección real de su servidor de archivos es <code>192.168.0.20:8080</code>,
+                no es necesario recordar esa dirección y puerto cada vez. Después de registrar un enlace en mLinkServer,
+                puede conectarse con una dirección que elija, como <code>https://my-link.example/files</code>.</p>
+<p>Las solicitudes que llegan a <code>/files</code> son reenviadas por mLinkServer al servidor de archivos configurado.
+                Puede separar los servidores por ruta en un dominio o conectarse a diferentes servidores con subdominios como
+                <code>photos.example.com</code> y <code>drive.example.com</code>.</p>
+<p><strong> Para conectarse desde fuera de la red de su hogar u oficina, </strong> configure el reenvío de puertos en su enrutador
+                al puerto donde se ejecuta mLinkServer en el dispositivo Android. El reenvío de puertos generalmente no es necesario cuando
+                conectándose desde la misma red Wi-Fi o local.</p>
+</section>
+<section class="section panel">
+<h2>Cómo funciona el flujo de conexión</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>Cliente</b><span>Solicitar un dominio o ruta</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>Haga coincidir un enlace con su objetivo</span></div>
+<div class="flow-item"><b>Servidor de destino</b><span>Conexión directa o aplicación externa aprobada</span></div></div>
+<p>Para acceder desde fuera de su red, apunte el dominio a su dirección pública y configure el enrutador para reenviar solicitudes al puerto web mLinkServer. HTTPS también requiere un certificado válido para ese dominio.</p></div>
+</section>
+<section class="section panel">
+<h2>Características clave</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>Ejecute el acceso al servidor HTTP, HTTPS y SFTP desde su dispositivo.</li>
+<li>Cree enlaces utilizando su dominio o ruta preferida en lugar de depender únicamente de una dirección y un puerto IP.</li>
+<li>Cree y administre múltiples reglas de enrutamiento de enlaces.</li>
+<li>Controle el acceso con usuarios, inicio de sesión y aprobación del dispositivo.</li>
+<li>Administre dispositivos aprobados y direcciones IP bloqueadas.</li>
+</ul>
+<ul class="feature-list">
+<li>Conéctese a mFileServer a través de conexiones de aplicación a aplicación, no solo mediante acceso directo basado en IP.</li>
+<li>Utilice conexiones basadas en túneles para objetivos remotos compatibles.</li>
+<li>Vea el estado del servidor y administre la configuración en un solo lugar.</li>
+<li>Restaura el comportamiento del servidor después de reiniciar cuando está habilitado.</li>
+<li>Actualice a Premium para disfrutar de funciones avanzadas multiusuario y multienlace.</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>Funciones premium</h2>
+<ul class="feature-list">
+<li>Habilite el modo de inicio de sesión requerido.</li>
+<li>Habilite el modo Inicio de sesión + Aprobación.</li>
+<li>Activa más usuarios.</li>
+<li>Activa más enlaces.</li>
+<li>Utilice opciones avanzadas de control de acceso.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Nota de seguridad</h2>
+<p>Al exponer el acceso fuera de su red local, utilice el inicio de sesión, la aprobación y el bloqueo de IP con cuidado.
+                Revise la configuración de su enrutador, dominio y reenvío de puertos antes de compartir enlaces con otras personas.</p>
+</section>
+<nav aria-label="Navegación de página" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Descripción general</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Página siguiente</span><br/>Pantalla principal</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

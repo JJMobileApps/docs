@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Présentation — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="Aide mLinkServer" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Présentation</a>
+<div class="languages"><label for="help-language">Langue</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option selected="" value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigation dans les pages" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Présentation</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Page suivante</span><br/>Écran principal</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>Aide mLinkServer</h1>
+<p class="lead">mLinkServer vous permet d'exécuter votre propre lien personnel et d'accéder au serveur directement à partir de votre appareil Android.</p>
+<p>Utilisez mLinkServer pour créer et gérer des itinéraires HTTP, HTTPS et SFTP, contrôler l'accès des utilisateurs et connecter des appareils approuvés via une interface mobile simple.
+                Il est conçu pour les utilisateurs qui souhaitent un accès auto-hébergé flexible sans recourir à un serveur cloud distinct.</p>
+<div class="support-note"><strong>Application externe connectable :</strong> mFileServer</div>
+</section>
+<section class="section panel">
+<h2>Rubriques d'aide</h2>
+<p>Sélectionnez un sujet pour ouvrir directement son guide.</p>
+<div aria-label="Rubriques d'aide" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>Écran principal</strong>
+<p>Découvrez le démarrage du serveur, les modes d'accès et les principaux menus de gestion.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>Ajouter un lien</strong>
+<p>Définissez le serveur cible, la règle de liaison et les utilisateurs autorisés.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>Administration web</strong>
+<p>Gérez le serveur et les liens depuis un navigateur.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>Gestion à distance depuis l’application</strong>
+<p>Configurez et approuvez mLinkServer sur un autre appareil pour gérer votre serveur.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html"><span class="guide-number">5</span>
+<div class="guide-copy"><strong>Connexion d’applications externes</strong>
+<p>Configurez mFileServer, approuvez la connexion, sélectionnez un serveur en cours d'exécution, puis enregistrez et testez le lien.</p></div><span class="guide-arrow">→</span></a></div>
+</section>
+<section class="section panel">
+<h2>Connectez-vous au serveur de votre choix avec une seule adresse</h2>
+<p>mLinkServer ne fournit pas directement de site Web ou de fichiers.
+                Il agit comme un guide d'adresses qui connecte les requêtes à un autre serveur déjà en cours d'exécution.</p>
+<p>Par exemple, si l'adresse réelle de votre serveur de fichiers est <code>192.168.0.20:8080</code>,
+                vous n'avez pas besoin de vous souvenir de cette adresse et de ce port à chaque fois. Après avoir enregistré un lien dans mLinkServer,
+                vous pouvez vous connecter avec une adresse que vous avez choisie, telle que <code>https://my-link.example/files</code>.</p>
+<p>Les demandes arrivant à <code>/files</code> sont transmises par mLinkServer au serveur de fichiers configuré.
+                Vous pouvez séparer les serveurs par chemin sous un même domaine ou vous connecter à différents serveurs avec des sous-domaines tels que
+                <code>photos.example.com</code> et <code>drive.example.com</code>.</p>
+<p><strong>Pour vous connecter depuis l'extérieur de votre réseau domestique ou professionnel,</strong> configure la redirection de port sur votre routeur
+                au port sur lequel mLinkServer s'exécute sur le périphérique Android. La redirection de port n'est généralement pas nécessaire lorsque
+                connexion à partir du même réseau Wi-Fi ou local.</p>
+</section>
+<section class="section panel">
+<h2>Comment fonctionne le flux de connexion</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>Client</b><span>Demander un domaine ou un chemin</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>Faire correspondre un lien à sa cible</span></div>
+<div class="flow-item"><b>Serveur cible</b><span>Connexion directe ou application externe approuvée</span></div></div>
+<p>Pour un accès depuis l'extérieur de votre réseau, pointez le domaine vers votre adresse publique et configurez le routeur pour transférer les demandes vers le port Web mLinkServer. HTTPS nécessite également un certificat valide pour ce domaine.</p></div>
+</section>
+<section class="section panel">
+<h2>Principales fonctionnalités</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>Exécutez l’accès aux serveurs HTTP, HTTPS et SFTP depuis votre appareil.</li>
+<li>Créez des liens en utilisant votre domaine ou chemin préféré au lieu de vous fier uniquement à une adresse et un port IP.</li>
+<li>Créez et gérez plusieurs règles de routage de liens.</li>
+<li>Contrôlez l'accès avec les utilisateurs, la connexion et l'approbation des appareils.</li>
+<li>Gérez les appareils approuvés et les adresses IP bloquées.</li>
+</ul>
+<ul class="feature-list">
+<li>Connectez-vous à mFileServer via des connexions d'application à application, et pas seulement par un accès direct basé sur IP.</li>
+<li>Utilisez des connexions basées sur un tunnel pour les cibles distantes prises en charge.</li>
+<li>Affichez l'état du serveur et gérez les paramètres en un seul endroit.</li>
+<li>Restaurez le comportement du serveur après le redémarrage lorsqu'il est activé.</li>
+<li>Passez à Premium pour bénéficier de fonctionnalités avancées multi-utilisateurs et multi-liens.</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>Fonctionnalités premium</h2>
+<ul class="feature-list">
+<li>Activez le mode Connexion requise.</li>
+<li>Activez le mode Connexion + Approbation.</li>
+<li>Activez plus d'utilisateurs.</li>
+<li>Activez plus de liens.</li>
+<li>Utilisez les options avancées de contrôle d’accès.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Note de sécurité</h2>
+<p>Lorsque vous exposez un accès en dehors de votre réseau local, utilisez soigneusement la connexion, l'approbation et le blocage IP.
+                Vérifiez les paramètres de votre routeur, de votre domaine et de la redirection de port avant de partager des liens avec d'autres.</p>
+</section>
+<nav aria-label="Navigation dans les pages" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Présentation</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Page suivante</span><br/>Écran principal</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

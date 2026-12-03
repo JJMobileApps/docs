@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>リンクの追加 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="リンクの追加" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概要</a>
+<div class="languages"><label for="help-language">言語</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option selected="" value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>メイン画面</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">次のページ</span><br/>Web管理</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>リンクの追加</h1>
+<p class="lead">リクエストの送信先、リクエストに一致するパブリック リンク、および接続できるユーザーを選択します。</p>
+<p class="screen-note">以下のIPアドレス、ポート番号、名前は例です。実際のサーバー設定に置き換えてください。</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/ja/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer リンク追加画面" decoding="async" height="2400" loading="lazy" src="../img/ja/add-link.png" width="1080"/></a>
+<figcaption>アプリ画面の例。アプリ内を下にスクロールして、追加の設定とコントロールを表示します。</figcaption></figure>
+<div class="detail-copy">
+<h2>画面の操作項目</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>接続先</h3>
+<p>転送されたリクエストを受信する元のサーバーのアドレスを設定します。</p>
+<ul class="feature-list">
+<li><strong>接続タイプ:</strong> 直接 IP/ドメイン アクセスまたは接続された外部アプリのターゲットを選択します。</li>
+<li><strong>プロトコル:</strong> 接続するサーバーに基づいて、<code>http</code>、<code>https</code>、または <code>sftp</code> を選択します。</li>
+<li><strong>IPアドレス / ポート:</strong> 実際のターゲット ホストとポートを入力します。</li>
+<li><strong>この端末のIPを使用:</strong> 接続先サーバーが同じ端末で動作している場合に、この端末のIPアドレスを自動入力します。</li>
+<li><strong>接続テスト:</strong> リンクを保存する前に、ターゲット サーバーに到達できるかどうかを確認します。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>リンク</h3>
+<p>ユーザーがこのルールに到達するために使用するパブリック ドメイン、パス、または接続名を設定します。</p>
+<ul class="feature-list">
+<li><strong>マッチタイプ:</strong> ルールがドメイン /ホスト またはローカル パスのどちらに一致するかを選択します。</li>
+<li><strong>リンク:</strong> <code>cloud.abc.com</code> や <code>abc.com/aaa</code> など、公開するアドレス フラグメントを入力します。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>ユーザー</h3>
+<p>このリンク ルールを使用できるユーザーを選択します。</p>
+<ul class="feature-list">
+<li><strong>すべてのユーザー:</strong> 現在のアクセスモードで許可されたすべてのユーザーが利用できます。ログインや承認が必要な設定は引き続き適用されます。</li>
+<li><strong>選択されたユーザー:</strong> このルールを特定のアカウントのみに制限します。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>SFTP リンクの構成と使用</h3>
+<p>SFTP リンクを使用するには、mLinkServer SFTP サーバーが実行されている必要があります。 SFTP リンクの場合は、ドメインまたはパスの代わりに接続名を登録します。</p>
+<ul class="feature-list">
+<li><strong>リンクを登録します:</strong> プロトコルとして <code>sftp</code> を選択し、リンクの接続名のみを入力します。例: <code>linkname</code></li>
+<li><strong>SFTP クライアントと接続します:</strong> SFTP クライアントを <code>192.168.0.10:2222</code> に接続します。</li>
+<li><strong>ユーザー名を入力します:</strong> 実際の SFTP ユーザー名の前に <code>linkname/</code> を付けます。例: <code>linkname/sftpuser</code></li>
+<li><strong>ログインと承認が有効な場合:</strong> Web サーバーも実行されている必要があります。 Web ブラウザーで <code>http://192.168.0.10:8080/linkname</code> を開いてサインインし、必要に応じてデバイスの承認を完了してから、SFTP クライアントに接続します。</li>
+<li><strong>承認範囲:</strong> Web 上で完了したアクセス承認は、同じ IP アドレスからの SFTP クライアント接続に適用されます。</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>保存前の確認</h2>
+<ul class="feature-list">
+<li>ターゲット サーバーが実行中であり、選択したプロトコルとポートで到達可能であることを確認してください。</li>
+<li>既存のルールと重複しないリンク値を選択してください。</li>
+<li>保存する前に、どのユーザーがルールにアクセスできるかを確認してください。</li>
+</ul>
+</section>
+<section class="note">
+<h2>ルーティングのヒント</h2>
+<p>ターゲットとリンクの概念を分離してください。ターゲットは元の宛先サーバーです。
+                リンクは、そのターゲットを指すパブリック ドメイン、パス、または接続名です。</p>
+</section>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>メイン画面</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">次のページ</span><br/>Web管理</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

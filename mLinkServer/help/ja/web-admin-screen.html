@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Web管理 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/web-admin-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/web-admin-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/web-admin-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/web-admin-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/web-admin-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/web-admin-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/web-admin-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/web-admin-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/web-admin-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/web-admin-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/web-admin-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/web-admin-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Web管理" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概要</a>
+<div class="languages"><label for="help-language">言語</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option selected="" value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>リンクの追加</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">次のページ</span><br/>アプリからのリモート管理</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero" id="web-admin-management">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Web管理</h1>
+<p class="lead">サーバー アドレスに続いて /admin を開き、管理者アカウントでサインインし、サーバー デバイス上のブラウザーを承認します。</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/app_img03.png" rel="noopener" target="_blank"><img alt="mLinkServer Web 管理ページ" decoding="async" height="2624" loading="lazy" src="../img/app_img03.png" width="1280"/></a>
+<figcaption>英語の Web 管理画面の例。アドレスとアカウントはデモ用データです。</figcaption></figure>
+<div class="detail-copy">
+<h2>画面の操作項目</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>ブラウザから設定する</h3>
+<p>Web ブラウザで管理ページを開いて、サーバー設定、リンク ルール、
+                            ユーザー アカウント、および Android アプリ画面を直接使用せずに外部アプリに接続します。</p>
+<ul class="feature-list">
+<li>サーバーアドレスに続けて <code>/admin</code> を使用して管理ページを開きます。</li>
+<li>これを使用して、リンクの追加、リンク ルールの確認、大きな画面からのユーザーの管理を行います。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>承認されたブラウザのみ</h3>
+<p>Web 管理ページは、承認されたブラウザ セッションからのみ開くことができます。
+                            ブラウザーは、管理ページにアクセスする前に、承認フローを通過する必要があります。</p>
+<ul class="feature-list">
+<li>たとえネットワーク上でサーバーにアクセスできたとしても、未承認のブラウザは管理ページに直接入ることができません。</li>
+<li>承認は、予期しないアクセス試行から管理ページを保護するのに役立ちます。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>すべて許可モードでも承認が必要です</h3>
+<p>サーバー アクセス モードを <strong>すべて許可</strong> に設定しても、管理ページの承認プロセスはスキップされません。
+                            管理ページには常に独自のブラウザ承認手順が必要です。</p>
+<ul class="feature-list">
+<li><strong>すべて許可</strong> は、通常のリンク アクセスの制限を削除します。</li>
+<li>管理ページはサーバー構成を制御するため、個別に保護されたままになります。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>管理できること</h3>
+<p>Web 管理ページでは、アプリに表示されているものと同じ主要な管理領域にアクセスできます。
+                            サーバー管理、リンクリスト、ユーザー管理、外部アプリ接続ステータス。</p>
+<ul class="feature-list">
+<li>現在のリンクを確認し、新しいリンクを追加します。</li>
+<li>有効なユーザーを確認し、アクセス設定を更新します。</li>
+<li>承認された外部アプリの接続を監視します。</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>推奨される使用方法</h2>
+<ul class="feature-list">
+<li>最初にモバイル アプリを使用してサーバーを起動し、ブラウザを承認します。</li>
+<li>ルールやユーザーの変更を繰り返し行うために大きな画面が必要な場合は、Web 管理ページを使用します。</li>
+<li>共有または一時的なアクセス セッションが終了したら、ブラウザ管理ページからサインアウトします。</li>
+</ul>
+</section>
+<section class="note">
+<h2>セキュリティに関する注意事項</h2>
+<p>管理ページはサーバーの動作を変更する可能性があるため、通常のリンク アクセスよりも機密性が高くなります。
+                ブラウザの承認を有効にしたままにして、より広いネットワーク上でサーバーを共有するたびに、承認されたデバイスまたはブラウザを確認します。</p>
+</section>
+<nav aria-label="ページナビゲーション" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">前のページへ</span><br/>リンクの追加</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">次のページ</span><br/>アプリからのリモート管理</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

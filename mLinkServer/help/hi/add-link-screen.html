@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>लिंक जोड़ें — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="लिंक जोड़ें" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · परिचय</a>
+<div class="languages"><label for="help-language">भाषा</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option selected="" value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="पेज नेविगेशन" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">पिछला पृष्ठ</span><br/>मुख्य स्क्रीन</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">अगला पेज</span><br/>वेब प्रबंधन</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>लिंक जोड़ें</h1>
+<p class="lead">चुनें कि अनुरोध कहां जाएं, उनसे मेल खाने वाला सार्वजनिक लिंक और कौन जुड़ सकता है।</p>
+<p class="screen-note">नीचे दिए गए IP पते, पोर्ट और नाम केवल उदाहरण हैं। इन्हें अपने सर्वर की सेटिंग्स से बदलें।</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/hi/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer लिंक स्क्रीन जोड़ें" decoding="async" height="2400" loading="lazy" src="../img/hi/add-link.png" width="1080"/></a>
+<figcaption>उदाहरण ऐप स्क्रीन. अतिरिक्त सेटिंग्स और नियंत्रण देखने के लिए ऐप में नीचे स्क्रॉल करें।</figcaption></figure>
+<div class="detail-copy">
+<h2>स्क्रीन के नियंत्रण</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>लक्ष्य</h3>
+<p>मूल सर्वर पता सेट करें जो अग्रेषित अनुरोध प्राप्त करेगा।</p>
+<ul class="feature-list">
+<li><strong>कनेक्शन प्रकार:</strong> सीधे IP/डोमेन एक्सेस या कनेक्टेड बाहरी ऐप लक्ष्य चुनें।</li>
+<li><strong>प्रोटोकॉल:</strong> जिस सर्वर से आप कनेक्ट करना चाहते हैं उसके आधार पर <code>http</code>, <code>https</code>, या <code>sftp</code> चुनें।</li>
+<li><strong>IP पता / पोर्ट:</strong> वास्तविक लक्ष्य होस्ट और पोर्ट दर्ज करें।</li>
+<li><strong>इस डिवाइस का IP इस्तेमाल करें:</strong> यदि लक्ष्य सर्वर इसी डिवाइस पर चल रहा है, तो इस डिवाइस का IP पता अपने आप भर जाता है।</li>
+<li><strong>कनेक्शन जांचें:</strong> लिंक को सहेजने से पहले जांचें कि लक्ष्य सर्वर तक पहुंचा जा सकता है या नहीं।</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>लिंक</h3>
+<p>सार्वजनिक डोमेन, पथ या कनेक्शन नाम सेट करें जिसका उपयोग उपयोगकर्ता इस नियम तक पहुंचने के लिए करेंगे।</p>
+<ul class="feature-list">
+<li><strong>मिलान प्रकार:</strong> चुनें कि क्या नियम किसी डोमेन/होस्ट या स्थानीय पथ से मेल खाता है।</li>
+<li><strong>लिंक:</strong> प्रकाशित करने के लिए पता खंड दर्ज करें, जैसे <code>cloud.abc.com</code> या <code>abc.com/aaa</code>।</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>उपयोगकर्ता</h3>
+<p>चुनें कि कौन से उपयोगकर्ता इस लिंक नियम का उपयोग कर सकते हैं।</p>
+<ul class="feature-list">
+<li><strong>सभी उपयोगकर्ता:</strong> मौजूदा एक्सेस मोड में अनुमति प्राप्त सभी उपयोगकर्ता इस लिंक का उपयोग कर सकते हैं। लॉगिन और मंज़ूरी की शर्तें लागू रहती हैं।</li>
+<li><strong>चयनित उपयोगकर्ता:</strong> इस नियम को केवल विशिष्ट खातों तक सीमित रखें।</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>SFTP लिंक को कॉन्फ़िगर करें और उपयोग करें</h3>
+<p>SFTP लिंक का उपयोग करने के लिए, mLinkServer SFTP सर्वर चलना चाहिए। SFTP लिंक के लिए, डोमेन या पथ के बजाय एक कनेक्शन नाम पंजीकृत करें।</p>
+<ul class="feature-list">
+<li><strong>लिंक पंजीकृत करें:</strong> प्रोटोकॉल के रूप में <code>sftp</code> चुनें और लिंक के लिए केवल एक कनेक्शन नाम दर्ज करें। उदाहरण: <code>linkname</code></li>
+<li><strong>SFTP क्लाइंट से कनेक्ट करें:</strong> SFTP क्लाइंट को <code>192.168.0.10:2222</code> से कनेक्ट करें।</li>
+<li><strong> उपयोगकर्ता नाम दर्ज करें: </strong> वास्तविक SFTP उपयोगकर्ता नाम के पहले <code>linkname/</code> लगाएं। उदाहरण: <code>linkname/sftpuser</code></li>
+<li><strong>जब लॉगिन और अनुमोदन सक्षम हो:</strong> वेब सर्वर भी चालू रहना चाहिए। वेब ब्राउज़र में, <code>http://192.168.0.10:8080/linkname</code> खोलें, साइन इन करें और SFTP क्लाइंट से कनेक्ट करने से पहले यदि आवश्यक हो तो डिवाइस अनुमोदन पूरा करें।</li>
+<li><strong>अनुमोदन का दायरा:</strong> वेब पर पूरा किया गया एक्सेस अनुमोदन उसी IP पते से SFTP क्लाइंट कनेक्शन पर लागू होता है।</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>सहेजने से पहले</h2>
+<ul class="feature-list">
+<li>सुनिश्चित करें कि लक्ष्य सर्वर चल रहा है और चयनित प्रोटोकॉल और पोर्ट पर पहुंच योग्य है।</li>
+<li>ऐसा लिंक मान चुनें जो मौजूदा नियम से ओवरलैप न हो।</li>
+<li>सहेजने से पहले समीक्षा करें कि कौन से उपयोगकर्ता नियम तक पहुंच सकते हैं।</li>
+</ul>
+</section>
+<section class="note">
+<h2>रूटिंग युक्ति</h2>
+<p>लक्ष्य और लिंक अवधारणा को अलग रखें। लक्ष्य मूल गंतव्य सर्वर है.
+                लिंक सार्वजनिक डोमेन, पथ या कनेक्शन नाम है जो उस लक्ष्य की ओर इशारा करता है।</p>
+</section>
+<nav aria-label="पेज नेविगेशन" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">पिछला पृष्ठ</span><br/>मुख्य स्क्रीन</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">अगला पेज</span><br/>वेब प्रबंधन</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

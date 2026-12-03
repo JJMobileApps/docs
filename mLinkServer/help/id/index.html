@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Ringkasan — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="Bantuan mLinkServer" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Ringkasan</a>
+<div class="languages"><label for="help-language">Bahasa</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option selected="" value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigasi halaman" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Ringkasan</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Halaman selanjutnya</span><br/>Layar utama</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>Bantuan mLinkServer</h1>
+<p class="lead">mLinkServer memungkinkan Anda menjalankan tautan pribadi Anda dan mengakses server langsung dari perangkat Android Anda.</p>
+<p>Gunakan mLinkServer untuk membuat dan mengelola rute HTTP, HTTPS, dan SFTP, mengontrol akses pengguna, dan menghubungkan perangkat yang disetujui melalui antarmuka seluler sederhana.
+                Ini dirancang untuk pengguna yang menginginkan akses fleksibel yang dihosting sendiri tanpa bergantung pada server cloud terpisah.</p>
+<div class="support-note"><strong>Aplikasi eksternal yang dapat dihubungkan: </strong> mFileServer</div>
+</section>
+<section class="section panel">
+<h2>Topik Bantuan</h2>
+<p>Pilih topik untuk membuka panduannya secara langsung.</p>
+<div aria-label="Topik bantuan" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>Layar utama</strong>
+<p>Pelajari tentang memulai server, mode akses, dan menu manajemen utama.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>Tambah tautan</strong>
+<p>Tetapkan server target, aturan tautan, dan pengguna yang diizinkan.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>Administrasi web</strong>
+<p>Kelola server dan tautan dari browser.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>Pengelolaan jarak jauh melalui aplikasi</strong>
+<p>Siapkan dan setujui mLinkServer di perangkat lain untuk mengelola server Anda.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html"><span class="guide-number">5</span>
+<div class="guide-copy"><strong>Koneksi aplikasi eksternal</strong>
+<p>Konfigurasikan mFileServer, setujui koneksi, pilih server yang berjalan, dan simpan serta uji tautan.</p></div><span class="guide-arrow">→</span></a></div>
+</section>
+<section class="section panel">
+<h2>Hubungkan ke Server yang Anda Inginkan dengan Satu Alamat</h2>
+<p>mLinkServer tidak secara langsung menyediakan situs web atau file.
+                Ini bertindak sebagai panduan alamat yang menghubungkan permintaan ke server lain yang sudah berjalan.</p>
+<p>Misalnya, jika alamat sebenarnya server file Anda adalah <code>192.168.0.20:8080</code>,
+                Anda tidak perlu mengingat alamat dan port itu setiap saat. Setelah mendaftarkan tautan di mLinkServer,
+                Anda dapat terhubung dengan alamat yang Anda pilih, seperti <code>https://my-link.example/files</code>.</p>
+<p>Permintaan yang tiba di <code>/files</code> diteruskan oleh mLinkServer ke server file yang dikonfigurasi.
+                Anda dapat memisahkan server berdasarkan jalur dalam satu domain, atau menyambung ke server berbeda dengan subdomain seperti
+                <code>photos.example.com</code> dan <code>drive.example.com</code>.</p>
+<p><strong>Untuk terhubung dari luar jaringan rumah atau kantor Anda, </strong> mengkonfigurasi penerusan port pada router Anda
+                ke port tempat mLinkServer berjalan di perangkat Android. Penerusan port umumnya tidak diperlukan saat
+                menghubungkan dari Wi-Fi atau jaringan lokal yang sama.</p>
+</section>
+<section class="section panel">
+<h2>Bagaimana Alur Koneksi Bekerja</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>Klien</b><span>Minta domain atau jalur</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>Cocokkan tautan dengan targetnya</span></div>
+<div class="flow-item"><b>Server sasaran</b><span>Koneksi langsung atau aplikasi eksternal yang disetujui</span></div></div>
+<p>Untuk akses dari luar jaringan Anda, arahkan domain ke alamat publik Anda dan konfigurasikan router untuk meneruskan permintaan ke port web mLinkServer. HTTPS juga memerlukan sertifikat yang valid untuk domain tersebut.</p></div>
+</section>
+<section class="section panel">
+<h2>Fitur Utama</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>Jalankan akses server HTTP, HTTPS, dan SFTP dari perangkat Anda.</li>
+<li>Buat tautan menggunakan domain atau jalur pilihan Anda daripada hanya mengandalkan alamat dan port IP.</li>
+<li>Membuat dan mengelola beberapa aturan perutean tautan.</li>
+<li>Kontrol akses dengan pengguna, login, dan persetujuan perangkat.</li>
+<li>Kelola perangkat yang disetujui dan alamat IP yang diblokir.</li>
+</ul>
+<ul class="feature-list">
+<li>Terhubung ke mFileServer melalui koneksi aplikasi-ke-aplikasi, tidak hanya dengan akses langsung berbasis IP.</li>
+<li>Gunakan koneksi berbasis terowongan untuk target jarak jauh yang didukung.</li>
+<li>Lihat status server dan kelola pengaturan di satu tempat.</li>
+<li>Pulihkan perilaku server setelah restart ketika diaktifkan.</li>
+<li>Tingkatkan ke Premium untuk fitur multi-pengguna dan multi-tautan tingkat lanjut.</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>Fitur Premium</h2>
+<ul class="feature-list">
+<li>Aktifkan mode Login Diperlukan.</li>
+<li>Aktifkan mode Login + Persetujuan.</li>
+<li>Aktifkan lebih banyak pengguna.</li>
+<li>Aktifkan lebih banyak tautan.</li>
+<li>Gunakan opsi kontrol akses lanjutan.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Catatan Keamanan</h2>
+<p>Saat mengekspos akses di luar jaringan lokal Anda, gunakan login, persetujuan, dan pemblokiran IP dengan hati-hati.
+                Tinjau pengaturan router, domain, dan penerusan port Anda sebelum membagikan tautan dengan orang lain.</p>
+</section>
+<nav aria-label="Navigasi halaman" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>Ringkasan</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">Halaman selanjutnya</span><br/>Layar utama</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>应用远程管理 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="远程应用程序管理指南" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概述</a>
+<div class="languages"><label for="help-language">语言</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option selected="" value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="页面导航" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">上一页</span><br/>网页管理</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">下一页</span><br/>外部应用连接</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>远程应用程序管理指南</h1>
+<p class="screen-note">屏幕截图显示了带有演示数据的英文界面。按照菜单位置并使用您自己的服务器地址和帐户。</p>
+<p>在另一台设备上使用 mLinkServer，通过相同的熟悉的应用程序屏幕来管理您的服务器。远程管理链接、SFTP、用户和设备审批。现有的 Web 管理页面仍然可用。</p>
+<div class="guide-links"><a href="#remote-app-steps">设置远程应用程序管理</a><a href="./web-admin-screen.html">网络管理指南</a></div>
+<div class="prerequisites">
+<h3>首先准备好服务器设备</h3>
+<p><strong>服务器设备</strong>运行您的链接； <strong>管理设备</strong>是您用来控制它的另一个设备。在服务器设备上启动mLinkServer中的Web服务器，并在用户管理中检查您的帐户是否具有<strong>管理员权限</strong>。在管理设备上安装mLinkServer，并确保能够访问服务器的Web地址和端口。仅运行 SFTP 不足以进行远程应用程序管理。</p>
+<p>远程应用程序管理需要 <strong>Premium 在服务器设备 </strong> 上处于活动状态。</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>在“设置”中启用远程管理</h3>
+<p>在管理设备上打开菜单→<strong>设置</strong>，启用<strong>远程管理</strong>。输入服务器地址、管理员用户名、密码和管理应用程序名称。选择在服务器上标识此设备的应用程序名称。</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="远程管理连接设置" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>使用不带特定于链接的路径的 Web 服务器地址。示例：<code>https://link.example.com:17000</code>。截图中的IP地址和账户为演示数据。</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>保存并连接以请求批准</h3>
+<p>按<strong>保存并连接</strong>。管理应用程序首次连接需要服务器批准。当您等待时，主屏幕会显示服务器地址，状态为 <strong>未批准</strong>。</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="管理设备等待审批" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>服务器控件保持隐藏状态，并且 Web 服务器重新启动按钮被禁用，直到批准和连接成功。</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>批准服务器设备上的应用程序</h3>
+<p>在服务器设备上，打开mLinkServer中的<strong>设备审批</strong>，查看<strong>待审批</strong>列表。验证管理员帐户和管理应用程序名称，然后按 <strong>批准</strong>。在服务器设备上执行此步骤。</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="批准管理应用程序的服务器设备" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>此示例批准管理员帐户使用远程电话。普通用户帐户无法连接进行远程服务器管理。</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>刷新和管理服务器</h3>
+<p>返回管理设备，在主界面按“<strong>刷新</strong>”。服务器地址旁边的状态更改为 <strong>已连接</strong>，并且应用程序加载当前服务器设置和链接。审核通过后无需再次输入密码。</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="连接的远程服务器管理屏幕" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>启动或停止 SFTP、配置 SOCKS5、编辑链接以及管理服务器上的设备批准、阻止的 IP、用户和外部应用程序连接。</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>连接后</h2>
+<ul class="feature-list">
+<li><strong>刷新</strong> 检查连接和批准状态并重新加载服务器信息。 <strong>重新启动网络服务器</strong> 重新启动远程 Web 服务器。断开连接时无法重新启动。</li>
+<li>对于 <strong>已断开连接</strong>，检查服务器 Web 服务是否正在运行并验证其地址、端口、网络和端口转发。如果服务器已停止，请先在服务器设备上启动它。</li>
+<li>对于 <strong>HTTPS 证书错误 </strong>，请使用“设置”中的证书检查来检查服务器地址和证书，然后再决定是否信任它。</li>
+<li>远程模式使用连接的服务器的链接和设置。链接测试也在服务器上运行并返回结果。关闭远程管理开关以返回管理设备的本地模式。</li>
+</ul></div>
+</section>
+<nav aria-label="页面导航" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">上一页</span><br/>网页管理</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">下一页</span><br/>外部应用连接</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

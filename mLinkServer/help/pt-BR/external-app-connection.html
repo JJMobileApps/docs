@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><title>Conexão de aplicativos externos — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/external-app-connection.html" hreflang="en" rel="alternate"/>
+<link href="../ko/external-app-connection.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/external-app-connection.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/external-app-connection.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/external-app-connection.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/external-app-connection.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/external-app-connection.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/external-app-connection.html" hreflang="fr" rel="alternate"/>
+<link href="../de/external-app-connection.html" hreflang="de" rel="alternate"/>
+<link href="../ru/external-app-connection.html" hreflang="ru" rel="alternate"/>
+<link href="../id/external-app-connection.html" hreflang="id" rel="alternate"/>
+<link href="../hi/external-app-connection.html" hreflang="hi" rel="alternate"/>
+<meta content="Conecte um aplicativo externo como destino de link" name="description"/></head><body><main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Visão geral</a>
+<div class="languages"><label for="help-language">Idioma</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option selected="" value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navegação na página" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Página anterior</span><br/>Gerenciamento remoto pelo aplicativo</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">Visão geral</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow" data-help-id="external-example">Exemplo mFileServer</div>
+<h1 data-help-id="external-title">Conecte um aplicativo externo como destino de link</h1>
+<p class="screen-note" data-help-id="external-screens">As capturas de tela usam a interface em inglês e dados de demonstração. Use o endereço, a porta e a conta do seu próprio servidor.</p>
+<p class="lead" data-help-id="external-lead">Use estas cinco etapas para conectar mFileServer, aprová-lo em mLinkServer e publicar um link para um de seus servidores em execução.</p>
+<p data-help-id="external-difference"><strong>Conexão de aplicativo externo</strong> encaminha as solicitações de um link para o servidor de outro aplicativo. <a href="./app-remote-management.html">Gerenciamento remoto pelo aplicativo</a> permite gerenciar as configurações deste servidor pelo mLinkServer em outro dispositivo. Escolha o guia de acordo com o que deseja fazer.</p>
+<div class="flow" data-help-id="external-summary"><a class="flow-item" href="#external-setup"><span class="flow-num">1</span><span>Configurar o mFileServer</span></a><a class="flow-item" href="#external-approve"><span class="flow-num">2</span><span>Aprovar o aplicativo</span></a><a class="flow-item" href="#external-status"><span class="flow-num">3</span><span>Confirmar a conexão</span></a><a class="flow-item" href="#external-target"><span class="flow-num">4</span><span>Selecionar o destino</span></a><a class="flow-item" href="#external-save"><span class="flow-num">5</span><span>Salvar e testar o link</span></a></div></section>
+<section class="section panel">
+<h2 data-help-id="external-before-title">Antes de começar</h2>
+<ul class="feature-list">
+<li data-help-id="external-before-web">Inicie o servidor da web HTTP ou HTTPS em mLinkServer. Os aplicativos externos enviam suas solicitações de aprovação para este endereço.</li>
+<li data-help-id="external-before-network">Verifique se o mFileServer consegue acessar o endereço e a porta do mLinkServer. Se os aplicativos estiverem em dispositivos diferentes, use um endereço acessível pelo dispositivo com mFileServer.</li>
+<li data-help-id="external-before-target">Inicie o servidor que deseja publicar em mFileServer, como WebDAV. A aprovação do aplicativo não inicia esse servidor.</li></ul></section>
+<section class="section panel external-guide">
+<h2 data-help-id="external-steps-title">Configuração passo a passo</h2>
+<div class="steps">
+<article class="step" data-help-id="external-step-1" id="external-setup">
+<div class="step-num">1</div>
+<div class="step-content">
+<h3>Configurar o mFileServer</h3>
+<p data-help-id="external-setup-open">Nas configurações do mFileServer, abra <strong>mLinkServer Settings</strong> e ative <strong>Enabled</strong>.</p>
+<ul class="feature-list">
+<li data-help-id="external-setup-url">Em <strong>mLinkServer Server URL</strong>, informe o endereço do servidor web do mLinkServer com o protocolo e a porta. Exemplo: <code>http://192.168.0.10:8080</code>. Substitua pelo endereço do seu servidor.</li>
+<li data-help-id="external-setup-check">Toque em <strong>Check Connection</strong>. Depois que a solicitação de aprovação for enviada, a interface em inglês mostrará <code>Approval request sent. Waiting for approval.</code>.</li></ul>
+<figure class="screenshot"><a href="../img/app_img04.png" rel="noopener" target="_blank"><img alt="mFileServer aguardando aprovação de mLinkServer" decoding="async" height="293" loading="lazy" src="../img/app_img04.png" width="353"/></a><figcaption data-help-id="external-setup-image-caption">O aplicativo está aguardando aprovação. Continue no dispositivo mLinkServer.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-2" id="external-approve">
+<div class="step-num">2</div>
+<div class="step-content">
+<h3>Aprovar o aplicativo</h3>
+<p data-help-id="external-approve-open">No dispositivo com mLinkServer, abra <strong>Conexão de aplicativo externo</strong> na tela principal e confira a lista <strong>Pendente</strong>.</p>
+<ul class="feature-list">
+<li data-help-id="external-approve-rename">Use <strong>Renomear</strong> para definir um nome fácil de reconhecer, como <code>home-files</code>. Esse nome aparecerá ao escolher o destino na etapa 4. Use um nome diferente para cada dispositivo.</li>
+<li data-help-id="external-approve-verify">Confira o dispositivo e o endereço IP e toque em <strong>Aprovar</strong>. Rejeite solicitações que não reconhecer.</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_3.png" rel="noopener" target="_blank"><img alt="Solicitação de aplicativo externo pendente em mLinkServer" decoding="async" height="321" loading="lazy" src="../img/app_img04_3.png" width="361"/></a><figcaption data-help-id="external-approve-image-caption">Verifique o dispositivo solicitante antes de aprová-lo.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-3" id="external-status">
+<div class="step-num">3</div>
+<div class="step-content">
+<h3>Confirmar a conexão</h3>
+<p data-help-id="external-status-check">Volte ao mFileServer e toque novamente em <strong>Check Connection</strong> ou atualize o status. A mensagem <code>Approved. Tunnel connected.</code> na interface em inglês confirma a aprovação e a conexão do túnel.</p>
+<p data-help-id="external-status-waiting">Se a aprovação ainda estiver pendente, verifique a solicitação no dispositivo mLinkServer e certifique-se de que seu servidor web ainda esteja em execução.</p>
+<figure class="screenshot"><a href="../img/app_img04_4.png" rel="noopener" target="_blank"><img alt="mFileServer relatando um túnel aprovado e conectado" decoding="async" height="289" loading="lazy" src="../img/app_img04_4.png" width="353"/></a><figcaption data-help-id="external-status-image-caption">Confirme a conexão antes de criar um link.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-4" id="external-target">
+<div class="step-num">4</div>
+<div class="step-content">
+<h3>Selecionar o destino</h3>
+<p data-help-id="external-target-open">No mLinkServer, abra <strong>Adicionar link</strong>. Em <strong>Destino</strong>, selecione <strong>Tipo de conexão</strong> como <strong>Conexão de aplicativo externo</strong>.</p>
+<ul class="feature-list">
+<li data-help-id="external-target-app">Em <strong>Aplicativo externo aprovado</strong>, escolha o nome definido na etapa 2. Depois selecione o servidor de destino em <strong>Servidor em execução</strong>.</li>
+<li data-help-id="external-target-missing">Se o servidor desejado não aparecer na lista, inicie-o no mFileServer e atualize a lista ou verifique a conexão novamente.</li>
+<li data-help-id="external-target-test">Use <strong>Testar conexão</strong> para verificar se o servidor selecionado responde.</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_5.png" rel="noopener" target="_blank"><img alt="Destino do link selecionando um aplicativo aprovado e um servidor em execução" decoding="async" height="310" loading="lazy" src="../img/app_img04_5.png" width="359"/></a><figcaption data-help-id="external-target-image-caption">Este exemplo seleciona um servidor WebDAV em execução. Escolha o servidor que deseja publicar.</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-5" id="external-save">
+<div class="step-num">5</div>
+<div class="step-content">
+<h3>Salvar e testar o link</h3>
+<p data-help-id="external-save-fields">Defina o domínio público ou caminho, o tipo de correspondência e os usuários permitidos e salve o link. Os campos são explicados em <a href="./add-link-screen.html">Adicionar um link</a>.</p>
+<ul class="feature-list">
+<li data-help-id="external-save-unique">Escolha um valor de link que não se sobreponha a um link existente. Para acesso de usuário selecionado, conceda permissão à conta para usar este link.</li>
+<li data-help-id="external-save-client">Abra o link salvo em um cliente. Faça login e conclua a aprovação do dispositivo, se necessário. Depois confirme se o servidor de destino responde.</li>
+<li data-help-id="external-save-running">O mLinkServer, a conexão com o aplicativo externo e o servidor de destino devem permanecer ativos. Mesmo com o aplicativo aprovado, o link fica inacessível se a conexão cair ou o servidor de destino for interrompido.</li></ul></div></article></div></section>
+<section class="note">
+<h2 data-help-id="external-trouble-title">Solução de problemas</h2>
+<ul class="feature-list">
+<li data-help-id="external-trouble-request"><strong>Nenhuma solicitação de aprovação é exibida.</strong> Verifique o servidor web mLinkServer, URL, porta e conexão de rede do dispositivo mFileServer.</li>
+<li data-help-id="external-trouble-tunnel"><strong>O aplicativo está aprovado, mas desconectado.</strong> Toque novamente em <strong>Check Connection</strong> no mFileServer e confira se ele continua na lista de aplicativos aprovados do mLinkServer.</li>
+<li data-help-id="external-trouble-server"><strong>Nenhum servidor em execução está listado.</strong> Inicie o servidor necessário em mFileServer e atualize a lista ou verifique a conexão novamente.</li></ul></section>
+<nav aria-label="Navegação na página" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Página anterior</span><br/>Gerenciamento remoto pelo aplicativo</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">Visão geral</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main></body></html>

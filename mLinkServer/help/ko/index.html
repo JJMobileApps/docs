@@ -1,511 +1,149 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ko">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>mLinkServer 도움말</title>
-    <style>
-        :root {
-            --bg-top: #edf7ef;
-            --bg-bottom: #f7fbf8;
-            --panel: rgba(255, 255, 255, 0.94);
-            --ink: #1c1f23;
-            --muted: #59615c;
-            --line: #d6e4da;
-            --brand: #2e7d32;
-            --brand-soft: #dff0e3;
-            --brand-strong: #1f5f24;
-            --warn: #8a4a10;
-            --warn-soft: #fff7e8;
-            --shadow: 0 24px 60px rgba(45, 100, 55, 0.14);
-            --radius-xl: 28px;
-            --radius-lg: 20px;
-            --max-width: 1120px;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: "Segoe UI", "Noto Sans KR", sans-serif;
-            color: var(--ink);
-            background:
-                radial-gradient(circle at top left, #ffffff 0, #ffffff 12%, transparent 42%),
-                linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 60%, #eef6f0 100%);
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .page {
-            width: min(calc(100% - 32px), var(--max-width));
-            margin: 0 auto;
-            padding: 28px 0 56px;
-        }
-
-        .hero,
-        .panel,
-        .note,
-        .nav-bar,
-        .nav-card {
-            background: var(--panel);
-            border: 1px solid rgba(255, 255, 255, 0.76);
-            border-radius: var(--radius-xl);
-            box-shadow: var(--shadow);
-            backdrop-filter: blur(10px);
-        }
-
-        .hero {
-            padding: 34px;
-        }
-
-        .nav-bar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px;
-            padding: 14px 18px;
-            margin-bottom: 22px;
-        }
-
-        .nav-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            min-height: 46px;
-            padding: 0 16px;
-            border-radius: 999px;
-            background: #fff;
-            border: 1px solid var(--line);
-            color: var(--brand);
-            font-weight: 700;
-        }
-
-        .nav-link.disabled {
-            color: #9aa3b8;
-            pointer-events: none;
-            background: #f3f5fb;
-        }
-
-        .nav-icon {
-            width: 28px;
-            height: 28px;
-            display: inline-grid;
-            place-items: center;
-            border-radius: 50%;
-            background: var(--brand-soft);
-            color: var(--brand-strong);
-            font-size: 16px;
-            font-weight: 900;
-        }
-
-        .nav-title {
-            color: var(--muted);
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            padding: 8px 14px;
-            border-radius: 999px;
-            background: var(--brand-soft);
-            color: var(--brand);
-            font-size: 14px;
-            font-weight: 800;
-        }
-
-        h1 {
-            margin: 18px 0 14px;
-            max-width: 900px;
-            font-size: clamp(34px, 5vw, 58px);
-            line-height: 1.05;
-        }
-
-        h2 {
-            margin: 0 0 14px;
-            font-size: 28px;
-        }
-
-        p,
-        li {
-            color: var(--muted);
-            font-size: 16px;
-            line-height: 1.8;
-        }
-
-        .lead {
-            max-width: 880px;
-            font-size: 19px;
-        }
-
-        .section {
-            margin-top: 24px;
-        }
-
-        .panel,
-        .nav-card {
-            padding: 28px;
-        }
-
-        .two-col {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        .feature-list {
-            margin: 0;
-            padding-left: 20px;
-        }
-
-        .feature-list li {
-            margin: 8px 0;
-        }
-
-        .diagram {
-            margin-top: 24px;
-            padding: 24px;
-            border: 1px solid var(--line);
-            border-radius: var(--radius-lg);
-            background: linear-gradient(180deg, #ffffff, #f6fbf7);
-        }
-
-        .diagram img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 18px;
-            border: 1px solid var(--line);
-            background: #fff;
-        }
-
-        .diagram p {
-            margin: 14px 0 0;
-            font-size: 15px;
-        }
-
-        .support-note {
-            margin-top: 22px;
-            padding: 14px 18px;
-            border-radius: var(--radius-lg);
-            background: linear-gradient(180deg, #ffffff, #f4faf5);
-            border: 1px solid var(--line);
-        }
-
-        .support-note strong {
-            color: var(--ink);
-        }
-
-        .nav-card {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 18px;
-            background: linear-gradient(180deg, #ffffff, #f7fbf8);
-        }
-
-        .nav-card strong {
-            color: var(--ink);
-            font-size: 20px;
-        }
-
-        .nav-button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 48px;
-            padding: 0 18px;
-            border-radius: 999px;
-            background: var(--brand);
-            color: #fff;
-            font-weight: 900;
-            white-space: nowrap;
-        }
-
-        .guide-list {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 14px;
-        }
-
-        .guide-item {
-            display: grid;
-            grid-template-columns: 42px minmax(0, 1fr) 24px;
-            align-items: center;
-            gap: 14px;
-            min-height: 104px;
-            padding: 18px;
-            border: 1px solid var(--line);
-            border-radius: var(--radius-lg);
-            background: linear-gradient(180deg, #ffffff, #f7fbf8);
-            transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
-        }
-
-        .guide-item:hover,
-        .guide-item:focus-visible {
-            border-color: var(--brand);
-            box-shadow: 0 10px 24px rgba(45, 100, 55, .14);
-            transform: translateY(-2px);
-            outline: none;
-        }
-
-        .guide-number {
-            width: 42px;
-            height: 42px;
-            display: grid;
-            place-items: center;
-            border-radius: 50%;
-            background: var(--brand-soft);
-            color: var(--brand-strong);
-            font-weight: 900;
-        }
-
-        .guide-item strong { color: var(--ink); font-size: 18px; }
-        .guide-item p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; }
-        .guide-arrow { color: var(--brand); font-size: 23px; font-weight: 900; }
-
-        .note {
-            margin-top: 24px;
-            padding: 24px 28px;
-            background: linear-gradient(180deg, var(--warn-soft), #fffdf7);
-            border-color: #f0d9ad;
-        }
-
-        .note h2 {
-            color: var(--warn);
-        }
-
-        @media (max-width: 820px) {
-            .two-col {
-                grid-template-columns: 1fr;
-            }
-
-            .guide-list {
-                grid-template-columns: 1fr;
-            }
-
-            .nav-card {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .nav-bar {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .nav-link {
-                justify-content: center;
-            }
-        }
-
-        @media (max-width: 640px) {
-            .page {
-                width: min(calc(100% - 20px), var(--max-width));
-                padding-top: 20px;
-                padding-bottom: 40px;
-            }
-
-            .hero,
-            .panel,
-            .note,
-            .nav-bar,
-            .nav-card {
-                padding: 20px;
-                border-radius: 22px;
-            }
-
-            h1 {
-                font-size: 36px;
-            }
-
-            h2 {
-                font-size: 24px;
-            }
-        }
-    </style>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>개요 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="mLinkServer 도움말" name="description"/></head>
 <body>
-    <main class="page">
-        <nav class="nav-bar" aria-label="페이지 이동">
-            <div class="nav-link disabled">
-                <span class="nav-icon">&#8592;</span>
-                <span>
-                    <span class="nav-title">이전 페이지</span><br>
-                    개요
-                </span>
-            </div>
-            <a class="nav-link" href="./main-screen.html">
-                <span>
-                    <span class="nav-title">다음 페이지</span><br>
-                    메인 화면 안내
-                </span>
-                <span class="nav-icon">&#8594;</span>
-            </a>
-        </nav>
-
-        <section class="hero">
-            <div class="eyebrow">mLinkServer</div>
-            <h1>원하는 도메인이나 경로로 링크를 만들고, 그 요청을 원하는 대상 서버로 연결하세요.</h1>
-            <p class="lead">
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 개요</a>
+<div class="languages"><label for="help-language">언어</label><select id="help-language"><option value="en">English</option><option selected="" value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="페이지 이동" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>개요</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">다음 페이지</span><br/>메인 화면</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>mLinkServer 도움말</h1>
+<p class="lead">
                 mLinkServer는 안드로이드 기기에서 직접 개인용 링크와 접속 진입점을 구성할 수 있게 도와줍니다.
             </p>
-            <p>
+<p>
                 HTTP, HTTPS, SFTP 규칙을 만들고 관리하면서 사용자 접근 권한을 제어하고,
                 승인된 외부 앱과의 연결도 모바일 화면에서 간단히 다룰 수 있습니다.
                 별도의 클라우드 서버 없이 원하는 대상 주소로 연결을 중개하고 싶은 경우에 맞춰 설계되었습니다.
             </p>
-            <div class="support-note">
-                <strong>연결 가능한 외부 앱:</strong> mFileServer
+<div class="support-note">
+<strong>연결 가능한 외부 앱:</strong> mFileServer
             </div>
-        </section>
-
-        <section class="section panel">
-            <h2>주소 하나로 원하는 서버에 연결하기</h2>
-            <p>
+</section>
+<section class="section panel">
+<h2>도움말 목록</h2>
+<p>원하는 항목을 선택하면 해당 안내 페이지로 바로 이동합니다.</p>
+<div aria-label="도움말 목록" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>메인 화면</strong>
+<p>서버 시작, 접근 모드와 주요 관리 메뉴를 확인합니다.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>링크 추가</strong>
+<p>대상 서버, 링크 규칙, 허용 사용자를 설정합니다.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>웹 관리자</strong>
+<p>브라우저에서 서버와 링크를 관리하는 방법입니다.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>앱 원격 관리</strong>
+<p>다른 기기의 mLinkServer 앱을 설정하고 승인하여 서버를 원격 관리합니다.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html">
+<span class="guide-number">5</span>
+<div class="guide-copy"><strong>외부 앱 연결</strong>
+<p>mFileServer 연결 설정부터 승인, 실행 중인 서버 선택, 링크 저장과 접속 확인까지 안내합니다.</p></div>
+<span class="guide-arrow">→</span>
+</a>
+</div>
+</section>
+<section class="section panel">
+<h2>주소 하나로 원하는 서버에 연결하기</h2>
+<p>
                 mLinkServer는 웹사이트나 파일을 직접 제공하는 앱이 아닙니다.
                 이미 실행 중인 다른 서버로 연결해 주는 주소 안내 역할을 합니다.
             </p>
-            <p>
+<p>
                 예를 들어 파일 서버의 실제 주소가 <code>192.168.0.20:8080</code>이라면,
                 이 주소와 포트를 매번 기억하지 않아도 됩니다. mLinkServer에 링크를 등록한 뒤에는
                 <code>https://my-link.example/files</code>처럼 직접 정한 주소로 접속할 수 있습니다.
             </p>
-            <p>
-                <code>/files</code>로 들어온 요청은 mLinkServer가 설정된 파일 서버로 전달합니다.
+<p>
+<code>/files</code>로 들어온 요청은 mLinkServer가 설정된 파일 서버로 전달합니다.
                 하나의 도메인에서 경로로 서버를 나눌 수도 있고,
                 <code>photos.example.com</code>, <code>drive.example.com</code>처럼 서브도메인별로
                 서로 다른 서버에 연결할 수도 있습니다.
             </p>
-            <p>
-                즉, mLinkServer에 “이 주소로 들어오면 이 서버로 연결해 주세요”라는 규칙을 등록하면,
-                이후에는 대상 서버의 IP 주소와 포트 번호 대신 직접 정한 도메인 또는 경로 링크를 사용할 수 있습니다.
-            </p>
-            <p>
-                <strong>집이나 사무실 밖의 인터넷에서 접속하려면</strong> 공유기에서 mLinkServer가 실행 중인
+<p>
+<strong>집이나 사무실 밖의 인터넷에서 접속하려면</strong> 공유기에서 mLinkServer가 실행 중인
                 Android 기기의 포트로 포트 포워딩을 설정해야 합니다. 같은 Wi-Fi 또는 로컬 네트워크 안에서 접속할 때는
                 일반적으로 포트 포워딩이 필요하지 않습니다.
             </p>
-        </section>
-
-        <section class="section panel">
-            <h2>연결 흐름 예시</h2>
-            <div class="diagram">
-                <img src="../img/mlinkserver-flow-overview.png" alt="외부 접속이 포트 포워딩을 거쳐 mLinkServer에 도달한 뒤, 내부 앱의 로컬 주소 또는 외부 앱의 터널로 전달되는 흐름도">
-                <p>
-                    이 예시는 기본 연결 흐름을 보여줍니다. 외부 사용자가 도메인 또는 경로로 접속하면,
-                    요청은 포트 포워딩을 통해 공유기에 도달하고, 안드로이드 폰의 mLinkServer가 이를 받은 뒤
-                    내부 앱의 로컬 주소 또는 외부 앱의 터널 연결로 전달합니다.
-                </p>
-            </div>
-        </section>
-
-        <section class="section panel">
-            <h2>주요 기능</h2>
-            <div class="two-col">
-                <ul class="feature-list">
-                    <li>기기에서 HTTP, HTTPS, SFTP 연결 진입점을 운영할 수 있습니다.</li>
-                    <li>IP 주소와 포트만 사용하는 대신 원하는 도메인이나 경로 형태의 링크를 만들 수 있습니다.</li>
-                    <li>여러 개의 링크 라우팅 규칙을 생성하고 관리할 수 있습니다.</li>
-                    <li>사용자, 로그인, 기기 승인으로 접근을 제어할 수 있습니다.</li>
-                    <li>승인된 기기와 차단된 IP를 관리할 수 있습니다.</li>
-                </ul>
-                <ul class="feature-list">
-                    <li>직접 IP 접속뿐 아니라 앱 간 연결을 통해 mFileServer와 연결할 수 있습니다.</li>
-                    <li>지원되는 원격 대상에는 터널 기반 연결을 사용할 수 있습니다.</li>
-                    <li>서버 상태와 설정을 한 곳에서 확인하고 관리할 수 있습니다.</li>
-                    <li>옵션을 켜면 재시작 뒤에도 동작을 다시 복원할 수 있습니다.</li>
-                    <li>프리미엄 업그레이드로 다중 사용자와 다중 링크 기능을 넓게 사용할 수 있습니다.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="section panel">
-            <h2>프리미엄 기능</h2>
-            <ul class="feature-list">
-                <li>로그인 필요 모드를 사용할 수 있습니다.</li>
-                <li>로그인 + 승인 모드를 사용할 수 있습니다.</li>
-                <li>더 많은 사용자를 활성화할 수 있습니다.</li>
-                <li>더 많은 링크를 활성화할 수 있습니다.</li>
-                <li>고급 접근 제어 옵션을 사용할 수 있습니다.</li>
-            </ul>
-        </section>
-
-        <section class="section panel">
-            <h2>개인 연결 관리에 맞춘 앱</h2>
-            <p>
-                mLinkServer는 개인용 연결 관리, 제한된 공유, 그리고 직접 관리하는 리소스에 대한 안전한 접근을 위해 만들어졌습니다.
-                원하는 도메인이나 경로로 링크를 구성하고, 그 링크를 원하는 대상 서버로 라우팅하며,
-                지원되는 앱 간 연결을 통해 mFileServer와도 연결할 수 있습니다.
-                서버 동작과 대부분의 데이터 처리는 사용자가 선택한 설정에 따라 기기 안에서 이루어집니다.
-            </p>
-            <p>
-                Google Play 인앱 구매는 프리미엄 기능 잠금 해제에 사용됩니다.
-            </p>
-        </section>
-
-        <section class="section panel">
-            <h2>도움말 목록</h2>
-            <p>원하는 항목을 선택하면 해당 안내 페이지로 바로 이동합니다.</p>
-            <div class="guide-list" aria-label="도움말 목록">
-                <a class="guide-item" href="./main-screen.html">
-                    <span class="guide-number">1</span>
-                    <div class="guide-copy"><strong>메인 화면 안내</strong><p>서버 시작, 접근 모드와 주요 관리 메뉴를 확인합니다.</p></div>
-                    <span class="guide-arrow">&#8594;</span>
-                </a>
-                <a class="guide-item" href="./add-link-screen.html">
-                    <span class="guide-number">2</span>
-                    <div class="guide-copy"><strong>링크 추가 안내</strong><p>대상 서버, 링크 규칙, 허용 사용자를 설정합니다.</p></div>
-                    <span class="guide-arrow">&#8594;</span>
-                </a>
-                <a class="guide-item" href="./web-admin-screen.html">
-                    <span class="guide-number">3</span>
-                    <div class="guide-copy"><strong>웹 관리자 안내</strong><p>브라우저에서 서버와 링크를 관리하는 방법입니다.</p></div>
-                    <span class="guide-arrow">&#8594;</span>
-                </a>
-                <a class="guide-item" href="./app-remote-management.html">
-                    <span class="guide-number">4</span>
-                    <div class="guide-copy"><strong>앱 원격 관리 안내</strong><p>다른 기기의 mLinkServer 앱을 설정하고 승인하여 서버를 원격 관리합니다.</p></div>
-                    <span class="guide-arrow">&#8594;</span>
-                </a>
-                <a class="guide-item" href="./external-app-connection.html">
-                    <span class="guide-number">5</span>
-                    <div class="guide-copy"><strong>외부 앱 연결 안내</strong><p>mFileServer 승인부터 외부 앱 대상 링크 추가까지 안내합니다.</p></div>
-                    <span class="guide-arrow">&#8594;</span>
-                </a>
-            </div>
-        </section>
-
-        <section class="note">
-            <h2>보안 안내</h2>
-            <p>
+</section>
+<section class="section panel">
+<h2>연결 흐름 예시</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>접속 기기</b><span>도메인 또는 경로로 요청</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>링크 규칙에 맞는 대상 선택</span></div>
+<div class="flow-item"><b>대상 서버</b><span>직접 연결 또는 승인된 외부 앱</span></div></div>
+<p>외부 네트워크에서 접속할 때는 도메인이 공유기의 공인 주소를 가리키도록 하고, 공유기가 mLinkServer의 웹 포트로 요청을 전달하도록 설정하세요. HTTPS를 사용하려면 도메인에 맞는 인증서도 필요합니다.</p></div>
+</section>
+<section class="section panel">
+<h2>주요 기능</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>기기에서 HTTP, HTTPS, SFTP 연결 진입점을 운영할 수 있습니다.</li>
+<li>IP 주소와 포트만 사용하는 대신 원하는 도메인이나 경로 형태의 링크를 만들 수 있습니다.</li>
+<li>여러 개의 링크 라우팅 규칙을 생성하고 관리할 수 있습니다.</li>
+<li>사용자, 로그인, 기기 승인으로 접근을 제어할 수 있습니다.</li>
+<li>승인된 기기와 차단된 IP를 관리할 수 있습니다.</li>
+</ul>
+<ul class="feature-list">
+<li>직접 IP 접속뿐 아니라 앱 간 연결을 통해 mFileServer와 연결할 수 있습니다.</li>
+<li>지원되는 원격 대상에는 터널 기반 연결을 사용할 수 있습니다.</li>
+<li>서버 상태와 설정을 한 곳에서 확인하고 관리할 수 있습니다.</li>
+<li>옵션을 켜면 재시작 뒤에도 동작을 다시 복원할 수 있습니다.</li>
+<li>프리미엄 업그레이드로 다중 사용자와 다중 링크 기능을 넓게 사용할 수 있습니다.</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>프리미엄 기능</h2>
+<ul class="feature-list">
+<li>로그인 필요 모드를 사용할 수 있습니다.</li>
+<li>로그인 + 승인 모드를 사용할 수 있습니다.</li>
+<li>더 많은 사용자를 활성화할 수 있습니다.</li>
+<li>더 많은 링크를 활성화할 수 있습니다.</li>
+<li>고급 접근 제어 옵션을 사용할 수 있습니다.</li>
+</ul>
+</section>
+<section class="note">
+<h2>보안 안내</h2>
+<p>
                 로컬 네트워크 밖으로 접근을 열 때는 로그인, 승인, IP 차단 기능을 신중하게 사용하세요.
                 다른 사람과 링크를 공유하기 전에는 공유기, 도메인, 포트 포워딩 설정을 꼭 다시 확인하세요.
             </p>
-        </section>
-
-        <nav class="nav-bar section" aria-label="페이지 이동">
-            <div class="nav-link disabled">
-                <span class="nav-icon">&#8592;</span>
-                <span>
-                    <span class="nav-title">이전 페이지</span><br>
-                    개요
-                </span>
-            </div>
-            <a class="nav-link" href="./main-screen.html">
-                <span>
-                    <span class="nav-title">다음 페이지</span><br>
-                    메인 화면 안내
-                </span>
-                <span class="nav-icon">&#8594;</span>
-            </a>
-        </nav>
-    </main>
+</section>
+<nav aria-label="페이지 이동" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>개요</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">다음 페이지</span><br/>메인 화면</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
 </body>
 </html>

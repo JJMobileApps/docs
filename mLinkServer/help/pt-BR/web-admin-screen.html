@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Administração web — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/web-admin-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/web-admin-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/web-admin-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/web-admin-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/web-admin-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/web-admin-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/web-admin-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/web-admin-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/web-admin-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/web-admin-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/web-admin-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/web-admin-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Administração web" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Visão geral</a>
+<div class="languages"><label for="help-language">Idioma</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option selected="" value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navegação na página" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Página anterior</span><br/>Adicionar um link</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">Próxima página</span><br/>Gerenciamento remoto pelo aplicativo</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero" id="web-admin-management">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Administração web</h1>
+<p class="lead">Abra o endereço do servidor seguido de /admin, faça login com uma conta de administrador e aprove o navegador no dispositivo do servidor.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/app_img03.png" rel="noopener" target="_blank"><img alt="Página de administração da web mLinkServer" decoding="async" height="2624" loading="lazy" src="../img/app_img03.png" width="1280"/></a>
+<figcaption>Exemplo de tela de administração web em inglês. Os endereços e conta são dados demonstrativos.</figcaption></figure>
+<div class="detail-copy">
+<h2>Controles da tela</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>Configurar a partir de um navegador</h3>
+<p>Você pode abrir a página de administração em um navegador da web e gerenciar configurações do servidor, regras de link,
+                            contas de usuário e conexões de aplicativos externos sem usar a tela do aplicativo Android diretamente.</p>
+<ul class="feature-list">
+<li>Abra a página de administração usando o endereço do servidor seguido de <code>/admin</code>.</li>
+<li>Use-o para adicionar links, revisar regras de links e gerenciar usuários em uma tela maior.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Apenas navegadores aprovados</h3>
+<p>A página de administração da web só pode ser aberta em uma sessão de navegador aprovada.
+                            Um navegador deve passar pelo fluxo de aprovação antes de poder acessar a página de administração.</p>
+<ul class="feature-list">
+<li>Mesmo que o servidor esteja acessível na rede, um navegador não aprovado não poderá entrar diretamente na página de administração.</li>
+<li>A aprovação ajuda a proteger a página de gerenciamento contra tentativas de acesso inesperadas.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>A aprovação ainda é necessária no modo Permitir tudo</h3>
+<p>Definir o modo de acesso do servidor como <strong>Permitir tudo</strong> não ignora o processo de aprovação da página administrativa.
+                            A página de administração sempre requer sua própria etapa de aprovação do navegador.</p>
+<ul class="feature-list">
+<li><strong>Permitir tudo</strong> remove restrições para acesso normal ao link.</li>
+<li>A página de administração permanece protegida separadamente porque controla a configuração do servidor.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>O que você pode gerenciar</h3>
+<p>A página de administração da web dá acesso às mesmas áreas principais de gerenciamento mostradas no aplicativo:
+                            gerenciamento de servidor, lista de links, gerenciamento de usuários e status de conexão de aplicativo externo.</p>
+<ul class="feature-list">
+<li>Revise os links atuais e adicione novos.</li>
+<li>Verifique os usuários habilitados e atualize as configurações de acesso.</li>
+<li>Monitore conexões de aplicativos externos aprovados.</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>Uso recomendado</h2>
+<ul class="feature-list">
+<li>Use o aplicativo móvel primeiro para iniciar o servidor e aprovar o navegador.</li>
+<li>Use a página de administração da web quando desejar uma tela maior para alterações repetidas de regras e usuários.</li>
+<li>Saia da página de administração do navegador ao terminar sessões de acesso compartilhado ou temporário.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Nota de segurança</h2>
+<p>A página de administração é mais sensível que o acesso normal ao link porque pode alterar o comportamento do servidor.
+                Mantenha a aprovação do navegador ativada e revise os dispositivos ou navegadores aprovados sempre que compartilhar o servidor em uma rede mais ampla.</p>
+</section>
+<nav aria-label="Navegação na página" class="nav-bar"><a class="nav-link" href="./add-link-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Página anterior</span><br/>Adicionar um link</span></a><a class="nav-link" href="./app-remote-management.html" rel="next"><span><span class="nav-title">Próxima página</span><br/>Gerenciamento remoto pelo aplicativo</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

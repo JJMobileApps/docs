@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><title>外部应用连接 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/external-app-connection.html" hreflang="en" rel="alternate"/>
+<link href="../ko/external-app-connection.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/external-app-connection.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/external-app-connection.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/external-app-connection.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/external-app-connection.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/external-app-connection.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/external-app-connection.html" hreflang="fr" rel="alternate"/>
+<link href="../de/external-app-connection.html" hreflang="de" rel="alternate"/>
+<link href="../ru/external-app-connection.html" hreflang="ru" rel="alternate"/>
+<link href="../id/external-app-connection.html" hreflang="id" rel="alternate"/>
+<link href="../hi/external-app-connection.html" hreflang="hi" rel="alternate"/>
+<meta content="连接外部应用程序作为链接目标" name="description"/></head><body><main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概述</a>
+<div class="languages"><label for="help-language">语言</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option selected="" value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="页面导航" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">上一页</span><br/>应用远程管理</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">概述</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow" data-help-id="external-example">mFileServer 示例</div>
+<h1 data-help-id="external-title">连接外部应用程序作为链接目标</h1>
+<p class="screen-note" data-help-id="external-screens">截图使用英文界面和演示数据。使用您自己的服务器的地址、端口和帐户。</p>
+<p class="lead" data-help-id="external-lead">按照以下 5 个步骤连接 mFileServer，在 mLinkServer 中完成审批，再为其中正在运行的服务器创建并发布链接。</p>
+<p data-help-id="external-difference"><strong>外部应用程序连接</strong>会将链接收到的请求转发到其他应用的服务器。<a href="./app-remote-management.html">应用远程管理</a>则用于通过另一台设备上的 mLinkServer 管理本服务器的设置。请根据您的目的选择相应指南。</p>
+<div class="flow" data-help-id="external-summary"><a class="flow-item" href="#external-setup"><span class="flow-num">1</span><span>设置 mFileServer 连接</span></a><a class="flow-item" href="#external-approve"><span class="flow-num">2</span><span>在 mLinkServer 中审批</span></a><a class="flow-item" href="#external-status"><span class="flow-num">3</span><span>确认连接状态</span></a><a class="flow-item" href="#external-target"><span class="flow-num">4</span><span>选择链接目标</span></a><a class="flow-item" href="#external-save"><span class="flow-num">5</span><span>保存并测试链接</span></a></div></section>
+<section class="section panel">
+<h2 data-help-id="external-before-title">开始之前</h2>
+<ul class="feature-list">
+<li data-help-id="external-before-web">启动 mLinkServer 中的 HTTP 或 HTTPS Web 服务器。外部应用程序将其批准请求发送到此地址。</li>
+<li data-help-id="external-before-network">请确认 mFileServer 能访问 mLinkServer 的地址和端口。如果两个应用位于不同设备上，请使用 mFileServer 所在设备能够访问的地址。</li>
+<li data-help-id="external-before-target">在mFileServer中启动要发布的服务器，例如WebDAV。批准应用程序不会启动该服务器。</li></ul></section>
+<section class="section panel external-guide">
+<h2 data-help-id="external-steps-title">分步设置</h2>
+<div class="steps">
+<article class="step" data-help-id="external-step-1" id="external-setup">
+<div class="step-num">1</div>
+<div class="step-content">
+<h3>设置 mFileServer 连接</h3>
+<p data-help-id="external-setup-open">在 mFileServer 的设置中打开 <strong>mLinkServer Settings</strong>，然后开启 <strong>Enabled</strong>。</p>
+<ul class="feature-list">
+<li data-help-id="external-setup-url">在 <strong>mLinkServer Server URL</strong> 中输入 mLinkServer 的网页服务器地址，包括协议和端口。例如：<code>http://192.168.0.10:8080</code>。请替换为您实际使用的服务器地址。</li>
+<li data-help-id="external-setup-check">点击 <strong>Check Connection</strong>。成功发送审批请求后，英文界面会显示 <code>Approval request sent. Waiting for approval.</code>。</li></ul>
+<figure class="screenshot"><a href="../img/app_img04.png" rel="noopener" target="_blank"><img alt="mFileServer 等待 mLinkServer 批准" decoding="async" height="293" loading="lazy" src="../img/app_img04.png" width="353"/></a><figcaption data-help-id="external-setup-image-caption">该应用程序正在等待批准。在 mLinkServer 设备上继续。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-2" id="external-approve">
+<div class="step-num">2</div>
+<div class="step-content">
+<h3>在 mLinkServer 中审批</h3>
+<p data-help-id="external-approve-open">在运行 mLinkServer 的设备上，从主界面打开<strong>外部应用程序连接</strong>，查看<strong>待审批</strong>列表。</p>
+<ul class="feature-list">
+<li data-help-id="external-approve-rename">使用<strong>重命名</strong>为请求设置易于识别的名称，例如 <code>home-files</code>。第 4 步选择链接目标时会显示此名称。多台设备请使用不同名称。</li>
+<li data-help-id="external-approve-verify">确认设备和 IP 地址后，点击<strong>批准</strong>。请拒绝不认识的设备发来的请求。</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_3.png" rel="noopener" target="_blank"><img alt="mLinkServer 中待处理的外部应用程序请求" decoding="async" height="321" loading="lazy" src="../img/app_img04_3.png" width="361"/></a><figcaption data-help-id="external-approve-image-caption">在批准之前检查请求设备。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-3" id="external-status">
+<div class="step-num">3</div>
+<div class="step-content">
+<h3>确认连接状态</h3>
+<p data-help-id="external-status-check">返回 mFileServer，再次点击 <strong>Check Connection</strong> 或刷新状态。英文界面显示 <code>Approved. Tunnel connected.</code>，即表示审批和隧道连接均已完成。</p>
+<p data-help-id="external-status-waiting">如果审批仍处于等待状态，请检查 mLinkServer 设备上的请求并确保其 Web 服务器仍在运行。</p>
+<figure class="screenshot"><a href="../img/app_img04_4.png" rel="noopener" target="_blank"><img alt="mFileServer 报告已批准且已连接的隧道" decoding="async" height="289" loading="lazy" src="../img/app_img04_4.png" width="353"/></a><figcaption data-help-id="external-status-image-caption">创建链接之前确认连接。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-4" id="external-target">
+<div class="step-num">4</div>
+<div class="step-content">
+<h3>选择链接目标</h3>
+<p data-help-id="external-target-open">在 mLinkServer 中打开<strong>添加链接</strong>。在<strong>目标</strong>设置下，将<strong>连接类型</strong>设为<strong>外部应用程序连接</strong>。</p>
+<ul class="feature-list">
+<li data-help-id="external-target-app">在<strong>批准的外部应用程序</strong>中选择第 2 步设置的名称，然后从<strong>运行服务器</strong>中选择请求要转发到的服务器。</li>
+<li data-help-id="external-target-missing">如果列表中没有您要选择的服务器，请先在 mFileServer 中启动该服务器，再刷新列表或重新检查连接。</li>
+<li data-help-id="external-target-test">点击<strong>测试连接</strong>，确认所选服务器能否响应。</li></ul>
+<figure class="screenshot"><a href="../img/app_img04_5.png" rel="noopener" target="_blank"><img alt="链接目标选择已批准的应用程序并运行服务器" decoding="async" height="310" loading="lazy" src="../img/app_img04_5.png" width="359"/></a><figcaption data-help-id="external-target-image-caption">此示例选择正在运行的 WebDAV 服务器。选择您要发布的服务器。</figcaption></figure></div></article>
+<article class="step" data-help-id="external-step-5" id="external-save">
+<div class="step-num">5</div>
+<div class="step-content">
+<h3>保存并测试链接</h3>
+<p data-help-id="external-save-fields">设置公开的域名或路径、匹配方式和允许访问的用户，然后保存。各字段的详细说明请参阅<a href="./add-link-screen.html">添加链接</a>。</p>
+<ul class="feature-list">
+<li data-help-id="external-save-unique">选择不与现有链接重叠的链接值。对于选定用户访问，请授予帐户使用此链接的权限。</li>
+<li data-help-id="external-save-client">从客户端打开保存的链接。根据需要完成登录和设备审批，然后确认目标服务器能够响应。</li>
+<li data-help-id="external-save-running">请保持 mLinkServer、外部应用连接和目标服务器正常运行。即使应用已获批准，连接断开或目标服务器停止后也无法通过链接访问。</li></ul></div></article></div></section>
+<section class="note">
+<h2 data-help-id="external-trouble-title">故障排除</h2>
+<ul class="feature-list">
+<li data-help-id="external-trouble-request"><strong> 未出现批准请求。</strong> 检查 mLinkServer Web 服务器、URL、端口和来自 mFileServer 设备的网络连接。</li>
+<li data-help-id="external-trouble-tunnel"><strong>应用已获批准但未连接。</strong> 在 mFileServer 中再次点击 <strong>Check Connection</strong>，并确认该应用仍在 mLinkServer 的已批准应用列表中。</li>
+<li data-help-id="external-trouble-server"><strong> 未列出正在运行的服务器。</strong> 启动 mFileServer 中所需的服务器，然后刷新列表或再次检查连接。</li></ul></section>
+<nav aria-label="页面导航" class="nav-bar"><a class="nav-link" href="./app-remote-management.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">上一页</span><br/>应用远程管理</span></a><a class="nav-link" href="./index.html"><span><span class="nav-title">概述</span><br/>mLinkServer</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main></body></html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Gestion à distance depuis l’application — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="Guide de gestion des applications à distance" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Présentation</a>
+<div class="languages"><label for="help-language">Langue</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option selected="" value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigation dans les pages" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Page précédente</span><br/>Administration web</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Page suivante</span><br/>Connexion d’applications externes</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>Guide de gestion des applications à distance</h1>
+<p class="screen-note">Les captures d'écran montrent l'interface en anglais avec des données de démonstration. Suivez les emplacements du menu et utilisez votre propre adresse de serveur et votre propre compte.</p>
+<p>Utilisez mLinkServer sur un autre appareil pour gérer votre serveur avec les mêmes écrans d'application familiers. Gérez les liens, le SFTP, les utilisateurs et les approbations des appareils à distance. La page d'administration Web existante reste disponible.</p>
+<div class="guide-links"><a href="#remote-app-steps">Configurer la gestion des applications à distance</a><a href="./web-admin-screen.html">Guide de l'administrateur Web</a></div>
+<div class="prerequisites">
+<h3>Préparez d’abord le périphérique serveur</h3>
+<p>Le périphérique serveur <strong></strong> exécute vos liens ; le dispositif de gestion <strong></strong> est l'autre appareil que vous utilisez pour le contrôler. Démarrez le serveur Web dans mLinkServer sur le périphérique serveur et vérifiez que votre compte dispose des privilèges d'administrateur <strong></strong> dans la gestion des utilisateurs. Installez mLinkServer sur le périphérique de gestion et assurez-vous qu'il peut atteindre l'adresse Web et le port du serveur. Exécuter uniquement SFTP ne suffit pas pour la gestion des applications à distance.</p>
+<p>La gestion des applications à distance nécessite que <strong>Premium soit actif sur le périphérique serveur</strong>.</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>Activer la gestion à distance dans Paramètres</h3>
+<p>Sur le périphérique de gestion, ouvrez le menu → <strong>Paramètres</strong> et activez <strong>Gestion à distance</strong>. Saisissez l'adresse du serveur, le nom d'utilisateur de l'administrateur, le mot de passe et le nom de l'application de gestion. Choisissez un nom d'application qui identifie cet appareil sur le serveur.</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="Paramètres de connexion de gestion à distance" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>Utilisez l'adresse du serveur Web sans chemin spécifique au lien. Exemple : <code>https://link.example.com:17000</code>. L'adresse et le compte IP dans la capture d'écran sont des données de démonstration.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>Enregistrez et connectez-vous pour demander l’approbation</h3>
+<p>Appuyez sur <strong>Enregistrez et connectez-vous</strong>. Une application de gestion qui se connecte pour la première fois doit être approuvée sur le serveur. L'écran principal affiche l'adresse du serveur avec l'état <strong>Non approuvé</strong> pendant que vous attendez.</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="Appareil de gestion en attente d'approbation" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>Les contrôles du serveur restent masqués et le bouton de redémarrage du serveur Web est désactivé jusqu'à ce que l'approbation et la connexion réussissent.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>Approuver l'application sur le périphérique serveur</h3>
+<p>Sur le périphérique serveur, ouvrez <strong>Approbation de l'appareil</strong> dans mLinkServer et vérifiez la liste <strong>En attente</strong>. Vérifiez le compte administrateur et le nom de l'application de gestion, puis appuyez sur <strong>Approuver</strong>. Effectuez cette étape sur le périphérique serveur.</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="Périphérique serveur approuvant l'application de gestion" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>Cet exemple approuve le téléphone distant pour le compte administrateur. Un compte utilisateur standard ne peut pas se connecter pour la gestion du serveur distant.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>Actualiser et gérer le serveur</h3>
+<p>Revenez au périphérique de gestion et appuyez sur <strong>Actualiser</strong> sur l'écran principal. L'état à côté de l'adresse du serveur devient <strong>Connecté</strong> et l'application charge les paramètres et les liens actuels du serveur. Vous n'avez pas besoin de saisir à nouveau le mot de passe après l'approbation.</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="Écran de gestion du serveur distant connecté" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>Démarrez ou arrêtez SFTP, configurez SOCKS5, modifiez les liens et gérez les approbations des appareils, les adresses IP bloquées, les utilisateurs et les connexions d'applications externes sur le serveur.</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>Après la connexion</h2>
+<ul class="feature-list">
+<li><strong>Actualiser</strong> vérifie l'état de connexion et d'approbation et recharge les informations du serveur. <strong>Redémarrer le serveur Web</strong> redémarre le serveur Web distant. Le redémarrage n'est pas disponible en cas de déconnexion.</li>
+<li>Pour <strong>Déconnecté</strong>, vérifiez que le service Web du serveur est en cours d'exécution et vérifiez son adresse, son port, son réseau et sa redirection de port. Si le serveur est arrêté, démarrez-le d'abord sur le périphérique serveur.</li>
+<li>Pour une erreur de certificat <strong>HTTPS</strong>, utilisez la vérification du certificat dans Paramètres pour vérifier l'adresse du serveur et le certificat avant de décider de lui faire confiance.</li>
+<li>Le mode distant utilise les liens et les paramètres du serveur connecté. Les tests de lien s'exécutent également sur le serveur et renvoient leurs résultats. Désactivez le bouton Gestion à distance pour revenir au mode local du périphérique de gestion.</li>
+</ul></div>
+</section>
+<nav aria-label="Navigation dans les pages" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Page précédente</span><br/>Administration web</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Page suivante</span><br/>Connexion d’applications externes</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Adicionar um link — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Adicionar um link" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Visão geral</a>
+<div class="languages"><label for="help-language">Idioma</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option selected="" value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navegação na página" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Página anterior</span><br/>Tela principal</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">Próxima página</span><br/>Administração web</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Adicionar um link</h1>
+<p class="lead">Escolha para onde vão as solicitações, o link público que corresponde a elas e quem pode se conectar.</p>
+<p class="screen-note">Os endereços IP, as portas e os nomes abaixo são exemplos. Use as configurações reais do seu servidor.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/pt-BR/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer adicionar tela de link" decoding="async" height="2400" loading="lazy" src="../img/pt-BR/add-link.png" width="1080"/></a>
+<figcaption>Exemplo de tela do aplicativo. Role para baixo no aplicativo para ver configurações e controles adicionais.</figcaption></figure>
+<div class="detail-copy">
+<h2>Controles da tela</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>Destino</h3>
+<p>Defina o endereço do servidor original que receberá a solicitação encaminhada.</p>
+<ul class="feature-list">
+<li><strong>Tipo de conexão:</strong> Escolha acesso direto IP/domínio ou um destino de aplicativo externo conectado.</li>
+<li><strong>Protocolo:</strong> Selecione <code>http</code>, <code>https</code> ou <code>sftp</code> com base no servidor ao qual deseja se conectar.</li>
+<li><strong>Endereço IP / Porta:</strong> Insira o host e a porta de destino reais.</li>
+<li><strong>Usar o IP deste dispositivo:</strong> Preenche automaticamente o endereço IP deste dispositivo quando o servidor de destino é executado nele.</li>
+<li><strong>Testar conexão:</strong> Verifique se o servidor de destino pode ser alcançado antes de salvar o link.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Link</h3>
+<p>Defina o domínio público, o caminho ou o nome da conexão que os usuários usarão para acessar esta regra.</p>
+<ul class="feature-list">
+<li><strong>Tipo de correspondência:</strong> Escolha se a regra corresponde a um domínio/host ou a um caminho local.</li>
+<li><strong>Link:</strong> Insira o fragmento de endereço a ser publicado, como <code>cloud.abc.com</code> ou <code>abc.com/aaa</code>.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Usuários</h3>
+<p>Escolha quais usuários podem usar esta regra de link.</p>
+<ul class="feature-list">
+<li><strong>Todos os usuários:</strong> Todos os usuários permitidos pelo modo de acesso atual podem usar este link. Os requisitos de login e aprovação continuam valendo.</li>
+<li><strong>Usuários selecionados:</strong> Limite esta regra apenas a contas específicas.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Configurar e usar um link SFTP</h3>
+<p>Para usar um link SFTP, o servidor mLinkServer SFTP deve estar em execução. Para um link SFTP, registre um nome de conexão em vez de um domínio ou caminho.</p>
+<ul class="feature-list">
+<li><strong>Registre o link:</strong> Selecione <code>sftp</code> como o protocolo e insira apenas um nome de conexão para o link. Exemplo: <code>linkname</code></li>
+<li><strong>Conecte-se com um cliente SFTP:</strong> Conecte o cliente SFTP a <code>192.168.0.10:2222</code>.</li>
+<li><strong>Insira o nome de usuário:</strong> Prefixe o nome de usuário SFTP real com <code>linkname/</code>. Exemplo: <code>linkname/sftpuser</code></li>
+<li><strong>Quando o login e a aprovação estão ativados:</strong> O servidor da web também deve estar em execução. Em um navegador da web, abra <code>http://192.168.0.10:8080/linkname</code>, faça login e conclua a aprovação do dispositivo, se necessário, antes de conectar-se ao cliente SFTP.</li>
+<li><strong>Escopo de aprovação:</strong> A aprovação de acesso concluída na web se aplica a conexões de cliente SFTP do mesmo endereço IP.</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>Antes de salvar</h2>
+<ul class="feature-list">
+<li>Certifique-se de que o servidor de destino esteja em execução e acessível no protocolo e na porta selecionados.</li>
+<li>Escolha um valor de link que não se sobreponha a uma regra existente.</li>
+<li>Revise quais usuários podem acessar a regra antes de salvar.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Dica de roteamento</h2>
+<p>Mantenha o conceito de destino e de link separados. O destino é o servidor de destino original.
+                O link é o domínio público, caminho ou nome de conexão que aponta para esse destino.</p>
+</section>
+<nav aria-label="Navegação na página" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Página anterior</span><br/>Tela principal</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">Próxima página</span><br/>Administração web</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

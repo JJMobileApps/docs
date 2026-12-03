@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Écran principal — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/main-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/main-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/main-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/main-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/main-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/main-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/main-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/main-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/main-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/main-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/main-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/main-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Écran principal" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Présentation</a>
+<div class="languages"><label for="help-language">Langue</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option selected="" value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigation dans les pages" class="nav-bar"><a class="nav-link" href="./index.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Page précédente</span><br/>Présentation</span></a><a class="nav-link" href="./add-link-screen.html" rel="next"><span><span class="nav-title">Page suivante</span><br/>Ajouter un lien</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Écran principal</h1>
+<p class="lead">Démarrez les serveurs, choisissez un mode d'accès et gérez les liens et les utilisateurs.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/fr/main.png" rel="noopener" target="_blank"><img alt="Guide de l'écran principal du mLinkServer" decoding="async" height="2400" loading="lazy" src="../img/fr/main.png" width="1080"/></a>
+<figcaption>Exemple d'écran d'application. Faites défiler l'application vers le bas pour voir des paramètres et des commandes supplémentaires.</figcaption></figure>
+<div class="detail-copy">
+<h2>Commandes de l’écran</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>Démarrez les serveurs HTTP et SFTP</h3>
+<p>Vérifiez le protocole et le port, puis utilisez les boutons de démarrage pour exécuter le serveur dont vous avez besoin.</p>
+<ul class="feature-list">
+<li>Pour publier un lien web, le serveur HTTP ou HTTPS doit être activé.</li>
+<li>Pour publier un lien SFTP, le serveur SFTP doit être activé.</li>
+<li>Si une connexion est requise, le serveur HTTP ou HTTPS doit être activé.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Mode d'accès et approbation de l'appareil</h3>
+<p>Définissez le mode d'accès et gérez l'approbation des appareils à partir de cette section.</p>
+<p><strong>Mode</strong></p>
+<ul class="feature-list">
+<li><strong>Tout autoriser:</strong> Il n'y a aucune restriction sur l'accès normal au lien ou les tentatives de connexion.</li>
+<li><strong>Connexion requise:</strong> Les utilisateurs doivent se connecter avec un compte configuré dans mLinkServer.</li>
+<li><strong>Connexion + Approbation:</strong> Les utilisateurs doivent se connecter et également être approuvés par l'administrateur.</li>
+</ul>
+<p><strong>Approbation de l'appareil</strong></p>
+<p>En mode Connexion + Approbation, un utilisateur demandé doit être approuvé avant que l'accès ne soit autorisé. L'accès au lien est jugé ensemble par l'utilisateur et le IP.</p>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Blocage des IP après échecs de connexion</h3>
+<p>Des échecs de connexion répétés dans mLinkServer ou sur un serveur connecté peuvent déclencher le blocage de IP. Cette fonctionnalité ne s'applique pas au SOCKS5. Définissez le seuil de défaillance et la durée du blocage selon vos besoins.</p>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Liste de liens</h3>
+<p>Créez et gérez les liens que les utilisateurs ouvriront. Chaque règle définit le lien public et le serveur cible qui reçoit la requête transférée.</p>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Gestion des utilisateurs</h3>
+<p>Ajoutez des utilisateurs pour accéder à la connexion et décidez quels liens chaque utilisateur peut utiliser.</p>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Connexion à une application externe</h3>
+<p>Lorsqu'une application externe telle que mFileServer demande une connexion à ce mLinkServer, vous pouvez l'approuver ou la refuser à partir de cette section.</p>
+</div>
+</article>
+<article class="step">
+<h3>proxy SOCKS5</h3>
+<p>Activez le proxy SOCKS5 et configurez l'adresse du serveur et le port SOCKS5 dans votre client. Ouvrez le bouton point d'interrogation sur l'écran principal de l'application pour obtenir les instructions de configuration du client.</p></article></div>
+</div></section>
+<section class="section panel">
+<h2>Ordre d'installation de base</h2>
+<ul class="feature-list">
+<li><strong>1. Vérifiez les ports du serveur : </strong>. Assurez-vous que les ports HTTP et SFTP n'entrent pas en conflit avec d'autres applications.</li>
+<li><strong>2. Choisissez le mode de sécurité : </strong> Pour un accès extérieur, Connexion requise ou Connexion + Approbation est généralement le choix le plus sûr.</li>
+<li><strong>3. Créer des utilisateurs :</strong> Ajoutez d'abord des comptes lorsque vous envisagez de protéger les liens avec la connexion.</li>
+<li><strong>4. Créer des liens : </strong> Définissez le nom de connexion du domaine public, du chemin ou du SFTP et pointez-le vers le serveur cible.</li>
+<li><strong>5. Approuver les appareils ou les navigateurs : </strong> Approbation complète lorsque des applications externes ou un accès administrateur au navigateur sont demandés.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Note de sécurité</h2>
+<p>Avant de partager des liens en dehors de votre réseau local, vérifiez les paramètres de domaine, de redirection de port, de connexion, d'approbation, de blocage IP et de secret partagé.</p>
+</section>
+<nav aria-label="Navigation dans les pages" class="nav-bar"><a class="nav-link" href="./index.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Page précédente</span><br/>Présentation</span></a><a class="nav-link" href="./add-link-screen.html" rel="next"><span><span class="nav-title">Page suivante</span><br/>Ajouter un lien</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

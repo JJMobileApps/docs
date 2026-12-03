@@ -1,362 +1,107 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ko">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>mLinkServer 도움말</title>
-    <style>
-        :root {
-            --bg-top: #edf7ef;
-            --bg-bottom: #f7fbf8;
-            --panel: rgba(255, 255, 255, 0.94);
-            --ink: #1c1f23;
-            --muted: #59615c;
-            --line: #d6e4da;
-            --brand: #2e7d32;
-            --brand-soft: #dff0e3;
-            --brand-strong: #1f5f24;
-            --warn: #8a4a10;
-            --warn-soft: #fff7e8;
-            --shadow: 0 24px 60px rgba(45, 100, 55, 0.14);
-            --radius-xl: 28px;
-            --radius-lg: 20px;
-            --max-width: 1120px;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: "Segoe UI", "Noto Sans KR", sans-serif;
-            color: var(--ink);
-            background:
-                radial-gradient(circle at top left, #ffffff 0, #ffffff 12%, transparent 42%),
-                linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 60%, #eef6f0 100%);
-        }
-
-        a {
-            color: var(--brand);
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .page {
-            width: min(calc(100% - 32px), var(--max-width));
-            margin: 0 auto;
-            padding: 28px 0 56px;
-        }
-
-        .hero,
-        .panel,
-        .note,
-        .nav-bar {
-            background: var(--panel);
-            border: 1px solid rgba(255, 255, 255, 0.76);
-            border-radius: var(--radius-xl);
-            box-shadow: var(--shadow);
-            backdrop-filter: blur(10px);
-        }
-
-        .hero {
-            width: fit-content;
-            max-width: 100%;
-            margin: 0 auto;
-            padding: 18px;
-        }
-
-        .nav-bar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px;
-            padding: 14px 18px;
-            margin-bottom: 22px;
-        }
-
-        .nav-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            min-height: 46px;
-            padding: 0 16px;
-            border-radius: 999px;
-            background: #fff;
-            border: 1px solid var(--line);
-            color: var(--brand);
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .nav-link.disabled {
-            color: #9aa3b8;
-            pointer-events: none;
-            background: #f3f5fb;
-        }
-
-        .nav-icon {
-            width: 28px;
-            height: 28px;
-            display: inline-grid;
-            place-items: center;
-            border-radius: 50%;
-            background: var(--brand-soft);
-            color: var(--brand-strong);
-            font-size: 16px;
-            font-weight: 900;
-        }
-
-        .nav-title {
-            color: var(--muted);
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        h2 {
-            margin: 0 0 14px;
-            font-size: 28px;
-        }
-
-        h3 {
-            margin: 0 0 8px;
-            font-size: 19px;
-        }
-
-        p,
-        li {
-            color: var(--muted);
-            font-size: 16px;
-            line-height: 1.8;
-        }
-
-        .screenshot {
-            margin: 0;
-        }
-
-        .screenshot img {
-            display: block;
-            width: 100%;
-            max-width: 760px;
-            height: auto;
-            margin: 0 auto;
-            border-radius: 24px;
-            border: 1px solid var(--line);
-            background: #fff;
-        }
-
-        .section {
-            margin-top: 24px;
-        }
-
-        .panel {
-            padding: 28px;
-        }
-
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
-            margin-top: 16px;
-        }
-
-        .step {
-            display: grid;
-            grid-template-columns: 46px minmax(0, 1fr);
-            gap: 14px;
-            min-height: 120px;
-            padding: 18px;
-            border: 1px solid var(--line);
-            border-radius: var(--radius-lg);
-            background: #fff;
-        }
-
-        .step-num {
-            width: 46px;
-            height: 46px;
-            display: grid;
-            place-items: center;
-            border-radius: 50%;
-            background: var(--brand-soft);
-            color: var(--brand-strong);
-            font-size: 22px;
-            font-weight: 900;
-        }
-
-        .feature-list {
-            margin: 0;
-            padding-left: 20px;
-        }
-
-        .feature-list li {
-            margin: 8px 0;
-        }
-
-        .note {
-            margin-top: 24px;
-            padding: 24px 28px;
-            background: linear-gradient(180deg, var(--warn-soft), #fffdf7);
-            border-color: #f0d9ad;
-        }
-
-        .note h2 {
-            color: var(--warn);
-        }
-
-        @media (max-width: 860px) {
-            .steps {
-                grid-template-columns: 1fr;
-            }
-
-            .nav-bar {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .nav-link {
-                justify-content: center;
-            }
-        }
-
-        @media (max-width: 640px) {
-            .page {
-                width: min(calc(100% - 20px), var(--max-width));
-                padding-top: 20px;
-                padding-bottom: 40px;
-            }
-
-            .hero,
-            .panel,
-            .note,
-            .nav-bar {
-                padding: 20px;
-                border-radius: 22px;
-            }
-
-            h2 {
-                font-size: 24px;
-            }
-
-            .step {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>링크 추가 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="링크 추가" name="description"/></head>
 <body>
-    <main class="page">
-        <nav class="nav-bar" aria-label="페이지 이동">
-            <a class="nav-link" href="./main-screen.html">
-                <span class="nav-icon">&#8592;</span>
-                <span>
-                    <span class="nav-title">이전 페이지</span><br>
-                    메인 화면 안내
-                </span>
-            </a>
-            <a class="nav-link" href="./web-admin-screen.html">
-                <span>
-                    <span class="nav-title">다음 페이지</span><br>
-                    웹 관리자 안내
-                </span>
-                <span class="nav-icon">&#8594;</span>
-            </a>
-        </nav>
-
-        <section class="hero">
-            <figure class="screenshot">
-                <img src="../img/app_img02.png" alt="mLinkServer 링크 추가 화면">
-            </figure>
-        </section>
-
-        <section class="section panel">
-            <h2>링크 추가 화면 안내</h2>
-            <div class="steps">
-                <article class="step">
-                    <div class="step-num">1</div>
-                    <div>
-                        <h3>대상</h3>
-                        <p>전달된 요청을 실제로 받을 원본 서버 주소를 설정합니다.</p>
-                        <ul class="feature-list">
-                            <li><strong>연결 방식:</strong> 직접 IP/도메인 접속인지, 연결된 외부 앱 대상인지 선택합니다.</li>
-                            <li><strong>프로토콜:</strong> 연결하려는 서버에 맞춰 `http`, `https`, `sftp` 중 하나를 고릅니다.</li>
-                            <li><strong>IP 주소 / 포트:</strong> 실제 대상 호스트와 포트를 입력합니다.</li>
-                            <li><strong>이 기기 IP 사용:</strong> 대상 서버가 이 기기에서 실행 중일 때 현재 기기 IP를 자동으로 채웁니다.</li>
-                            <li><strong>연결 테스트:</strong> 링크를 저장하기 전에 대상 서버에 도달할 수 있는지 확인합니다.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="step">
-                    <div class="step-num">2</div>
-                    <div>
-                        <h3>링크</h3>
-                        <p>사용자가 이 규칙에 접근할 때 사용할 공개 도메인, 경로, 또는 연결 이름을 설정합니다.</p>
-                        <ul class="feature-list">
-                            <li><strong>매치 방식:</strong> 도메인/호스트 기준인지, 로컬 경로 기준인지 선택합니다.</li>
-                            <li><strong>링크:</strong> `cloud.abc.com` 또는 `abc.com/aaa` 같은 공개 주소 조각을 입력합니다.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="step">
-                    <div class="step-num">3</div>
-                    <div>
-                        <h3>사용자</h3>
-                        <p>이 링크 규칙을 사용할 수 있는 사용자를 선택합니다.</p>
-                        <ul class="feature-list">
-                            <li><strong>모든 사용자:</strong> 현재 접근 모드 조건을 만족하는 모든 승인 계정에 허용합니다.</li>
-                            <li><strong>선택한 사용자:</strong> 특정 계정으로만 이 규칙 사용을 제한합니다.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="step">
-                    <div class="step-num">4</div>
-                    <div>
-                        <h3>SFTP 링크 설정 및 이용</h3>
-                        <p>SFTP 링크를 사용하려면 먼저 mLinkServer의 SFTP 서버가 실행 중이어야 합니다. SFTP 링크에는 도메인이나 경로 대신 연결 이름을 등록합니다.</p>
-                        <ul class="feature-list">
-                            <li><strong>링크 등록:</strong> 프로토콜은 <code>sftp</code>를 선택하고, 링크에는 연결 이름만 입력합니다. 예: <code>linkname</code></li>
-                            <li><strong>SFTP 클라이언트 접속:</strong> SFTP 클라이언트에서 <code>mLinkServer 주소:SFTP 포트</code>로 접속합니다.</li>
-                            <li><strong>사용자명 입력:</strong> 사용자명 앞에 <code>연결이름/</code>을 붙여 입력합니다. 예: <code>linkname/sftpuser</code></li>
-                            <li><strong>로그인 및 승인 사용 시:</strong> mLinkServer를 로그인 후 이용하도록 설정했다면 웹 서버도 실행해야 합니다. 웹 브라우저에서 <code>mLinkServer주소/linkname</code>으로 접속해 로그인하고, 필요한 경우 기기 승인을 완료한 뒤 SFTP 클라이언트로 접속합니다. 예: <code>http://192.168.0.10:8080/linkname</code></li>
-                            <li><strong>승인 기준:</strong> 웹에서 완료한 이용 승인은 동일한 IP 주소에서 접속하는 SFTP 클라이언트에 적용됩니다.</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="section panel">
-            <h2>저장 전 확인</h2>
-            <ul class="feature-list">
-                <li>대상 서버가 선택한 프로토콜과 포트에서 실행 중이며 접근 가능한지 확인하세요.</li>
-                <li>기존 규칙과 겹치지 않는 링크 값을 선택하세요.</li>
-                <li>저장하기 전에 어떤 사용자가 이 규칙에 접근할 수 있는지 다시 확인하세요.</li>
-            </ul>
-        </section>
-
-        <section class="note">
-            <h2>라우팅 팁</h2>
-            <p>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 개요</a>
+<div class="languages"><label for="help-language">언어</label><select id="help-language"><option value="en">English</option><option selected="" value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="페이지 이동" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">이전 페이지</span><br/>메인 화면</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">다음 페이지</span><br/>웹 관리자</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>링크 추가</h1>
+<p class="lead">요청을 전달할 대상 서버, 공개할 링크, 접속할 수 있는 사용자를 설정합니다.</p>
+<p class="screen-note">아래 IP 주소, 포트, 이름은 예시입니다. 실제 사용하는 서버 설정에 맞게 입력하세요.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/ko/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer 링크 추가 화면" decoding="async" height="2400" loading="lazy" src="../img/ko/add-link.png" width="1080"/></a>
+<figcaption>앱 화면 예시입니다. 기기의 크기와 설정에 따라 일부 항목은 아래로 스크롤해야 표시됩니다.</figcaption></figure>
+<div class="detail-copy">
+<h2>화면 구성</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>대상</h3>
+<p>전달된 요청을 실제로 받을 원본 서버 주소를 설정합니다.</p>
+<ul class="feature-list">
+<li><strong>연결 방식:</strong> 직접 IP/도메인 접속인지, 연결된 외부 앱 대상인지 선택합니다.</li>
+<li><strong>프로토콜:</strong> 연결하려는 서버에 맞춰 <code>http</code>, <code>https</code>, <code>sftp</code> 중 하나를 고릅니다.</li>
+<li><strong>IP 주소 / 포트:</strong> 실제 대상 호스트와 포트를 입력합니다.</li>
+<li><strong>이 기기 IP 사용:</strong> 대상 서버가 같은 기기에서 실행 중이면 이 기기의 IP 주소를 자동으로 입력합니다.</li>
+<li><strong>연결 테스트:</strong> 링크를 저장하기 전에 대상 서버에 도달할 수 있는지 확인합니다.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>링크</h3>
+<p>사용자가 이 규칙에 접근할 때 사용할 공개 도메인, 경로, 또는 연결 이름을 설정합니다.</p>
+<ul class="feature-list">
+<li><strong>매칭 방식:</strong> 도메인/호스트 기준인지, 로컬 경로 기준인지 선택합니다.</li>
+<li><strong>링크:</strong> <code>cloud.abc.com</code> 또는 <code>abc.com/aaa</code> 같은 공개 주소 조각을 입력합니다.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>사용자 관리</h3>
+<p>이 링크 규칙을 사용할 수 있는 사용자를 선택합니다.</p>
+<ul class="feature-list">
+<li><strong>전체 사용자:</strong> 현재 접근 모드에서 허용하는 모든 사용자가 이 링크를 사용할 수 있습니다. 로그인과 승인 조건은 그대로 적용됩니다.</li>
+<li><strong>선택한 사용자:</strong> 특정 계정으로만 이 규칙 사용을 제한합니다.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>SFTP 링크 설정 및 이용</h3>
+<p>SFTP 링크를 사용하려면 먼저 mLinkServer의 SFTP 서버가 실행 중이어야 합니다. SFTP 링크에는 도메인이나 경로 대신 연결 이름을 등록합니다.</p>
+<ul class="feature-list">
+<li><strong>링크 등록:</strong> 프로토콜은 <code>sftp</code>를 선택하고, 링크에는 연결 이름만 입력합니다. 예: <code>linkname</code></li>
+<li><strong>SFTP 클라이언트 접속:</strong> SFTP 클라이언트에서 <code>192.168.0.10:2222</code>로 접속합니다.</li>
+<li><strong>사용자명 입력:</strong> 사용자명 앞에 <code>linkname/</code>을 붙여 입력합니다. 예: <code>linkname/sftpuser</code></li>
+<li><strong>로그인 및 승인 사용 시:</strong> mLinkServer를 로그인 후 이용하도록 설정했다면 웹 서버도 실행해야 합니다. 웹 브라우저에서 <code>http://192.168.0.10:8080/linkname</code>으로 접속해 로그인하고, 필요한 경우 기기 승인을 완료한 뒤 SFTP 클라이언트로 접속합니다.</li>
+<li><strong>승인 범위:</strong> 웹에서 완료한 이용 승인은 동일한 IP 주소에서 접속하는 SFTP 클라이언트에 적용됩니다.</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>저장 전 확인</h2>
+<ul class="feature-list">
+<li>대상 서버가 선택한 프로토콜과 포트에서 실행 중이며 접근 가능한지 확인하세요.</li>
+<li>기존 규칙과 겹치지 않는 링크 값을 선택하세요.</li>
+<li>저장하기 전에 어떤 사용자가 이 규칙에 접근할 수 있는지 다시 확인하세요.</li>
+</ul>
+</section>
+<section class="note">
+<h2>라우팅 팁</h2>
+<p>
                 대상과 링크 개념을 분리해서 생각하면 편합니다.
                 대상은 실제 원본 서버이고, 링크는 그 대상 서버를 가리키는 공개 도메인, 경로, 또는 연결 이름입니다.
             </p>
-        </section>
-
-        <nav class="nav-bar section" aria-label="페이지 이동">
-            <a class="nav-link" href="./main-screen.html">
-                <span class="nav-icon">&#8592;</span>
-                <span>
-                    <span class="nav-title">이전 페이지</span><br>
-                    메인 화면 안내
-                </span>
-            </a>
-            <a class="nav-link" href="./web-admin-screen.html">
-                <span>
-                    <span class="nav-title">다음 페이지</span><br>
-                    웹 관리자 안내
-                </span>
-                <span class="nav-icon">&#8594;</span>
-            </a>
-        </nav>
-    </main>
+</section>
+<nav aria-label="페이지 이동" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">이전 페이지</span><br/>메인 화면</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">다음 페이지</span><br/>웹 관리자</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
 </body>
 </html>

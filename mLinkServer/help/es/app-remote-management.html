@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Administración remota desde la aplicación — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="Guía de administración remota de aplicaciones" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Descripción general</a>
+<div class="languages"><label for="help-language">Idioma</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option selected="" value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navegación de página" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Pagina anterior</span><br/>Administración web</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Página siguiente</span><br/>Conexión de aplicaciones externas</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>Guía de administración remota de aplicaciones</h1>
+<p class="screen-note">Las capturas de pantalla muestran la interfaz en inglés con datos de demostración. Siga las ubicaciones del menú y use su propia dirección de servidor y cuenta.</p>
+<p>Utilice mLinkServer en otro dispositivo para administrar su servidor con las mismas pantallas de aplicaciones familiares. Administre enlaces, SFTP, usuarios y aprobaciones de dispositivos de forma remota. La página de administración web existente permanece disponible.</p>
+<div class="guide-links"><a href="#remote-app-steps">Configurar la gestión remota de aplicaciones</a><a href="./web-admin-screen.html">guía de administración web</a></div>
+<div class="prerequisites">
+<h3>Prepare el dispositivo del servidor primero</h3>
+<p>El dispositivo servidor <strong></strong> ejecuta sus enlaces; el dispositivo de administración <strong></strong> es el otro dispositivo que utiliza para controlarlo. Inicie el servidor web en mLinkServer en el dispositivo servidor y verifique que su cuenta tenga privilegios de administrador <strong></strong> en la administración de usuarios. Instale mLinkServer en el dispositivo de administración y asegúrese de que pueda acceder a la dirección web y al puerto del servidor. Ejecutar únicamente SFTP no es suficiente para la administración remota de aplicaciones.</p>
+<p>La administración remota de aplicaciones requiere que <strong>Premium esté activo en el dispositivo servidor</strong>.</p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>Habilite la administración remota en Configuración</h3>
+<p>En el dispositivo de administración, abra el menú → <strong>Configuración</strong> y habilite <strong>Gestión remota</strong>. Ingrese la dirección del servidor, el nombre de usuario del administrador, la contraseña y el nombre de la aplicación de administración. Elija un nombre de aplicación que identifique este dispositivo en el servidor.</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="Configuración de conexión de administración remota" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>Utilice la dirección del servidor web sin una ruta específica del enlace. Ejemplo: <code>https://link.example.com:17000</code>. La dirección y la cuenta IP en la captura de pantalla son datos de demostración.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>Guarde y conéctese para solicitar aprobación</h3>
+<p>Presione <strong>Guardar y conectar</strong>. Una aplicación de administración que se conecta por primera vez necesita aprobación en el servidor. La pantalla principal muestra la dirección del servidor con el estado <strong>No aprobado</strong> mientras espera.</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="Dispositivo de gestión esperando aprobación" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>Los controles del servidor permanecen ocultos y el botón de reinicio del servidor web está deshabilitado hasta que la aprobación y la conexión se realicen correctamente.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>Aprobar la aplicación en el dispositivo servidor</h3>
+<p>En el dispositivo servidor, abra <strong>Aprobación del dispositivo</strong> en mLinkServer y verifique la lista <strong>Pendiente</strong>. Verifique la cuenta del administrador y el nombre de la aplicación de administración, luego presione <strong>Aprobar</strong>. Realice este paso en el dispositivo servidor.</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="Dispositivo servidor que aprueba la aplicación de administración" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>Este ejemplo aprueba el teléfono remoto para la cuenta de administrador. Una cuenta de usuario normal no puede conectarse para la administración remota del servidor.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>Actualizar y administrar el servidor</h3>
+<p>Regrese al dispositivo de administración y presione <strong>Actualizar</strong> en la pantalla principal. El estado junto a la dirección del servidor cambia a <strong>Conectado</strong> y la aplicación carga la configuración y los enlaces actuales del servidor. No es necesario que vuelva a ingresar la contraseña después de la aprobación.</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="Pantalla de gestión del servidor remoto conectado" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>Inicie o detenga SFTP, configure SOCKS5, edite enlaces y administre aprobaciones de dispositivos, IP bloqueadas, usuarios y conexiones de aplicaciones externas en el servidor.</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>Después de conectar</h2>
+<ul class="feature-list">
+<li><strong>Actualizar</strong> comprueba el estado de conexión y aprobación y recarga la información del servidor. <strong>Reiniciar el servidor web</strong> reinicia el servidor web remoto. El reinicio no está disponible mientras está desconectado.</li>
+<li>Para <strong>desconectado</strong>, verifique que el servicio web del servidor se esté ejecutando y verifique su dirección, puerto, red y reenvío de puerto. Si el servidor está detenido, inícielo primero en el dispositivo del servidor.</li>
+<li>Para un error de certificado <strong>HTTPS</strong>, utilice la verificación de certificado en Configuración para revisar la dirección del servidor y el certificado antes de decidir si confiar en él.</li>
+<li>El modo remoto utiliza los enlaces y la configuración del servidor conectado. Las pruebas de enlace también se ejecutan en el servidor y devuelven sus resultados. Desactive la opción Administración remota para volver al modo local del dispositivo de administración.</li>
+</ul></div>
+</section>
+<nav aria-label="Navegación de página" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Pagina anterior</span><br/>Administración web</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Página siguiente</span><br/>Conexión de aplicaciones externas</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

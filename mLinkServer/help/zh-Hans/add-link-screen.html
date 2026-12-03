@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>添加链接 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="添加链接" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概述</a>
+<div class="languages"><label for="help-language">语言</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option selected="" value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="页面导航" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">上一页</span><br/>主界面</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">下一页</span><br/>网页管理</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>添加链接</h1>
+<p class="lead">选择请求的去向、与请求匹配的公共链接以及谁可以连接。</p>
+<p class="screen-note">以下 IP 地址、端口和名称仅为示例，请替换为您实际使用的服务器设置。</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/zh-Hans/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer 添加链接屏幕" decoding="async" height="2400" loading="lazy" src="../img/zh-Hans/add-link.png" width="1080"/></a>
+<figcaption>示例应用程序屏幕。在应用程序中向下滚动以查看其他设置和控件。</figcaption></figure>
+<div class="detail-copy">
+<h2>界面功能说明</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>目标</h3>
+<p>设置将接收转发请求的原始服务器地址。</p>
+<ul class="feature-list">
+<li><strong>连接类型:</strong> 选择直接 IP/域名 访问或连接的外部应用程序目标。</li>
+<li><strong>协议:</strong> 根据要连接的服务器选择<code>http</code>、<code>https</code>或<code>sftp</code>。</li>
+<li><strong>IP 地址 / 端口:</strong> 输入实际的目标主机和端口。</li>
+<li><strong>使用本机 IP:</strong> 如果目标服务器在同一台设备上运行，可自动填入本设备的 IP 地址。</li>
+<li><strong>测试连接:</strong> 在保存链接之前检查是否可以到达目标服务器。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>链接</h3>
+<p>设置用户将用于达到此规则的公共域、路径或连接名称。</p>
+<ul class="feature-list">
+<li><strong>匹配方式:</strong> 选择规则是匹配域/主机还是本地路径。</li>
+<li><strong>链接:</strong> 输入要发布的地址片段，例如<code>cloud.abc.com</code>或<code>abc.com/aaa</code>。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>用户</h3>
+<p>选择哪些用户可以使用此链接规则。</p>
+<ul class="feature-list">
+<li><strong>所有用户:</strong> 当前访问模式允许的所有用户均可使用此链接。登录和审批要求仍然适用。</li>
+<li><strong>选定的用户：</strong> 将此规则仅限于特定帐户。</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>配置和使用 SFTP 链路</h3>
+<p>要使用 SFTP 链接，mLinkServer SFTP 服务器必须正在运行。对于 SFTP 链接，请注册连接名称而不是域或路径。</p>
+<ul class="feature-list">
+<li><strong>注册链接：</strong> 选择<code>sftp</code>作为协议，并仅输入链接的连接名称。示例：<code>linkname</code></li>
+<li><strong> 与 SFTP 客户端连接：</strong> 将 SFTP 客户端连接到 <code>192.168.0.10:2222</code>。</li>
+<li><strong>输入用户名：</strong> 在实际的SFTP用户名前加上<code>linkname/</code>。示例：<code>linkname/sftpuser</code></li>
+<li><strong>启用登录和批准时：</strong> Web 服务器还必须正在运行。在 Web 浏览器中，打开 <code>http://192.168.0.10:8080/linkname</code>、登录并根据需要完成设备审批，然后再连接 SFTP 客户端。</li>
+<li><strong>审批范围:</strong> 在Web上完成的访问审批适用于来自同一IP地址的SFTP客户端连接。</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>保存前检查</h2>
+<ul class="feature-list">
+<li>确保目标服务器正在运行并且可以通过所选协议和端口进行访问。</li>
+<li>选择不与现有规则重叠的链接值。</li>
+<li>保存前查看哪些用户可以访问规则。</li>
+</ul>
+</section>
+<section class="note">
+<h2>路由提示</h2>
+<p>将目标和链接概念分开。目标是原始目标服务器。
+                该链接是指向该目标的公共域、路径或连接名称。</p>
+</section>
+<nav aria-label="页面导航" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">上一页</span><br/>主界面</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">下一页</span><br/>网页管理</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

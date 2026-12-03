@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>概述 — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/index.html" hreflang="en" rel="alternate"/>
+<link href="../ko/index.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/index.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/index.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/index.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/index.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/index.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/index.html" hreflang="fr" rel="alternate"/>
+<link href="../de/index.html" hreflang="de" rel="alternate"/>
+<link href="../ru/index.html" hreflang="ru" rel="alternate"/>
+<link href="../id/index.html" hreflang="id" rel="alternate"/>
+<link href="../hi/index.html" hreflang="hi" rel="alternate"/>
+<meta content="mLinkServer 帮助" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · 概述</a>
+<div class="languages"><label for="help-language">语言</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option selected="" value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="页面导航" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>概述</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">下一页</span><br/>主界面</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="eyebrow">mLinkServer</div>
+<h1>mLinkServer 帮助</h1>
+<p class="lead">mLinkServer 允许您直接从 Android 设备运行您自己的个人链接和访问服务器。</p>
+<p>使用 mLinkServer 创建和管理 HTTP、HTTPS 和 SFTP 路由、控制用户访问并通过简单的移动界面连接批准的设备。
+                它专为需要灵活自托管访问而不依赖单独云服务器的用户而设计。</p>
+<div class="support-note"><strong>可连接的外部应用程序：</strong> mFileServer</div>
+</section>
+<section class="section panel">
+<h2>帮助主题</h2>
+<p>选择一个主题以直接打开其指南。</p>
+<div aria-label="帮助主题" class="guide-list">
+<a class="guide-item" href="./main-screen.html">
+<span class="guide-number">1</span>
+<div class="guide-copy"><strong>主界面</strong>
+<p>了解有关启动服务器、访问模式和主管理菜单的信息。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./add-link-screen.html">
+<span class="guide-number">2</span>
+<div class="guide-copy"><strong>添加链接</strong>
+<p>设置目标服务器、链接规则和允许的用户。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./web-admin-screen.html">
+<span class="guide-number">3</span>
+<div class="guide-copy"><strong>网页管理</strong>
+<p>从浏览器管理服务器和链接。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./app-remote-management.html">
+<span class="guide-number">4</span>
+<div class="guide-copy"><strong>应用远程管理</strong>
+<p>在另一台设备上设置并批准 mLinkServer 来管理您的服务器。</p></div>
+<span class="guide-arrow">→</span>
+</a>
+<a class="guide-item" href="./external-app-connection.html"><span class="guide-number">5</span>
+<div class="guide-copy"><strong>外部应用连接</strong>
+<p>配置 mFileServer，批准连接，选择正在运行的服务器，然后保存并测试链接。</p></div><span class="guide-arrow">→</span></a></div>
+</section>
+<section class="section panel">
+<h2>使用一个地址连接到您想要的服务器</h2>
+<p>mLinkServer 不直接提供网站或文件。
+                它充当地址指南，将请求连接到另一台已运行的服务器。</p>
+<p>例如，如果您的文件服务器的实际地址是 <code>192.168.0.20:8080</code>，
+                您不需要每次都记住该地址和端口。在mLinkServer中注册链接后，
+                您可以连接到您选择的地址，例如 <code>https://my-link.example/files</code>。</p>
+<p>到达 <code>/files</code> 的请求由 mLinkServer 转发到配置的文件服务器。
+                您可以在一个域下按路径分隔服务器，或通过子域连接到不同的服务器，例如
+                <code>photos.example.com</code> 和 <code>drive.example.com</code>。</p>
+<p><strong> 要从家庭或办公室网络外部进行连接，</strong> 在路由器上配置端口转发
+                到 Android 设备上运行 mLinkServer 的端口。一般情况下不需要端口转发
+                从同一 Wi-Fi 或本地网络连接。</p>
+</section>
+<section class="section panel">
+<h2>连接流程如何工作</h2>
+<div class="diagram">
+<div class="flow">
+<div class="flow-item"><b>客户</b><span>请求域或路径</span></div>
+<div class="flow-item"><b>mLinkServer</b><span>将链接与其目标相匹配</span></div>
+<div class="flow-item"><b>目标服务器</b><span>直接连接或认可的外部应用程序</span></div></div>
+<p>对于从网络外部的访问，请将域指向您的公共地址并配置路由器以将请求转发到 mLinkServer Web 端口。 HTTPS 还需要对该域有效的证书。</p></div>
+</section>
+<section class="section panel">
+<h2>主要特点</h2>
+<div class="two-col">
+<ul class="feature-list">
+<li>从您的设备运行 HTTP、HTTPS 和 SFTP 服务器访问。</li>
+<li>使用您的首选域或路径创建链接，而不是仅依赖 IP 地址和端口。</li>
+<li>创建和管理多个链接路由规则。</li>
+<li>通过用户、登录和设备批准来控制访问。</li>
+<li>管理批准的设备和阻止的 IP 地址。</li>
+</ul>
+<ul class="feature-list">
+<li>通过应用程序到应用程序的连接来连接到 mFileServer，而不仅仅是通过直接基于 IP 的访问。</li>
+<li>对支持的远程目标使用基于隧道的连接。</li>
+<li>在一处查看服务器状态并管理设置。</li>
+<li>启用后重新启动后恢复服务器行为。</li>
+<li>升级到高级版以获得高级多用户和多链接功能。</li>
+</ul>
+</div>
+</section>
+<section class="section panel">
+<h2>高级功能</h2>
+<ul class="feature-list">
+<li>启用“需要登录”模式。</li>
+<li>启用登录+批准模式。</li>
+<li>激活更多用户。</li>
+<li>激活更多链接。</li>
+<li>使用高级访问控制选项。</li>
+</ul>
+</section>
+<section class="note">
+<h2>安全说明</h2>
+<p>当向本地网络外部公开访问权限时，请谨慎使用登录、批准和 IP 阻止。
+                在与他人共享链接之前，请检查您的路由器、域和端口转发设置。</p>
+</section>
+<nav aria-label="页面导航" class="nav-bar"><span aria-disabled="true" class="nav-link disabled"><span aria-hidden="true" class="nav-icon">←</span><span>概述</span></span><a class="nav-link" href="./main-screen.html" rel="next"><span><span class="nav-title">下一页</span><br/>主界面</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

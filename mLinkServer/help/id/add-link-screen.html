@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Tambah tautan — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Tambah tautan" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Ringkasan</a>
+<div class="languages"><label for="help-language">Bahasa</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ru">Русский</option><option selected="" value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Navigasi halaman" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Halaman sebelumnya</span><br/>Layar utama</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">Halaman selanjutnya</span><br/>Administrasi web</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Tambah tautan</h1>
+<p class="lead">Pilih ke mana permintaan akan diarahkan, tautan publik yang cocok dengan permintaan tersebut, dan siapa yang dapat terhubung.</p>
+<p class="screen-note">Alamat IP, port, dan nama di bawah hanya contoh. Ganti dengan pengaturan server Anda.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/id/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer menambahkan layar tautan" decoding="async" height="2400" loading="lazy" src="../img/id/add-link.png" width="1080"/></a>
+<figcaption>Contoh layar aplikasi. Gulir ke bawah di aplikasi untuk melihat pengaturan dan kontrol tambahan.</figcaption></figure>
+<div class="detail-copy">
+<h2>Kontrol layar</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>Tujuan</h3>
+<p>Tetapkan alamat server asli yang akan menerima permintaan yang diteruskan.</p>
+<ul class="feature-list">
+<li><strong>Jenis Koneksi:</strong> Pilih akses langsung IP/domain atau target aplikasi eksternal yang terhubung.</li>
+<li><strong>Protokol:</strong> Pilih <code>http</code>, <code>https</code>, atau <code>sftp</code> berdasarkan server yang ingin Anda sambungkan.</li>
+<li><strong>Alamat IP / Port:</strong> Masukkan host dan port target sebenarnya.</li>
+<li><strong>Gunakan IP perangkat ini:</strong> Mengisi alamat IP perangkat ini secara otomatis jika server tujuan berjalan di perangkat yang sama.</li>
+<li><strong>Uji koneksi:</strong> Periksa apakah server target dapat dijangkau sebelum menyimpan tautan.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Tautan</h3>
+<p>Tetapkan domain publik, jalur, atau nama koneksi yang akan digunakan pengguna untuk mencapai aturan ini.</p>
+<ul class="feature-list">
+<li><strong>Jenis Pencocokan:</strong> Pilih apakah aturan cocok dengan domain/host atau jalur lokal.</li>
+<li><strong>Tautan:</strong> Masukkan fragmen alamat yang akan dipublikasikan, seperti <code>cloud.abc.com</code> atau <code>abc.com/aaa</code>.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Pengguna</h3>
+<p>Pilih pengguna mana yang dapat menggunakan aturan tautan ini.</p>
+<ul class="feature-list">
+<li><strong>Semua Pengguna:</strong> Tautan ini dapat digunakan oleh semua pengguna yang diizinkan oleh mode akses saat ini. Persyaratan masuk dan persetujuan tetap berlaku.</li>
+<li><strong>Pengguna Terpilih:</strong> Batasi aturan ini hanya untuk akun tertentu.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Konfigurasikan dan Gunakan Tautan SFTP</h3>
+<p>Untuk menggunakan tautan SFTP, server mLinkServer SFTP harus berjalan. Untuk tautan SFTP, daftarkan nama koneksi, bukan domain atau jalur.</p>
+<ul class="feature-list">
+<li><strong>Daftarkan tautan:</strong> Pilih <code>sftp</code> sebagai protokol dan masukkan hanya nama koneksi untuk tautan tersebut. Contoh: <code>linkname</code></li>
+<li><strong>Hubungkan dengan klien SFTP:</strong> Hubungkan klien SFTP ke <code>192.168.0.10:2222</code>.</li>
+<li><strong>Masukkan nama pengguna:</strong> Awali nama pengguna SFTP yang sebenarnya dengan <code>linkname/</code>. Contoh: <code>linkname/sftpuser</code></li>
+<li><strong>Ketika login dan persetujuan diaktifkan:</strong> Server web juga harus berjalan. Di browser web, buka <code>http://192.168.0.10:8080/linkname</code>, masuk, dan selesaikan persetujuan perangkat jika diperlukan sebelum menghubungkan dengan klien SFTP.</li>
+<li><strong>Ruang Lingkup Persetujuan:</strong> Persetujuan akses yang diselesaikan di web berlaku untuk koneksi klien SFTP dari alamat IP yang sama.</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>Sebelum menyimpan</h2>
+<ul class="feature-list">
+<li>Pastikan server target berjalan dan dapat dijangkau pada protokol dan port yang dipilih.</li>
+<li>Pilih nilai link yang tidak tumpang tindih dengan aturan yang ada.</li>
+<li>Tinjau pengguna mana yang dapat mengakses aturan sebelum menyimpan.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Tip Perutean</h2>
+<p>Pisahkan target dan konsep tautan. Targetnya adalah server tujuan awal.
+                Tautan adalah domain publik, jalur, atau nama koneksi yang mengarah ke target tersebut.</p>
+</section>
+<nav aria-label="Navigasi halaman" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Halaman sebelumnya</span><br/>Layar utama</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">Halaman selanjutnya</span><br/>Administrasi web</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

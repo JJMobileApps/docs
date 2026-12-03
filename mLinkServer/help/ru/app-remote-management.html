@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Удалённое управление через приложение — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/app-remote-management.html" hreflang="en" rel="alternate"/>
+<link href="../ko/app-remote-management.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/app-remote-management.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/app-remote-management.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/app-remote-management.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/app-remote-management.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/app-remote-management.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/app-remote-management.html" hreflang="fr" rel="alternate"/>
+<link href="../de/app-remote-management.html" hreflang="de" rel="alternate"/>
+<link href="../ru/app-remote-management.html" hreflang="ru" rel="alternate"/>
+<link href="../id/app-remote-management.html" hreflang="id" rel="alternate"/>
+<link href="../hi/app-remote-management.html" hreflang="hi" rel="alternate"/>
+<meta content="Руководство по удаленному управлению приложениями" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Обзор</a>
+<div class="languages"><label for="help-language">Язык</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option selected="" value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Навигация по страницам" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Предыдущая страница</span><br/>Веб-управление</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Подключение внешних приложений</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="section panel remote-guide" id="app-remote-management">
+<h1>Руководство по удаленному управлению приложениями</h1>
+<p class="screen-note">На скриншотах представлен английский интерфейс с демонстрационными данными. Следуйте указаниям меню и используйте свой собственный адрес сервера и учетную запись.</p>
+<p>Используйте mLinkServer на другом устройстве, чтобы управлять своим сервером с помощью тех же знакомых экранов приложений. Управляйте ссылками, SFTP, пользователями и одобрениями устройств удаленно. Существующая страница веб-администратора остается доступной.</p>
+<div class="guide-links"><a href="#remote-app-steps">Настройте удаленное управление приложениями</a><a href="./web-admin-screen.html">Руководство веб-администратора</a></div>
+<div class="prerequisites">
+<h3>Сначала подготовьте серверное устройство</h3>
+<p>Серверное устройство <strong></strong> запускает ваши ссылки; Устройство управления <strong></strong> — это еще одно устройство, которое вы используете для управления им. Запустите веб-сервер в mLinkServer на серверном устройстве и убедитесь, что ваша учетная запись имеет права администратора <strong></strong> в управлении пользователями. Установите mLinkServer на устройство управления и убедитесь, что оно может получить доступ к веб-адресу и порту сервера. Запуска только SFTP недостаточно для удаленного управления приложениями.</p>
+<p>Для удаленного управления приложениями на серверном устройстве  должен быть активен <strong>Premium.</strong></p></div>
+<div class="steps" id="remote-app-steps">
+<article class="step">
+<div class="step-num">1</div>
+<div>
+<h3>Включите удаленное управление в настройках.</h3>
+<p>На устройстве управления откройте меню → <strong>Настройки</strong> и включите <strong>Удаленное управление</strong>. Введите адрес сервера, имя пользователя администратора, пароль и имя приложения управления. Выберите имя приложения, которое идентифицирует это устройство на сервере.</p></div>
+<figure><a href="../img/app-remote-settings-en.png" rel="noopener" target="_blank"><img alt="Настройки подключения удаленного управления" decoding="async" height="2400" loading="lazy" src="../img/app-remote-settings-en.png" width="1080"/></a><figcaption>Используйте адрес веб-сервера без пути, специфичного для ссылки. Пример: <code>https://link.example.com:17000</code>. Адрес и учетная запись IP на скриншоте являются демонстрационными данными.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">2</div>
+<div>
+<h3>Сохраните и подключитесь, чтобы запросить одобрение</h3>
+<p>Нажмите <strong>Сохранить и подключить</strong>. Приложению управления, подключающемуся впервые, требуется одобрение на сервере. Пока вы ждете, на главном экране отображается адрес сервера со статусом <strong>Не одобрено</strong>.</p></div>
+<figure><a href="../img/app-remote-pending-en.png" rel="noopener" target="_blank"><img alt="Устройство управления ожидает одобрения" decoding="async" height="2400" loading="lazy" src="../img/app-remote-pending-en.png" width="1080"/></a><figcaption>Элементы управления сервером остаются скрытыми, а кнопка перезапуска веб-сервера неактивна до тех пор, пока не будет выполнено утверждение и подключение.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">3</div>
+<div>
+<h3>Утвердите приложение на серверном устройстве</h3>
+<p>На серверном устройстве откройте <strong>Одобрение устройства</strong> в mLinkServer и проверьте список <strong>Ожидает одобрения</strong>. Проверьте учетную запись администратора и имя приложения управления, затем нажмите <strong>Утвердить</strong>. Выполните этот шаг на серверном устройстве.</p></div>
+<figure><a href="../img/app-remote-approval-en.png" rel="noopener" target="_blank"><img alt="Серверное устройство, одобряющее приложение управления" decoding="async" height="2400" loading="lazy" src="../img/app-remote-approval-en.png" width="1080"/></a><figcaption>В этом примере утверждается удаленный телефон для учетной записи администратора. Обычная учетная запись пользователя не может подключиться для удаленного управления сервером.</figcaption></figure></article>
+<article class="step">
+<div class="step-num">4</div>
+<div>
+<h3>Обновить и управлять сервером</h3>
+<p>Вернитесь к устройству управления и нажмите <strong>Обновить</strong> на главном экране. Статус рядом с адресом сервера изменится на <strong>Подключено</strong>, и приложение загрузит текущие настройки и ссылки сервера. После одобрения вам не нужно вводить пароль повторно.</p></div>
+<figure><a href="../img/app-remote-connected-en.png" rel="noopener" target="_blank"><img alt="Экран управления подключенным удаленным сервером" decoding="async" height="2400" loading="lazy" src="../img/app-remote-connected-en.png" width="1080"/></a><figcaption>Запускайте или останавливайте SFTP, настраивайте SOCKS5, редактируйте ссылки и управляйте утверждениями устройств, заблокированными IP-адресами, пользователями и подключениями внешних приложений на сервере.</figcaption></figure></article></div>
+<div class="remote-faq">
+<h2>После подключения</h2>
+<ul class="feature-list">
+<li><strong>Обновить</strong> проверяет состояние подключения и утверждения и перезагружает информацию о сервере. <strong>Перезапустить веб-сервер</strong> перезапускает удаленный веб-сервер. Перезагрузка невозможна при отключении.</li>
+<li>Для <strong>Отключено</strong> убедитесь, что веб-служба сервера запущена, и проверьте ее адрес, порт, сеть и переадресацию портов. Если сервер остановлен, сначала запустите его на серверном устройстве.</li>
+<li>В случае ошибки сертификата <strong>HTTPS</strong> используйте проверку сертификата в настройках, чтобы просмотреть адрес сервера и сертификат, прежде чем решить, доверять ли ему.</li>
+<li>Удаленный режим использует ссылки и настройки подключенного сервера. Тесты ссылок также запускаются на сервере и возвращают свои результаты. Выключите переключатель «Удаленное управление», чтобы вернуться в локальный режим устройства управления.</li>
+</ul></div>
+</section>
+<nav aria-label="Навигация по страницам" class="nav-bar"><a class="nav-link" href="./web-admin-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Предыдущая страница</span><br/>Веб-управление</span></a><a class="nav-link" href="./external-app-connection.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Подключение внешних приложений</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

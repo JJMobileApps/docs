@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Добавление ссылки — mLinkServer</title>
+<link href="../help.css" rel="stylesheet"/>
+<script defer="" src="../help.js"></script>
+<link href="../en/add-link-screen.html" hreflang="en" rel="alternate"/>
+<link href="../ko/add-link-screen.html" hreflang="ko" rel="alternate"/>
+<link href="../ja/add-link-screen.html" hreflang="ja" rel="alternate"/>
+<link href="../zh-Hans/add-link-screen.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="../zh-Hant/add-link-screen.html" hreflang="zh-Hant" rel="alternate"/>
+<link href="../es/add-link-screen.html" hreflang="es" rel="alternate"/>
+<link href="../pt-BR/add-link-screen.html" hreflang="pt-BR" rel="alternate"/>
+<link href="../fr/add-link-screen.html" hreflang="fr" rel="alternate"/>
+<link href="../de/add-link-screen.html" hreflang="de" rel="alternate"/>
+<link href="../ru/add-link-screen.html" hreflang="ru" rel="alternate"/>
+<link href="../id/add-link-screen.html" hreflang="id" rel="alternate"/>
+<link href="../hi/add-link-screen.html" hreflang="hi" rel="alternate"/>
+<meta content="Добавление ссылки" name="description"/></head>
+<body>
+<main class="page">
+<header class="site-header"><a class="brand" href="./index.html">mLinkServer · Обзор</a>
+<div class="languages"><label for="help-language">Язык</label><select id="help-language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option selected="" value="ru">Русский</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></div></header>
+<nav aria-label="Навигация по страницам" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Предыдущая страница</span><br/>Главный экран</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Веб-управление</span><span aria-hidden="true" class="nav-icon">→</span></a></nav>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">mLinkServer</div>
+<h1>Добавление ссылки</h1>
+<p class="lead">Выберите, куда направляются запросы, какую общедоступную ссылку им соответствует и кто может подключиться.</p>
+<p class="screen-note">IP-адреса, порты и имена ниже приведены для примера. Замените их параметрами своего сервера.</p></div>
+</section>
+<section class="section panel detail-layout">
+<figure class="screenshot">
+<a href="../img/ru/add-link.png" rel="noopener" target="_blank"><img alt="mLinkServer экран добавления ссылки" decoding="async" height="2400" loading="lazy" src="../img/ru/add-link.png" width="1080"/></a>
+<figcaption>Пример экрана приложения. Прокрутите приложение вниз, чтобы увидеть дополнительные настройки и элементы управления.</figcaption></figure>
+<div class="detail-copy">
+<h2>Элементы управления</h2>
+<div class="steps">
+<article class="step">
+<div>
+<h3>Назначение</h3>
+<p>Установите исходный адрес сервера, который получит перенаправленный запрос.</p>
+<ul class="feature-list">
+<li><strong>Тип подключения:</strong> Выберите прямой доступ IP/домен или подключенное внешнее приложение.</li>
+<li><strong>Протокол:</strong> Выберите <code>http</code>, <code>https</code> или <code>sftp</code> в зависимости от сервера, к которому вы хотите подключиться.</li>
+<li><strong>IP-адрес / Порт:</strong> Введите фактический целевой хост и порт.</li>
+<li><strong>Использовать IP этого устройства:</strong> Автоматически подставляет IP-адрес этого устройства, если целевой сервер запущен на нём же.</li>
+<li><strong>Проверить соединение:</strong> Перед сохранением ссылки проверьте, доступен ли целевой сервер.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Ссылка</h3>
+<p>Установите общедоступный домен, путь или имя подключения, которые пользователи будут использовать для доступа к этому правилу.</p>
+<ul class="feature-list">
+<li><strong>Тип соответствия:</strong> Выберите, соответствует ли правило домену/хост или локальному пути.</li>
+<li><strong>Ссылка:</strong> Введите фрагмент адреса для публикации, например <code>cloud.abc.com</code> или <code>abc.com/aaa</code>.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Пользователи</h3>
+<p>Выберите, какие пользователи могут использовать это правило связи.</p>
+<ul class="feature-list">
+<li><strong>Все пользователи:</strong> Ссылка доступна всем пользователям, которым разрешён доступ в текущем режиме. Требования входа и одобрения сохраняются.</li>
+<li><strong>Выбранные пользователи: </strong> Ограничьте это правило только определенными учетными записями.</li>
+</ul>
+</div>
+</article>
+<article class="step">
+<div>
+<h3>Настройка и использование ссылки SFTP</h3>
+<p>Чтобы использовать ссылку SFTP, должен быть запущен сервер mLinkServer SFTP. Для ссылки SFTP зарегистрируйте имя соединения вместо домена или пути.</p>
+<ul class="feature-list">
+<li><strong>Зарегистрируйте ссылку: </strong> Выберите <code>sftp</code> в качестве протокола и введите только имя соединения для ссылки. Пример: <code>linkname</code></li>
+<li><strong>Подключитесь к клиенту SFTP: </strong> Подключите клиент SFTP к <code>192.168.0.10:2222</code>.</li>
+<li><strong>Введите имя пользователя: </strong> Добавьте к фактическому имени пользователя SFTP префикс <code>linkname/</code>. Пример: <code>linkname/sftpuser</code></li>
+<li><strong>Если включены вход и утверждение: </strong> Веб-сервер также должен быть запущен. В веб-браузере откройте <code>http://192.168.0.10:8080/linkname</code>, войдите в систему и при необходимости завершите утверждение устройства перед подключением к клиенту SFTP.</li>
+<li><strong>Область утверждения:</strong> Утверждение доступа, завершенное через Интернет, применяется к клиентским подключениям SFTP с того же адреса IP.</li>
+</ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="section panel">
+<h2>Перед сохранением</h2>
+<ul class="feature-list">
+<li>Убедитесь, что целевой сервер работает и доступен по выбранному протоколу и порту.</li>
+<li>Выберите значение ссылки, которое не пересекается с существующим правилом.</li>
+<li>Перед сохранением проверьте, какие пользователи имеют доступ к правилу.</li>
+</ul>
+</section>
+<section class="note">
+<h2>Совет по маршрутизации</h2>
+<p>Держите цель и концепцию ссылки отдельно. Целью является исходный целевой сервер.
+                Ссылка — это общедоступный домен, путь или имя соединения, указывающее на эту цель.</p>
+</section>
+<nav aria-label="Навигация по страницам" class="nav-bar"><a class="nav-link" href="./main-screen.html" rel="prev"><span aria-hidden="true" class="nav-icon">←</span><span><span class="nav-title">Предыдущая страница</span><br/>Главный экран</span></a><a class="nav-link" href="./web-admin-screen.html" rel="next"><span><span class="nav-title">Следующая страница</span><br/>Веб-управление</span><span aria-hidden="true" class="nav-icon">→</span></a></nav></main>
+</body>
+</html>

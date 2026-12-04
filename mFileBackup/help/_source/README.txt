@@ -2,9 +2,13 @@ mFileBackup help sources
 
 Canonical pages live in ../<language>/. Each locale has ten complete HTML pages
 and its own img/ directory of localized SVG workflow illustrations.
-The root index is a language chooser. Legacy English and -ko page addresses
-redirect to the corresponding localized page. Original PNG assets remain for
+There is no root index or language-selection landing page. Open a language's
+index.html directly (for example, ko/index.html or en/index.html). Legacy
+English and -ko page addresses redirect to the corresponding localized page. Original PNG assets remain for
 compatibility and are not referenced by the new guides.
+
+assets/app-icon.png is copied unchanged from the app's ic_launcher-playstore.png.
+Every localized page uses that app icon in the header and as its favicon.
 
 Edit structure.json and content.en.json/content.ko.json together. Other
 content.<language>.json files are bundled translations, initially machine

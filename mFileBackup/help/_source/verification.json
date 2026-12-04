@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "scope": "Local help rewrite; no publishing or git commit performed.",
+  "scope": "Static multilingual guide validation and local browser preview.",
   "languages": [
     "ko",
     "en",
@@ -131,9 +131,22 @@
     "English backup profile, desktop",
     "Korean getting started, desktop",
     "Hindi Cloud, mobile",
-    "Language chooser, mobile"
+    "Updated app icon: Korean mobile and desktop headers"
   ],
   "compatibility": "Existing English and -ko URLs lead to the corresponding new pages. Original PNG URLs remain valid; new guide pages use localized workflow illustrations.",
   "languageReview": "Korean and English authored directly. Ten additional languages started from machine translations; contextual terminology and selected safety-critical instructions were corrected. Native-speaker certification has not been performed.",
-  "source": "JSON content and standard-library Python build/validation scripts are in _source. Runtime assets have no network dependency."
+  "source": "JSON content and standard-library Python build/validation scripts are in _source. Runtime assets have no network dependency.",
+  "navigation": "No root index or language chooser. Open a language-specific index.html directly.",
+  "branding": "Header and favicon use the unchanged app ic_launcher-playstore.png asset.",
+  "brandingChecks": {
+    "languages": 12,
+    "widths": [
+      360,
+      1440
+    ],
+    "originalAssetHashMatches": true,
+    "localizedBrandLinks": true,
+    "languageSwitch": true,
+    "rootIndexAbsent": true
+  }
 }

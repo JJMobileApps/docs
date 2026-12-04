@@ -21,6 +21,7 @@ class Page(HTMLParser):
         if tag=='img':self.images.append(a)
 
 def validate():
+    assert not (ROOT/'index.html').exists(), 'The root language-selection page must not be generated'
     parsed={}
     for file in ROOT.rglob('*.html'):
         if '_source' in file.parts:continue
@@ -28,7 +29,7 @@ def validate():
         assert p.lang,(file,'missing language')
         assert p.headings==1,(file,'h1',p.headings)
         assert len(p.ids)==len(set(p.ids)),(file,'duplicate IDs')
-        assert all(x.get('alt') for x in p.images),(file,'missing image alt')
+        assert all(x.get('alt') or (x.get('alt') == '' and x.get('aria-hidden') == 'true') for x in p.images),(file,'missing image alt')
         for link in p.links:
             url=urllib.parse.urlsplit(link)
             assert url.scheme not in ['http','https'],(file,'external runtime dependency',link)

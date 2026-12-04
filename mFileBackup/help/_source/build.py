@@ -74,15 +74,11 @@ def render(lang,t,page,index):
         if p:pager+=f'<a href="{p["slug"]}.html"><small>{esc(t[label])}</small><strong>{esc(t[p["title"]])}</strong></a>'
     pager+='</nav>'
     return f'''<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(t[page['lead']])}"><meta name="color-scheme" content="light"><title>{esc(title)} · mFileBackup</title>{alternatives(slug)}<link rel="stylesheet" href="../assets/guide.css"><script src="../assets/guide.js" defer></script></head>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(t[page['lead']])}"><meta name="color-scheme" content="light"><title>{esc(title)} · mFileBackup</title>{alternatives(slug)}<link rel="icon" href="../assets/app-icon.png" type="image/png"><link rel="stylesheet" href="../assets/guide.css"><script src="../assets/guide.js" defer></script></head>
 <body id="top"><a class="skip" href="#content">{esc(t['ui.skip'])}</a>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">m</span><span>mFileBackup<small>{esc(t['ui.help'])}</small></span></a><div class="language-control"><label for="language">{esc(t['ui.language'])}</label><select id="language">{languageoptions}</select><details class="language-fallback"><summary>{esc(t['ui.allLanguages'])}</summary><div>{langlinks}</div></details></div></header>
+<header class="site-header"><a class="brand" href="index.html"><img class="brand-icon" src="../assets/app-icon.png" width="42" height="42" alt="" aria-hidden="true"><span>mFileBackup<small>{esc(t['ui.help'])}</small></span></a><div class="language-control"><label for="language">{esc(t['ui.language'])}</label><select id="language">{languageoptions}</select><details class="language-fallback"><summary>{esc(t['ui.allLanguages'])}</summary><div>{langlinks}</div></details></div></header>
 <div class="layout"><aside class="sidebar"><nav aria-label="{esc(t['ui.contents'])}"><p class="nav-heading">{esc(t['ui.contents'])}</p>{nav}</nav></aside>
 <main id="content"><div class="page-heading"><p class="eyebrow">mFileBackup / {esc(t['ui.help'])}</p><h1>{esc(title)}</h1><p class="lead">{esc(t[page['lead']])}</p><p class="updated">{esc(t['ui.updated'])}</p></div><details class="page-toc" open><summary>{esc(t['ui.onPage'])}</summary><nav aria-label="{esc(t['ui.onPage'])}">{toc}</nav></details>{''.join(sections)}{related}{pager}<footer><p>{esc(t['ui.footer'])}</p><a href="#top">{esc(t['ui.top'])} ↑</a></footer></main></div></body></html>'''
-
-def root_index():
-    cards=''.join(f'<a class="language-card" href="{lang}/index.html" lang="{lang}" hreflang="{lang}"><strong>{esc(name)}</strong><span>{esc(json.loads((HERE/("content."+lang+".json")).read_text(encoding="utf-8"))["ui.help"])}</span><b aria-hidden="true">→</b></a>' for lang,name in LANGUAGES.items())
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="mFileBackup user guides in twelve languages"><title>mFileBackup · User guides / 사용 설명서</title>{alternatives('index',prefix='')}<link rel="stylesheet" href="assets/guide.css"></head><body><main class="language-home"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">m</span><span>mFileBackup<small>User guides</small></span></a><h1>Choose your language<br><span lang="ko">언어를 선택하세요</span></h1><p class="lead">Set up your server. Back up your files. Keep access under control.</p><p class="lead" lang="ko">서버 준비부터 백업·갤러리·클라우드·공유까지 안내합니다.</p><nav class="language-grid" aria-label="Languages">{cards}</nav></main></body></html>'''
 
 def legacy(slug,lang):
     t=json.loads((HERE/('content.'+lang+'.json')).read_text(encoding='utf-8'));url=lang+'/'+slug+'.html'
@@ -95,7 +91,6 @@ def build():
         if t.keys()!=EN.keys():raise ValueError('Incomplete translation '+lang)
         (ROOT/lang/'img').mkdir(parents=True,exist_ok=True)
         for index,page in enumerate(PAGES):(ROOT/lang/(page['slug']+'.html')).write_text(render(lang,t,page,index),encoding='utf-8')
-    (ROOT/'index.html').write_text(root_index(),encoding='utf-8')
     # Existing external links keep working; all canonical content lives in language folders.
     for p in PAGES:
         slug=p['slug']

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-05",
+  "scope": "Local help rewrite; no publishing or git commit performed.",
+  "languages": [
+    "ko",
+    "en",
+    "ja",
+    "zh-Hans",
+    "zh-Hant",
+    "es",
+    "pt-BR",
+    "fr",
+    "de",
+    "ru",
+    "id",
+    "hi"
+  ],
+  "canonicalPages": 120,
+  "localizedSvgDiagrams": 216,
+  "topics": [
+    "Getting started",
+    "Server",
+    "Users and permissions",
+    "Backup profiles",
+    "Gallery",
+    "Cloud",
+    "Favorites sharing",
+    "Web shortcuts",
+    "Troubleshooting",
+    "Safety"
+  ],
+  "staticValidation": "All local links, anchors, images, language keys, SVG XML and step numbers passed.",
+  "browser": "Installed Google Chrome, headless Playwright; 360px mobile and 1440px desktop widths.",
+  "browserChecks": {
+    "pages": [
+      {
+        "language": "ko",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "en",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "ja",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "zh-Hans",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "zh-Hant",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "es",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "pt-BR",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "fr",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "de",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "ru",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "id",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      },
+      {
+        "language": "hi",
+        "pages": 10,
+        "mobile": 360,
+        "desktop": 1440,
+        "status": "passed"
+      }
+    ],
+    "languageSwitch": true,
+    "legacyRedirect": true,
+    "offline": true,
+    "svgOverflow": false,
+    "consoleErrors": [],
+    "httpErrors": [],
+    "finalEditorialViews": 64,
+    "noScriptMobileLanguageSwitch": true
+  },
+  "visualReview": [
+    "English backup profile, desktop",
+    "Korean getting started, desktop",
+    "Hindi Cloud, mobile",
+    "Language chooser, mobile"
+  ],
+  "compatibility": "Existing English and -ko URLs lead to the corresponding new pages. Original PNG URLs remain valid; new guide pages use localized workflow illustrations.",
+  "languageReview": "Korean and English authored directly. Ten additional languages started from machine translations; contextual terminology and selected safety-critical instructions were corrected. Native-speaker certification has not been performed.",
+  "source": "JSON content and standard-library Python build/validation scripts are in _source. Runtime assets have no network dependency."
+}

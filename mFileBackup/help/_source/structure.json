@@ -1,0 +1,658 @@
+[
+  {
+    "slug": "index",
+    "title": "index.title",
+    "lead": "index.lead",
+    "sections": [
+      {
+        "id": "roles",
+        "title": "index.roles.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "index.roles.row0.label",
+            "index.roles.row0.body"
+          ],
+          [
+            "index.roles.row1.label",
+            "index.roles.row1.body"
+          ],
+          [
+            "index.roles.row2.label",
+            "index.roles.row2.body"
+          ]
+        ],
+        "notes": []
+      },
+      {
+        "id": "first-backup",
+        "title": "index.first-backup.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "index.first-backup.step1.title",
+            "body": "index.first-backup.step1.body"
+          },
+          {
+            "title": "index.first-backup.step2.title",
+            "body": "index.first-backup.step2.body"
+          },
+          {
+            "title": "index.first-backup.step3.title",
+            "body": "index.first-backup.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "first-backup"
+      },
+      {
+        "id": "choose-task",
+        "title": "index.choose-task.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "index.choose-task.row0.label",
+            "index.choose-task.row0.body"
+          ],
+          [
+            "index.choose-task.row1.label",
+            "index.choose-task.row1.body"
+          ],
+          [
+            "index.choose-task.row2.label",
+            "index.choose-task.row2.body"
+          ],
+          [
+            "index.choose-task.row3.label",
+            "index.choose-task.row3.body"
+          ]
+        ],
+        "notes": [
+          "index.choose-task.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "server-screen",
+    "title": "server-screen.title",
+    "lead": "server-screen.lead",
+    "sections": [
+      {
+        "id": "setup",
+        "title": "server-screen.setup.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "server-screen.setup.step1.title",
+            "body": "server-screen.setup.step1.body"
+          },
+          {
+            "title": "server-screen.setup.step2.title",
+            "body": "server-screen.setup.step2.body"
+          },
+          {
+            "title": "server-screen.setup.step3.title",
+            "body": "server-screen.setup.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "server"
+      },
+      {
+        "id": "connection",
+        "title": "server-screen.connection.title",
+        "paragraphs": [
+          "server-screen.connection.p0",
+          "server-screen.connection.p1"
+        ],
+        "steps": [],
+        "rows": [],
+        "notes": []
+      },
+      {
+        "id": "security",
+        "title": "server-screen.security.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "server-screen.security.row0.label",
+            "server-screen.security.row0.body"
+          ],
+          [
+            "server-screen.security.row1.label",
+            "server-screen.security.row1.body"
+          ],
+          [
+            "server-screen.security.row2.label",
+            "server-screen.security.row2.body"
+          ]
+        ],
+        "notes": [
+          "server-screen.security.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "add-user",
+    "title": "add-user.title",
+    "lead": "add-user.lead",
+    "sections": [
+      {
+        "id": "create",
+        "title": "add-user.create.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "add-user.create.step1.title",
+            "body": "add-user.create.step1.body"
+          },
+          {
+            "title": "add-user.create.step2.title",
+            "body": "add-user.create.step2.body"
+          },
+          {
+            "title": "add-user.create.step3.title",
+            "body": "add-user.create.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "users"
+      },
+      {
+        "id": "types",
+        "title": "add-user.types.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "add-user.types.row0.label",
+            "add-user.types.row0.body"
+          ],
+          [
+            "add-user.types.row1.label",
+            "add-user.types.row1.body"
+          ],
+          [
+            "add-user.types.row2.label",
+            "add-user.types.row2.body"
+          ],
+          [
+            "add-user.types.row3.label",
+            "add-user.types.row3.body"
+          ]
+        ],
+        "notes": []
+      },
+      {
+        "id": "access",
+        "title": "add-user.access.title",
+        "paragraphs": [
+          "add-user.access.p0"
+        ],
+        "steps": [],
+        "rows": [],
+        "notes": [
+          "add-user.access.note0",
+          "add-user.access.note1"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "backup-profile",
+    "title": "backup-profile.title",
+    "lead": "backup-profile.lead",
+    "sections": [
+      {
+        "id": "create",
+        "title": "backup-profile.create.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "backup-profile.create.step1.title",
+            "body": "backup-profile.create.step1.body"
+          },
+          {
+            "title": "backup-profile.create.step2.title",
+            "body": "backup-profile.create.step2.body"
+          },
+          {
+            "title": "backup-profile.create.step3.title",
+            "body": "backup-profile.create.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "profile"
+      },
+      {
+        "id": "direction",
+        "title": "backup-profile.direction.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "backup-profile.direction.row0.label",
+            "backup-profile.direction.row0.body"
+          ],
+          [
+            "backup-profile.direction.row1.label",
+            "backup-profile.direction.row1.body"
+          ],
+          [
+            "backup-profile.direction.row2.label",
+            "backup-profile.direction.row2.body"
+          ]
+        ],
+        "notes": [
+          "backup-profile.direction.note0"
+        ]
+      },
+      {
+        "id": "options",
+        "title": "backup-profile.options.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "backup-profile.options.row0.label",
+            "backup-profile.options.row0.body"
+          ],
+          [
+            "backup-profile.options.row1.label",
+            "backup-profile.options.row1.body"
+          ],
+          [
+            "backup-profile.options.row2.label",
+            "backup-profile.options.row2.body"
+          ]
+        ],
+        "notes": []
+      },
+      {
+        "id": "schedule",
+        "title": "backup-profile.schedule.title",
+        "paragraphs": [
+          "backup-profile.schedule.p0"
+        ],
+        "steps": [],
+        "rows": [],
+        "notes": [
+          "backup-profile.schedule.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gallery",
+    "title": "gallery.title",
+    "lead": "gallery.lead",
+    "sections": [
+      {
+        "id": "find",
+        "title": "gallery.find.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "gallery.find.step1.title",
+            "body": "gallery.find.step1.body"
+          },
+          {
+            "title": "gallery.find.step2.title",
+            "body": "gallery.find.step2.body"
+          },
+          {
+            "title": "gallery.find.step3.title",
+            "body": "gallery.find.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "gallery"
+      },
+      {
+        "id": "view",
+        "title": "gallery.view.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "gallery.view.row0.label",
+            "gallery.view.row0.body"
+          ],
+          [
+            "gallery.view.row1.label",
+            "gallery.view.row1.body"
+          ],
+          [
+            "gallery.view.row2.label",
+            "gallery.view.row2.body"
+          ]
+        ],
+        "notes": [
+          "gallery.view.note0"
+        ]
+      },
+      {
+        "id": "browser",
+        "title": "gallery.browser.title",
+        "paragraphs": [
+          "gallery.browser.p0"
+        ],
+        "steps": [],
+        "rows": [],
+        "notes": []
+      }
+    ]
+  },
+  {
+    "slug": "cloud",
+    "title": "cloud.title",
+    "lead": "cloud.lead",
+    "sections": [
+      {
+        "id": "upload",
+        "title": "cloud.upload.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "cloud.upload.step1.title",
+            "body": "cloud.upload.step1.body"
+          },
+          {
+            "title": "cloud.upload.step2.title",
+            "body": "cloud.upload.step2.body"
+          },
+          {
+            "title": "cloud.upload.step3.title",
+            "body": "cloud.upload.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [
+          "cloud.upload.note0"
+        ],
+        "figure": "cloud"
+      },
+      {
+        "id": "operations",
+        "title": "cloud.operations.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "cloud.operations.row0.label",
+            "cloud.operations.row0.body"
+          ],
+          [
+            "cloud.operations.row1.label",
+            "cloud.operations.row1.body"
+          ],
+          [
+            "cloud.operations.row2.label",
+            "cloud.operations.row2.body"
+          ]
+        ],
+        "notes": [
+          "cloud.operations.note0"
+        ]
+      },
+      {
+        "id": "trash",
+        "title": "cloud.trash.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "cloud.trash.step1.title",
+            "body": "cloud.trash.step1.body"
+          },
+          {
+            "title": "cloud.trash.step2.title",
+            "body": "cloud.trash.step2.body"
+          },
+          {
+            "title": "cloud.trash.step3.title",
+            "body": "cloud.trash.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [
+          "cloud.trash.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "feature-workflows",
+    "title": "feature-workflows.title",
+    "lead": "feature-workflows.lead",
+    "sections": [
+      {
+        "id": "share",
+        "title": "feature-workflows.share.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "feature-workflows.share.step1.title",
+            "body": "feature-workflows.share.step1.body"
+          },
+          {
+            "title": "feature-workflows.share.step2.title",
+            "body": "feature-workflows.share.step2.body"
+          },
+          {
+            "title": "feature-workflows.share.step3.title",
+            "body": "feature-workflows.share.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "sharing"
+      },
+      {
+        "id": "scope",
+        "title": "feature-workflows.scope.title",
+        "paragraphs": [
+          "feature-workflows.scope.p0"
+        ],
+        "steps": [],
+        "rows": [],
+        "notes": [
+          "feature-workflows.scope.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "share-web-shortcut",
+    "title": "share-web-shortcut.title",
+    "lead": "share-web-shortcut.lead",
+    "sections": [
+      {
+        "id": "create",
+        "title": "share-web-shortcut.create.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "share-web-shortcut.create.step1.title",
+            "body": "share-web-shortcut.create.step1.body"
+          },
+          {
+            "title": "share-web-shortcut.create.step2.title",
+            "body": "share-web-shortcut.create.step2.body"
+          },
+          {
+            "title": "share-web-shortcut.create.step3.title",
+            "body": "share-web-shortcut.create.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "shortcut"
+      },
+      {
+        "id": "limits",
+        "title": "share-web-shortcut.limits.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "share-web-shortcut.limits.row0.label",
+            "share-web-shortcut.limits.row0.body"
+          ],
+          [
+            "share-web-shortcut.limits.row1.label",
+            "share-web-shortcut.limits.row1.body"
+          ],
+          [
+            "share-web-shortcut.limits.row2.label",
+            "share-web-shortcut.limits.row2.body"
+          ],
+          [
+            "share-web-shortcut.limits.row3.label",
+            "share-web-shortcut.limits.row3.body"
+          ]
+        ],
+        "notes": [
+          "share-web-shortcut.limits.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "troubleshooting",
+    "title": "troubleshooting.title",
+    "lead": "troubleshooting.lead",
+    "sections": [
+      {
+        "id": "symptoms",
+        "title": "troubleshooting.symptoms.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "troubleshooting.symptoms.row0.label",
+            "troubleshooting.symptoms.row0.body"
+          ],
+          [
+            "troubleshooting.symptoms.row1.label",
+            "troubleshooting.symptoms.row1.body"
+          ],
+          [
+            "troubleshooting.symptoms.row2.label",
+            "troubleshooting.symptoms.row2.body"
+          ],
+          [
+            "troubleshooting.symptoms.row3.label",
+            "troubleshooting.symptoms.row3.body"
+          ],
+          [
+            "troubleshooting.symptoms.row4.label",
+            "troubleshooting.symptoms.row4.body"
+          ],
+          [
+            "troubleshooting.symptoms.row5.label",
+            "troubleshooting.symptoms.row5.body"
+          ],
+          [
+            "troubleshooting.symptoms.row6.label",
+            "troubleshooting.symptoms.row6.body"
+          ],
+          [
+            "troubleshooting.symptoms.row7.label",
+            "troubleshooting.symptoms.row7.body"
+          ],
+          [
+            "troubleshooting.symptoms.row8.label",
+            "troubleshooting.symptoms.row8.body"
+          ],
+          [
+            "troubleshooting.symptoms.row9.label",
+            "troubleshooting.symptoms.row9.body"
+          ]
+        ],
+        "notes": []
+      },
+      {
+        "id": "ask",
+        "title": "troubleshooting.ask.title",
+        "paragraphs": [
+          "troubleshooting.ask.p0"
+        ],
+        "steps": [],
+        "rows": [],
+        "notes": [
+          "troubleshooting.ask.note0"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "safety",
+    "title": "safety.title",
+    "lead": "safety.lead",
+    "sections": [
+      {
+        "id": "checklist",
+        "title": "safety.checklist.title",
+        "paragraphs": [],
+        "steps": [
+          {
+            "title": "safety.checklist.step1.title",
+            "body": "safety.checklist.step1.body"
+          },
+          {
+            "title": "safety.checklist.step2.title",
+            "body": "safety.checklist.step2.body"
+          },
+          {
+            "title": "safety.checklist.step3.title",
+            "body": "safety.checklist.step3.body"
+          }
+        ],
+        "rows": [],
+        "notes": [],
+        "figure": "safety"
+      },
+      {
+        "id": "risks",
+        "title": "safety.risks.title",
+        "paragraphs": [],
+        "steps": [],
+        "rows": [
+          [
+            "safety.risks.row0.label",
+            "safety.risks.row0.body"
+          ],
+          [
+            "safety.risks.row1.label",
+            "safety.risks.row1.body"
+          ],
+          [
+            "safety.risks.row2.label",
+            "safety.risks.row2.body"
+          ],
+          [
+            "safety.risks.row3.label",
+            "safety.risks.row3.body"
+          ],
+          [
+            "safety.risks.row4.label",
+            "safety.risks.row4.body"
+          ]
+        ],
+        "notes": [
+          "safety.risks.note0"
+        ]
+      }
+    ]
+  }
+]

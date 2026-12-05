@@ -1,32 +1,18 @@
 # tallCheck 온라인 도움말
 
-게시 주소: https://jjmobileapps.github.io/docs/TallCheck/help/
+게시 주소는 https://jjmobileapps.github.io/docs/TallCheck/help/ 입니다.
+GitHub Pages는 `JJMobileApps/docs`의 `main` 브랜치 루트에서 정적 파일을 게시합니다.
 
-영문판: https://jjmobileapps.github.io/docs/TallCheck/help/en/
+한국어는 기존 루트 주소를 사용합니다. 나머지는 `en/`, `ja/`, `zh-Hans/`, `zh-Hant/`, `de/`, `es/`, `fr/`, `hi/`, `id/`, `pt-BR/`, `ru/`에서 제공합니다. 앱은 Android의 현재 앱 언어로 URL을 선택하며, 번역 리소스가 없는 언어는 영어판을 엽니다. 웹의 언어 메뉴는 현재 주제를 선택한 언어로 엽니다.
 
-한국어는 루트의 HTML 5개, 영어는 `en/`의 같은 이름의 HTML 5개를 사용합니다.
-앱은 Android 언어별 리소스로 URL을 선택하므로 한국어 UI는 루트, 영어 UI는 `en/`으로 연결됩니다.
+각 언어는 같은 다섯 페이지를 유지합니다.
 
-GitHub Pages가 `JJMobileApps/docs` 저장소 `main` 브랜치의 루트에서 정적 파일을 게시합니다.
-빌드 없이 HTML·CSS와 `assets/`를 함께 올리면 됩니다.
+- `index.html`은 시작하기와 아이·기록 등록을 안내합니다.
+- `prepare.html`은 용지와 마커 준비, 렌즈 거리, 수평 원점, 기준 측정과 원거리 마커 보정을 안내합니다.
+- `measure.html`은 벽을 이용하거나 벽 없이 키를 측정하는 두 가지 방법을 안내합니다.
+- `photo.html`은 인식 모델 준비부터 사진 편집, 자르기, 검토와 저장까지 안내합니다.
+- `faq.html`은 측정 오차, 업데이트, 프리미엄과 백업 질문을 다룹니다.
 
-- `index.html`: 시작하기와 아이·기록 등록
-- `prepare.html`: 준비물, 마커 크기, 렌즈 거리, 수평 원점, 기준측정, 원거리 보정
-- `measure.html`: 벽에 기대어 측정·벽 없이 측정, 결과 확인
-- `photo.html`: 모델 준비, 사진 편집·자르기·인식·저장
-- `faq.html`: 측정 오차, 모델 설치, 업데이트, 프리미엄과 백업
+`assets/`의 공용 안내 그림에는 언어별 문장이 들어 있지 않습니다. 그림 설명과 대체 텍스트는 각 HTML 문서에서 번역합니다. 주제 파일명과 문단 링크의 ID는 언어 간 동일하게 유지하세요. 문서를 수정할 때 언어 메뉴, `hreflang`, 앱의 `help_online_url` 도착 주소도 확인하세요.
 
-그림은 TallCheck 앱의 한국어 측정 안내 이미지 및 사진 읽기 안내를 웹용 WebP로 변환했습니다.
-영문판 측정 그림은 앱의 기본 언어용 그림에서 변환한 `en/assets/`를 사용합니다.
-문자 없이 숫자와 단위로 설명하는 사진 읽기 그림은 `assets/photo.webp`를 공유합니다.
-화면·메뉴가 바뀌면 설명과 그림을 함께 검토하세요.
-페이지 추가 시 모든 문서의 탐색 메뉴와 이전·다음 링크를 함께 갱신합니다.
-두 언어의 본문·대체 텍스트·`hreflang` 링크도 함께 갱신합니다.
-
-로컬 확인:
-
-```powershell
-python -m http.server 8129 --directory TallCheck/help
-```
-
-모바일·데스크톱 너비에서 그림 로딩, 가로 넘침, 내부 링크와 FAQ 펼치기를 확인하세요.
+저장소 루트에서 `python -m http.server 8129`를 실행하면 `/TallCheck/help/` 경로에서 미리 볼 수 있습니다.
